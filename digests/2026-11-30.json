@@ -1,29 +1,29 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30T09:53:44.795311+03:00",
+ "generated_at": "2026-11-30T11:51:26.098276+03:00",
  "window_hours": 26,
  "provider": "cerebras",
  "stats": {
-  "total_articles": 312,
+  "total_articles": 297,
   "outlets_reporting": 5,
-  "total_stories": 264,
-  "major_stories": 7,
+  "total_stories": 250,
+  "major_stories": 6,
   "analysed_stories": 28,
-  "window_start": "2026-11-29T07:53:44.795311+03:00",
-  "window_end": "2026-11-30T09:53:44.795311+03:00",
+  "window_start": "2026-11-29T09:51:26.098276+03:00",
+  "window_end": "2026-11-30T11:51:26.098276+03:00",
   "major_threshold": 3,
   "categories": {
-   "Government & Politics": 93,
-   "Society & Services": 20,
-   "Economy & Business": 45,
-   "Security & Courts": 14,
-   "World & Region": 44,
+   "Society & Services": 18,
+   "Government & Politics": 80,
+   "Economy & Business": 43,
+   "Security & Courts": 13,
+   "World & Region": 49,
    "Culture & Entertainment": 2,
-   "Sport": 29,
+   "Sport": 28,
    "Opinion & Analysis": 17
   },
   "analysis_retries": 7,
-  "analysis_splits": 38,
+  "analysis_splits": 34,
   "analysis_missing": 0,
   "analysis_providers": []
  },
@@ -31,12 +31,12 @@
   "story_of_the_day": "S1",
   "top_themes": [],
   "_source": "extractive",
-  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 7 of them by three or more outlets. The leading story was: سمو الأمير يستقبل سمو ولي العهد. This extractive fallback does not infer subtext or verify cross-day trends.",
+  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 6 of them by three or more outlets. The leading story was: الجلال: إطلاق خدمات منصة «التعليم العالي» اعتباراً من ديسمبر المقبل. This extractive fallback does not infer subtext or verify cross-day trends.",
   "not_being_said_en": "Not assessed: a deterministic fallback cannot infer omissions or intent from story counts alone.",
   "tactical_en": "Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status.",
   "strategic_en": "Historical context from previous editions (context only, not evidence of a current development):\n- 2026-11-29: 28 distinct stories were carried across the Kuwaiti press in this window, 3 of them by three or more outlets. The leading story was: البلدية: تكثيف الجهود الميدانية لإزالة المخيمات المخالفة. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior watchlist: Compare future reports against the historical notes and verify any carry-over against current source material. | pattern under way: Historical context from previous editions (context only, not evidence of a current development): - 2026-11-28: 28 distinct stories were carried across the Kuwaiti press in this window, 4 of them by three or more outlets. The leading story was: «نزاهة» تعزز حضورها الدولي. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior…\n\nThis deterministic fallback cannot determine whether today's coverage continues, reverses, or extends those patterns.",
   "watchlist_en": "Compare future reports against the historical notes and verify any carry-over against current source material.",
-  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 7 منها ثلاثة مصادر أو أكثر.",
+  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 6 منها ثلاثة مصادر أو أكثر.",
   "not_being_said_ar": "لم يُقيّم هذا الجانب؛ لا يمكن استنتاج ما لم يُذكر أو نية التغطية من عدد الأخبار وحده.",
   "tactical_ar": "تحقق من القرارات والمسؤوليات والمواعيد في تقارير المصادر الحالية؛ لا يستطيع هذا الملخص الاستخراجي تأكيد حالتها.",
   "strategic_ar": "السياق التاريخي وارد في الملاحظة الإنجليزية أعلاه، ولا يثبت وحده استمرار التغطية أو تغيرها اليوم.",
@@ -135,231 +135,52 @@
   }
  ],
  "errors": [
-  "S1 سمو الأمير يستقبل سمو ولي العهد: batch S1: no provider available",
-  "S2 «التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027: batch S2: no provider available",
-  "S3 الجلال: إطلاق خدمات منصة «التعليم العالي» اعتباراً من ديسمبر المقبل: batch S3: no provider available",
-  "S4 «الأبحاث» يطوّر أغشية نانوية مبتكرة لتعزيز كفاءة تحلية مياه البحر: batch S4: no provider available",
-  "S5 AUM راعٍ رئيسي لمعرض Nexus 2026: batch S5: no provider available",
-  "S6 «الملا» تشارك في ملتقى مسارات التوظيف: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S7 «الأمن الجنائي» يضبط مواطناً استغل 5 منازل بمنطقة صباح الأحمد لمزاولة…: batch S7: no provider available",
+  "S1 الجلال: إطلاق خدمات منصة «التعليم العالي» اعتباراً من ديسمبر المقبل: batch S1: no provider available",
+  "S2 «الأبحاث» يطوّر أغشية نانوية مبتكرة لتعزيز كفاءة تحلية مياه البحر: batch S2: no provider available",
+  "S3 «التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027: batch S3: no provider available",
+  "S4 AUM راعٍ رئيسي لمعرض Nexus 2026: batch S4: no provider available",
+  "S5 «الملا» تشارك في ملتقى مسارات التوظيف: batch S5: no provider available",
+  "S6 «الأمن الجنائي» يضبط مواطناً استغل 5 منازل بمنطقة صباح الأحمد لمزاولة…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S7 سمو الأمير يستقبل سمو ولي العهد ورئيس الوزراء والنائب الأول ووزيري…: batch S7: no provider available",
   "S8 «الأرصاد»: طقس دافئ مع فرصة لأمطار متفرقة وغبار..و«العظمى»: 25: batch S8: no provider available",
   "S9 المتحف العلمي التربوي يثري معلومات الطلبة: batch S9: no provider available",
-  "S10 رئيس الوزراء يتسلم نسخة من كتاب «الكويت عاصمة الثقافة والإعلام العربي…: batch S10: no provider available",
-  "S11 وزير الخارجية يترأس اجتماع لجنة الحدود: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S12 النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية…: batch S12: no provider available",
+  "S10 النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية…: batch S10: no provider available",
+  "S11 رئيس الوزراء يتسلم نسخة من كتاب «الكويت عاصمة الثقافة والإعلام العربي…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S12 وزير الخارجية يترأس اجتماع لجنة الحدود: https://api.cerebras.ai/v1/chat/completions: HTTP Error 402: Payment Required",
   "S13 وزيرة الشؤون تحل مجلس «تعاونية كيفان»: batch S13: no provider available",
   "S14 «سيتي هايبرماركت» تطلق «سيتي كلوب»: batch S14: no provider available",
   "S15 بنك «تم» يدشن مشروع الشاشات الرقمية الخارجية في مدينة صباح السالم…: batch S15: no provider available",
   "S16 «بوبيان» يفتتح فرعه الجديد في «أفنتورا مول»: batch S16: no provider available",
   "S17 تعديلات قانون الشركات تدخل حيز التنفيذ: batch S17: no provider available",
-  "S18 LuLu unveils ‘WOW Style & Beauty’ with exclusive offers: batch S18: no provider available",
-  "S19 الكويت تستضيف للمرة الأولى مؤتمر القيادات الكويتية الشابة «نحو…: batch S19: no provider available",
-  "S20 «الأشغال»: إغلاق كلي من تقاطع «الرابع» مع شارع دمشق إلى تقاطع طريق…: batch S20: no provider available",
-  "S21 «شاهين» يفوز بجائزة «التأثير على السوق في الشرق الأوسط»: batch S21: no provider available",
-  "S22 الرومي يحذر من أن تقويض أمن الإمدادات سيؤدي إلى زيادة تقلب أسواق…: batch S22: no provider available",
-  "S23 «الأمن الجنائي» يضبط 5 متهمين بهتك عرض وتحرش في سوق شعبي: batch S23: no provider available",
-  "S24 «الوطني» و«فيزا» يطلقان «She’s Next in Fashion»: batch S24: no provider available",
-  "S25 «ميزان ميديكال» توزع منتجات «جونسون اند جونسون» في الكويت: batch S25: no provider available",
-  "S26 «KIB Invest» بحثت في «المستثمر المؤسسي» توجهات رؤوس الأموال على المدى…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S27 «علي الغانم وأولاده للسيارات تطلق BMW X5 الجديدة كلياً في الكويت: batch S27: no provider available",
-  "S28 «وربة» يعيّن يوسف شورجي رئيساً للمجموعة المصرفية للاستثمار: batch S28: no provider available",
-  "S1 سمو الأمير يستقبل سمو ولي العهد: batch S1: no provider available",
-  "S2 «التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027: batch S2: no provider available",
-  "S3 الجلال: إطلاق خدمات منصة «التعليم العالي» اعتباراً من ديسمبر المقبل: batch S3: no provider available",
-  "S4 «الأبحاث» يطوّر أغشية نانوية مبتكرة لتعزيز كفاءة تحلية مياه البحر: batch S4: no provider available",
-  "S5 AUM راعٍ رئيسي لمعرض Nexus 2026: batch S5: no provider available",
-  "S6 «الملا» تشارك في ملتقى مسارات التوظيف: batch S6: no provider available",
-  "S7 «الأمن الجنائي» يضبط مواطناً استغل 5 منازل بمنطقة صباح الأحمد لمزاولة…: batch S7: no provider available",
+  "S18 الكويت تستضيف للمرة الأولى مؤتمر القيادات الكويتية الشابة «نحو…: batch S18: no provider available",
+  "S19 «الأشغال»: إغلاق كلي من تقاطع «الرابع» مع شارع دمشق إلى تقاطع طريق…: batch S19: no provider available",
+  "S20 «شاهين» يفوز بجائزة «التأثير على السوق في الشرق الأوسط»: batch S20: no provider available",
+  "S21 الرومي يحذر من أن تقويض أمن الإمدادات سيؤدي إلى زيادة تقلب أسواق…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S22 «الأمن الجنائي» يضبط 5 متهمين بهتك عرض وتحرش في سوق شعبي: batch S22: no provider available",
+  "S23 «الوطني» و«فيزا» يطلقان «She’s Next in Fashion»: batch S23: no provider available",
+  "S24 «ميزان ميديكال» توزع منتجات «جونسون اند جونسون» في الكويت: batch S24: no provider available",
+  "S25 «KIB Invest» بحثت في «المستثمر المؤسسي» توجهات رؤوس الأموال على المدى…: batch S25: no provider available",
+  "S26 «علي الغانم وأولاده للسيارات تطلق BMW X5 الجديدة كلياً في الكويت: batch S26: no provider available",
+  "S27 «وربة» يعيّن يوسف شورجي رئيساً للمجموعة المصرفية للاستثمار: batch S27: no provider available",
+  "S28 «بطاقة واحدة... مكافآت أكثر» من «التجاري» و«ماستركارد»: batch S28: no provider available",
+  "S1 الجلال: إطلاق خدمات منصة «التعليم العالي» اعتباراً من ديسمبر المقبل: batch S1: no provider available",
+  "S2 «الأبحاث» يطوّر أغشية نانوية مبتكرة لتعزيز كفاءة تحلية مياه البحر: batch S2: no provider available",
+  "S3 «التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027: batch S3: no provider available",
+  "S4 AUM راعٍ رئيسي لمعرض Nexus 2026: batch S4: no provider available",
+  "S5 «الملا» تشارك في ملتقى مسارات التوظيف: batch S5: no provider available",
+  "S6 «الأمن الجنائي» يضبط مواطناً استغل 5 منازل بمنطقة صباح الأحمد لمزاولة…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S7 سمو الأمير يستقبل سمو ولي العهد ورئيس الوزراء والنائب الأول ووزيري…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
   "S8 «الأرصاد»: طقس دافئ مع فرصة لأمطار متفرقة وغبار..و«العظمى»: 25: batch S8: no provider available",
   "S9 المتحف العلمي التربوي يثري معلومات الطلبة: batch S9: no provider available",
-  "S10 رئيس الوزراء يتسلم نسخة من كتاب «الكويت عاصمة الثقافة والإعلام العربي…: batch S10: no provider available",
-  "S11 وزير الخارجية يترأس اجتماع لجنة الحدود: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S12 النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S10 النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية…: batch S10: no provider available",
+  "S11 رئيس الوزراء يتسلم نسخة من كتاب «الكويت عاصمة الثقافة والإعلام العربي…: batch S11: no provider available",
+  "S12 وزير الخارجية يترأس اجتماع لجنة الحدود: batch S12: no provider available",
   "S13 وزيرة الشؤون تحل مجلس «تعاونية كيفان»: batch S13: no provider available",
   "S14 «سيتي هايبرماركت» تطلق «سيتي كلوب»: batch S14: no provider available",
   "S15 بنك «تم» يدشن مشروع الشاشات الرقمية الخارجية في مدينة صباح السالم…: batch S15: no provider available",
-  "S16 «بوبيان» يفتتح فرعه الجديد في «أفنتورا مول»: batch S16: no provider available",
-  "S17 تعديلات قانون الشركات تدخل حيز التنفيذ: batch S17: no provider available",
-  "S18 LuLu unveils ‘WOW Style & Beauty’ with exclusive offers: batch S18: no provider available",
-  "S19 الكويت تستضيف للمرة الأولى مؤتمر القيادات الكويتية الشابة «نحو…: batch S19: no provider available",
-  "S20 «الأشغال»: إغلاق كلي من تقاطع «الرابع» مع شارع دمشق إلى تقاطع طريق…: batch S20: no provider available",
   "synthesis: synthesis: the analysis budget ran out before the call was made"
  ],
  "stories": [
-  {
-   "key": "1f9584a5334115cf",
-   "score": 22.884,
-   "sources": [
-    "الأنباء",
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "ولي العهد استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
-     "url": "https://www.alanba.com.kw/1387180",
-     "section": "official",
-     "summary": "كونا استقبل سمو ولي العهد الشيخ صباح الخالد بقصر بيان صباح أمس سمو الشيخ أحمد العبدالله رئيس مجلس الوزراء.كما استقبل سمو ولي العهد بقصر بيان صباح أمس النائب ال",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "صاحب السمو استقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
-     "url": "https://www.alanba.com.kw/1387176",
-     "section": "official",
-     "summary": "كونا استقبل صاحب السمو الأمير الشيخ مشعل الأحمد بقصر بيان صباح أمس سمو ولي العهد الشيخ صباح الخالد.كما استقبل سموه بقصر بيان صباح أمس سمو الشيخ أحمد العبدالله",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "ولي العهد يستقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
-     "url": "https://www.alanba.com.kw/1387142",
-     "section": "official",
-     "summary": "استقبل سمو ولي العهد الشيخ صباح الخالد، بقصر بيان صباح اليوم، سمو الشيخ أحمد العبدالله رئيس مجلس الوزراء.",
-     "body": "",
-     "published": "2026-11-29T11:44:10+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "الأمير يستقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
-     "url": "https://www.alanba.com.kw/1387137",
-     "section": "official",
-     "summary": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد بقصر بيان صباح اليوم سمو ولي العهد الشيخ صباح الخالد.",
-     "body": "",
-     "published": "2026-11-29T10:45:46+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "سمو الأمير يستقبل سمو ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
-     "url": "https://www.alraimedia.com/article/10884206/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%85%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B3%D9%85%D9%88-%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%88%D9%88%D8%B2%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9",
-     "section": "local",
-     "summary": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان، صباح اليوم، سمو ولي العهد الشيخ صباح الخالد الحمد الصباح.واستقبل سموه، بقصر بيان، صباح اليوم، سمو رئيس مجل...",
-     "body": "",
-     "published": "2026-11-29T13:43:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "سمو الأمير يستقبل سمو ولي العهد",
-     "url": "https://www.aljarida.com/article/151920",
-     "section": "local",
-     "summary": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان صباح اليوم، سمو ولي العهد الشيخ صباح خالد الحمد الصباح.كما استقبل سموه بقصر بيان صباح اليوم، سمو الشيخ أحمد...",
-     "body": "سموه استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية\n\nاستقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان صباح اليوم، سمو ولي العهد الشيخ صباح خالد الحمد الصباح.\n\nكما استقبل سموه بقصر بيان صباح اليوم، سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء.\n\nكما استقبل سموه بقصر بيان صباح اليوم، وزير الدفاع الشيخ عبدالله علي عبدالله السالم الصباح.\n\nواستقبل سموه بقصر بيان صباح اليوم، وزير الخارجية الشيخ جراح جابر الأحمد الصباح.",
-     "published": "2026-11-29T13:40:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "سمو الأمير يستقبل سمو ولي العهد",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "official",
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "سموه استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان صباح اليوم، سمو ولي العهد الشيخ صباح خالد الحمد الصباح. كما استقبل سموه بقصر بيان صباح اليوم، سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء. كما استقبل سموه بقصر بيان صباح اليوم، وزير الدفاع الشيخ عبدالله علي عبدالله السالم الصباح.",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: ولي العهد استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية; صاحب السمو استقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية; ولي العهد يستقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية; الأمير يستقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
-    "watch_next_en": "",
-    "summary_ar": "سموه استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان صباح اليوم، سمو ولي العهد الشيخ صباح خالد الحمد الصباح. كما استقبل سموه بقصر بيان صباح اليوم، سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء. كما استقبل سموه بقصر بيان صباح اليوم، وزير الدفاع الشيخ عبدالله علي عبدالله السالم الصباح.",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, الجريدة.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "edb6f8124b893fd5",
-   "score": 20.859,
-   "sources": [
-    "الأنباء",
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "«التطبيقي» تعلن خطة الشواغر للفصل الثاني 2026 -2027",
-     "url": "https://www.alanba.com.kw/1387201",
-     "section": "kuwait",
-     "summary": "عبدالله الراكانأعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة في عمادة القبول والتسجيل، عن فتح باب التقديم لخطة الشواغر للفصل الدراسي الثاني للعام الدراس",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2027/2026",
-     "url": "https://www.alraimedia.com/article/10884202/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D8%AA%D8%B9%D9%84%D9%86-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%BA%D8%B1-%D9%84%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-20272026",
-     "section": "local",
-     "summary": "أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2027/2026، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم...",
-     "body": "",
-     "published": "2026-11-29T12:48:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "«التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027",
-     "url": "https://www.aljarida.com/article/151916",
-     "section": "local",
-     "summary": "أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم...",
-     "body": "• التقديم يبدأ 13 ديسمبر ويستمر حتى 19 من الشهر نفسه عبر الموقع الإلكتروني • الخطة تشمل تخصصات في 5 كليات إضافة إلى تخصصات قطاع التدريب\n\nأعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم الأحد 13 ديسمبر ويستمر حتى السبت 19 ديسمبر 2026، عبر الموقع الإلكتروني للهيئة.\n\nواشارت العمادة في بيان صحافي أن الخطة تشمل تخصصات في كليات التربية الأساسية والدراسات التجارية والدراسات التكنولوجية والتمريض والعلوم الصحية، إضافة إلى تخصصات قطاع التدريب.\n\nودعت الراغبين في التقديم إلى متابعة الإعلانات الرسمية بشأن مواعيد حجز اختبارات القدرات والمقابلات الشخصية، مشيرة إلى أن بعض التخصصات تشترط اجتياز هذه الاختبارات.\n\nكما شددت على ضرورة اعتماد الطلبة المقبولين قبولهم عبر موقع الهيئة أو تطبيق «سهل» في موعد أقصاه 5 يناير 2027، تجنباً لإلغاء القبول آليا.",
-     "published": "2026-11-29T12:30:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "«التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "kuwait",
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "• التقديم يبدأ 13 ديسمبر ويستمر حتى 19 من الشهر نفسه عبر الموقع الإلكتروني • الخطة تشمل تخصصات في 5 كليات إضافة إلى تخصصات قطاع التدريب أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم الأحد 13 ديسمبر ويستمر حتى السبت 19 ديسمبر 2026، عبر الموقع الإلكتروني للهيئة. واشارت العمادة في بيان…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «التطبيقي» تعلن خطة الشواغر للفصل الثاني 2026 -2027; «التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2027/2026",
-    "watch_next_en": "",
-    "summary_ar": "• التقديم يبدأ 13 ديسمبر ويستمر حتى 19 من الشهر نفسه عبر الموقع الإلكتروني • الخطة تشمل تخصصات في 5 كليات إضافة إلى تخصصات قطاع التدريب أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم الأحد 13 ديسمبر ويستمر حتى السبت 19 ديسمبر 2026، عبر الموقع الإلكتروني للهيئة. واشارت العمادة في بيان…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, الجريدة.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
   {
    "key": "ab53d91f7e186941",
    "score": 20.859,
@@ -493,6 +314,75 @@
     "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «الأبحاث» يطوّر أغشية نانوية لتعزيز كفاءة تحلية مياه البحر; «الأبحاث» يطوّر أغشية نانوية مبتكرة لتعزيز كفاءة تحلية مياه البحر",
     "watch_next_en": "",
     "summary_ar": "أنجز معهد الكويت للأبحاث العلمية، ممثلاً بمركز أبحاث المياه، مشروعا بحثيا بعنوان «تصنيع الإطار العضوي المعدني للأغشية البوليمرية المركبة لتحلية مياه البحر عن طريق التناضح المدعوم بالضغط»، برئاسة الدكتور راجيشا كومار، وبمشاركة الدكتور منصور أحمد، الباحث الرئيسي في المشروع، وذلك في إطار جهود المعهد الرامية إلى تطوير تقنيات مبتكرة ومستدامة لتحلية المياه وتعزيز الأمن المائي في دولة الكويت. سمو الأمير يستقبل سمو ولي…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, الجريدة.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
+   "key": "edb6f8124b893fd5",
+   "score": 20.859,
+   "sources": [
+    "الأنباء",
+    "الرأي",
+    "الجريدة"
+   ],
+   "outlet_count": 3,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "«التطبيقي» تعلن خطة الشواغر للفصل الثاني 2026 -2027",
+     "url": "https://www.alanba.com.kw/1387201",
+     "section": "kuwait",
+     "summary": "عبدالله الراكانأعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة في عمادة القبول والتسجيل، عن فتح باب التقديم لخطة الشواغر للفصل الدراسي الثاني للعام الدراس",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2027/2026",
+     "url": "https://www.alraimedia.com/article/10884202/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D9%8A-%D8%AA%D8%B9%D9%84%D9%86-%D8%AE%D8%B7%D8%A9-%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%BA%D8%B1-%D9%84%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-20272026",
+     "section": "local",
+     "summary": "أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2027/2026، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم...",
+     "body": "",
+     "published": "2026-11-29T12:48:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "«التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027",
+     "url": "https://www.aljarida.com/article/151916",
+     "section": "local",
+     "summary": "أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم...",
+     "body": "• التقديم يبدأ 13 ديسمبر ويستمر حتى 19 من الشهر نفسه عبر الموقع الإلكتروني • الخطة تشمل تخصصات في 5 كليات إضافة إلى تخصصات قطاع التدريب\n\nأعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم الأحد 13 ديسمبر ويستمر حتى السبت 19 ديسمبر 2026، عبر الموقع الإلكتروني للهيئة.\n\nواشارت العمادة في بيان صحافي أن الخطة تشمل تخصصات في كليات التربية الأساسية والدراسات التجارية والدراسات التكنولوجية والتمريض والعلوم الصحية، إضافة إلى تخصصات قطاع التدريب.\n\nودعت الراغبين في التقديم إلى متابعة الإعلانات الرسمية بشأن مواعيد حجز اختبارات القدرات والمقابلات الشخصية، مشيرة إلى أن بعض التخصصات تشترط اجتياز هذه الاختبارات.\n\nكما شددت على ضرورة اعتماد الطلبة المقبولين قبولهم عبر موقع الهيئة أو تطبيق «سهل» في موعد أقصاه 5 يناير 2027، تجنباً لإلغاء القبول آليا.",
+     "published": "2026-11-29T12:30:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "«التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2026/2027",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "kuwait",
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "• التقديم يبدأ 13 ديسمبر ويستمر حتى 19 من الشهر نفسه عبر الموقع الإلكتروني • الخطة تشمل تخصصات في 5 كليات إضافة إلى تخصصات قطاع التدريب أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم الأحد 13 ديسمبر ويستمر حتى السبت 19 ديسمبر 2026، عبر الموقع الإلكتروني للهيئة. واشارت العمادة في بيان…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, الجريدة.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «التطبيقي» تعلن خطة الشواغر للفصل الثاني 2026 -2027; «التطبيقي» تعلن خطة الشواغر للفصل الدراسي الثاني 2027/2026",
+    "watch_next_en": "",
+    "summary_ar": "• التقديم يبدأ 13 ديسمبر ويستمر حتى 19 من الشهر نفسه عبر الموقع الإلكتروني • الخطة تشمل تخصصات في 5 كليات إضافة إلى تخصصات قطاع التدريب أعلنت الهيئة العامة للتعليم التطبيقي والتدريب، ممثلة بعمادة القبول والتسجيل، عن خطة الشواغر للفصل الدراسي الثاني 2026/2027، في عدد من كليات الهيئة ومعاهدها، على أن يبدأ التقديم يوم الأحد 13 ديسمبر ويستمر حتى السبت 19 ديسمبر 2026، عبر الموقع الإلكتروني للهيئة. واشارت العمادة في بيان…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, الجريدة.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
@@ -709,6 +599,98 @@
    }
   },
   {
+   "key": "91a3c3101b622320",
+   "score": 15.784,
+   "sources": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "ولي العهد استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+     "url": "https://www.alanba.com.kw/1387180",
+     "section": "official",
+     "summary": "كونا استقبل سمو ولي العهد الشيخ صباح الخالد بقصر بيان صباح أمس سمو الشيخ أحمد العبدالله رئيس مجلس الوزراء.كما استقبل سمو ولي العهد بقصر بيان صباح أمس النائب ال",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "صاحب السمو استقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+     "url": "https://www.alanba.com.kw/1387176",
+     "section": "official",
+     "summary": "كونا استقبل صاحب السمو الأمير الشيخ مشعل الأحمد بقصر بيان صباح أمس سمو ولي العهد الشيخ صباح الخالد.كما استقبل سموه بقصر بيان صباح أمس سمو الشيخ أحمد العبدالله",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "ولي العهد يستقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+     "url": "https://www.alanba.com.kw/1387142",
+     "section": "official",
+     "summary": "استقبل سمو ولي العهد الشيخ صباح الخالد، بقصر بيان صباح اليوم، سمو الشيخ أحمد العبدالله رئيس مجلس الوزراء.",
+     "body": "",
+     "published": "2026-11-29T11:44:10+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "الأمير يستقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+     "url": "https://www.alanba.com.kw/1387137",
+     "section": "official",
+     "summary": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد بقصر بيان صباح اليوم سمو ولي العهد الشيخ صباح الخالد.",
+     "body": "",
+     "published": "2026-11-29T10:45:46+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "سمو الأمير يستقبل سمو ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+     "url": "https://www.alraimedia.com/article/10884206/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%85%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%8A%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B3%D9%85%D9%88-%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%88%D9%88%D8%B2%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9",
+     "section": "local",
+     "summary": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان، صباح اليوم، سمو ولي العهد الشيخ صباح الخالد الحمد الصباح.واستقبل سموه، بقصر بيان، صباح اليوم، سمو رئيس مجل...",
+     "body": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان، صباح اليوم، سمو ولي العهد الشيخ صباح الخالد الحمد الصباح.\n\nواستقبل سموه، بقصر بيان، صباح اليوم، سمو رئيس مجلس الوزراء الشيخ أحمد العبدالله الأحمد الصباح.\n\nرئيس الوزراء استقبل الوزير العمر والوكيل المحيسن منذ 18 دقيقة الجلال: إطلاق خدمات منصة التعليم العالي على مراحل اعتبارا من ديسمبر منذ 30 دقيقة",
+     "published": "2026-11-29T13:43:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "سمو الأمير يستقبل سمو ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "official",
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان، صباح اليوم، سمو ولي العهد الشيخ صباح الخالد الحمد الصباح. واستقبل سموه، بقصر بيان، صباح اليوم، سمو رئيس مجلس الوزراء الشيخ أحمد العبدالله الأحمد الصباح. رئيس الوزراء استقبل الوزير العمر والوكيل المحيسن منذ 18 دقيقة الجلال: إطلاق خدمات منصة التعليم العالي على مراحل اعتبارا من ديسمبر منذ 30 دقيقة",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: ولي العهد استقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية; صاحب السمو استقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية; ولي العهد يستقبل رئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية; الأمير يستقبل ولي العهد ورئيس الوزراء والنائب الأول ووزيري الدفاع والخارجية",
+    "watch_next_en": "",
+    "summary_ar": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان، صباح اليوم، سمو ولي العهد الشيخ صباح الخالد الحمد الصباح. واستقبل سموه، بقصر بيان، صباح اليوم، سمو رئيس مجلس الوزراء الشيخ أحمد العبدالله الأحمد الصباح. رئيس الوزراء استقبل الوزير العمر والوكيل المحيسن منذ 18 دقيقة الجلال: إطلاق خدمات منصة التعليم العالي على مراحل اعتبارا من ديسمبر منذ 30 دقيقة",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
    "key": "e047a5336490ed40",
    "score": 15.175,
    "sources": [
@@ -821,6 +803,62 @@
    }
   },
   {
+   "key": "16f14968cbd2ecfe",
+   "score": 13.759,
+   "sources": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
+     "url": "https://www.alanba.com.kw/1387171",
+     "section": "kuwait",
+     "summary": "أجرى النائب العام المستشار أول سعد الصفران تعديلات إدارية شملت تعيين أربعة من أعضاء النيابة العامة في مناصب نواب مديري عدد من النيابات الجزئية والتخصصية، وذلك",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
+     "url": "https://www.alraimedia.com/article/10884219/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D8%A8%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%86%D9%88%D8%A7%D8%A8-%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%B2%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9",
+     "section": "local",
+     "summary": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية.ونص القرار على تعيين محمد يونس محمد الياسين...",
+     "body": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية.\n\nونص القرار على تعيين محمد يونس محمد الياسين نائباً لمدير نيابتي العاصمة ومكافحة الاتجار بالأشخاص وتهريب المهاجرين وسوق المال، وفرح عادل سالم العبدالرزاق نائباً لمدير نيابة الأموال العامة ومكافحة غسل الأموال.\n\nالخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية منذ ساعة الفليج: دعم المشاريع المبتكرة في الزراعة والمياه والطاقة والاقتصاد الدائري منذ ساعة\n\nويعمل بالقرار اعتباراً من الأول من ديسمبر 2026.",
+     "published": "2026-11-29T17:52:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "kuwait",
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية. ونص القرار على تعيين محمد يونس محمد الياسين نائباً لمدير نيابتي العاصمة ومكافحة الاتجار بالأشخاص وتهريب المهاجرين وسوق المال، وفرح عادل سالم العبدالرزاق نائباً لمدير نيابة الأموال العامة ومكافحة غسل الأموال. الخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
+    "watch_next_en": "",
+    "summary_ar": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية. ونص القرار على تعيين محمد يونس محمد الياسين نائباً لمدير نيابتي العاصمة ومكافحة الاتجار بالأشخاص وتهريب المهاجرين وسوق المال، وفرح عادل سالم العبدالرزاق نائباً لمدير نيابة الأموال العامة ومكافحة غسل الأموال. الخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
    "key": "f2a0627508bd6ad1",
    "score": 13.759,
    "sources": [
@@ -927,62 +965,6 @@
     "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: وزير الخارجية ترأس اجتماع لجنة الحدود",
     "watch_next_en": "",
     "summary_ar": "ترأس وزير الخارجية الشيخ جراح جابر الأحمد الصباح، اليوم الأحد، اجتماع لجنة الحدود الذي عقد في ديوان عام الوزارة. وقالت «الخارجية» في بيان صحافي إنه تم خلال الاجتماع بحث المواضيع المدرجة على جدول الأعمال.",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "16f14968cbd2ecfe",
-   "score": 13.759,
-   "sources": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
-     "url": "https://www.alanba.com.kw/1387171",
-     "section": "kuwait",
-     "summary": "أجرى النائب العام المستشار أول سعد الصفران تعديلات إدارية شملت تعيين أربعة من أعضاء النيابة العامة في مناصب نواب مديري عدد من النيابات الجزئية والتخصصية، وذلك",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
-     "url": "https://www.alraimedia.com/article/10884219/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7-%D8%A8%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%86%D9%88%D8%A7%D8%A8-%D9%84%D9%85%D8%AF%D9%8A%D8%B1%D9%8A-%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%B2%D8%A6%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9",
-     "section": "local",
-     "summary": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية.ونص القرار على تعيين محمد يونس محمد الياسين...",
-     "body": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية.\n\nونص القرار على تعيين محمد يونس محمد الياسين نائباً لمدير نيابتي العاصمة ومكافحة الاتجار بالأشخاص وتهريب المهاجرين وسوق المال، وفرح عادل سالم العبدالرزاق نائباً لمدير نيابة الأموال العامة ومكافحة غسل الأموال.\n\nالخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية منذ ساعة الفليج: دعم المشاريع المبتكرة في الزراعة والمياه والطاقة والاقتصاد الدائري منذ ساعة\n\nويعمل بالقرار اعتباراً من الأول من ديسمبر 2026.",
-     "published": "2026-11-29T17:52:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "kuwait",
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية. ونص القرار على تعيين محمد يونس محمد الياسين نائباً لمدير نيابتي العاصمة ومكافحة الاتجار بالأشخاص وتهريب المهاجرين وسوق المال، وفرح عادل سالم العبدالرزاق نائباً لمدير نيابة الأموال العامة ومكافحة غسل الأموال. الخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: النائب العام يصدر قراراً بتعيين نواب لمديري عدد من النيابات الجزئية والتخصصية",
-    "watch_next_en": "",
-    "summary_ar": "أصدر النائب العام المستشار أول سعد عبدالكريم الصفران، قراراً بتعيين عدد من أعضاء النيابة العامة نواباً لمديري النيابات الجزئية والتخصصية. ونص القرار على تعيين محمد يونس محمد الياسين نائباً لمدير نيابتي العاصمة ومكافحة الاتجار بالأشخاص وتهريب المهاجرين وسوق المال، وفرح عادل سالم العبدالرزاق نائباً لمدير نيابة الأموال العامة ومكافحة غسل الأموال. الخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
@@ -1262,62 +1244,6 @@
     "watch_next_en": "",
     "summary_ar": "تغييرات جوهرية في القانون الجديد تسهّل إجراءات التأسيس وتعزّز الشفافية والرقابة دخل مرسوم تعديل بعض أحكام قانون الشركات حيز التنفيذ حاملاً تغييرات جوهرية للشركات المهنية ومسؤولياتها. وأظهر المرسوم بقانون ومذكرته الإيضاحية المنشوران في «الكويت اليوم» استبدال التوثيق الرسمي لعقد الشركة بالكتابة والتوقيع، وجعل القيد أساس نفاذ العقد وتعديلاته في مواجهة الغير، والسماح بتأسيس شركات مهنية من شخص واحد، مع إعادة تنظيم ملكية…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الأنباء.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "6239b4f377bce268",
-   "score": 12.259,
-   "sources": [
-    "الرأي",
-    "Kuwait Times"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«لولو» تطلق «WOW Style & Beauty»",
-     "url": "https://www.alraimedia.com/article/10884281/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%84%D9%88%D9%84%D9%88-%D8%AA%D8%B7%D9%84%D9%82-wow-style-beauty",
-     "section": "latest",
-     "summary": "تستعد شركة لولو هايبر ماركت الكويت لتقديم احتفالية مميزة بعالم الجمال والأناقة، تجمع التألق والقيمة الاستثنائية، من خلال حملتها الترويجية الخاصة عالم العناية والعافية «WOW Style &...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "LuLu unveils ‘WOW Style & Beauty’ with exclusive offers",
-     "url": "https://kuwaittimes.com/article/54610/kuwait/lulu-unveils-wow-style-beauty-with-exclusive-offers/",
-     "section": "kuwait",
-     "summary": "KUWAIT: LuLu Hypermarket Kuwait is set to bring an exciting celebration of beauty, glamour, and exceptional value with its special ‘WOW Style &Beauty’- world of wellness, promotion...",
-     "body": "KUWAIT: LuLu Hypermarket Kuwait is set to bring an exciting celebration of beauty, glamour, and exceptional value with its special ‘WOW Style &Beauty’- world of wellness, promotion running from November 25 to December 1 across all its outlets in Kuwait, featuring exclusive offers of up to 60 percent off on selected products, exciting brand promotions, and interactive experiences for shoppers across Kuwait. The promotion was officially launched on 26 November at LuLu Hypermarket Al Rai, welcoming an exciting gathering of glamorous beauty vloggers, prominent beauty influencers, fashion enthusiasts, and popular lifestyle content creators, alongside LuLu Hypermarket Kuwait’s management team, participating brand partners, and invited guests.\n\nThe presence of these influential personalities added a touch of glamour and excitement to the occasion, creating a lively atmosphere and setting the stage for a spectacular celebration of beauty, fashion, and lifestyle.\n\nThe special promotion transforms LuLu Hypermarket outlets into vibrant beauty destinations, offering customers an opportunity to explore an extensive range of cosmetics, skincare, fragrances, personal care, and wellness products from leading international and regional brands.\n\nAs part of the promotion, customers can enjoy discounts of up to 60 percent on selected international branded perfumes, bringing an exciting opportunity to explore an impressive collection of fragrances at attractive prices. Shoppers can also benefit from special Buy 2 Get 1 Free offers on selected products from popular brands including Nivea, L’Oréal, Garnier, Johnson’s, and Listerine. The promotion also features discounts of up to 60 percent on selected personal care products, while popular skincare brands such as Neutrogena and Clean & Clear are offering discounts of up to 40 percent on selected products.\n\nCustomers can explore an impressive selection of renowned beauty and personal care brands, featuring specially curated offers across multiple categories. From everyday skincare essentials and luxurious fragrances to makeup favorites and personal grooming products, the promotion brings together quality, variety, and value. Adding excitement to the promotion, participating brands are showcasing their latest products through exclusive in-store activations, interactive demonstrations, and engaging customer experiences.\n\nBeauty experts and brand representatives are available to introduce shoppers to new products, share skincare recommendations, demonstrate makeup techniques, and provide personalized beauty advice. The ‘Style & Beauty’ promotion is sponsored by leading international, including P&G, Unilever, Nivea, Johnson’s, Colgate, L’Oréal, Garnier, Dabur, Head & Shoulders, Gillette, Dove, Lux, and Yardley. Their participation further enhances the promotion, bringing together an exceptional portfolio of trusted beauty, skincare, fragrance, and personal care brands under one roof.\n\nGeorgian ambassador highlights growing bilateral ties and investment opportunities\n\nCloudy, rainy weather from Monday to Thursday, Met Department says\n\nKPC's $16bn Shaheen pipeline deal wins Middle East market impact award",
-     "published": "2026-11-29T20:38:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "LuLu unveils ‘WOW Style & Beauty’ with exclusive offers",
-    "headline_ar": "",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "latest",
-     "kuwait"
-    ],
-    "_source": "extractive",
-    "summary_en": "KUWAIT: LuLu Hypermarket Kuwait is set to bring an exciting celebration of beauty, glamour, and exceptional value with its special ‘WOW Style &Beauty’- world of wellness, promotion running from November 25 to December 1 across all its outlets in Kuwait, featuring exclusive offers of up to 60 percent off on selected products, exciting brand promotions, and interactive experiences for shoppers across Kuwait. The…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, Kuwait Times.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «لولو» تطلق «WOW Style & Beauty»",
-    "watch_next_en": "",
-    "summary_ar": "",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, Kuwait Times.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -1911,7 +1837,7 @@
      "url": "https://www.alraimedia.com/article/10884267/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D9%85%D9%83%D8%A7%D9%81%D8%A2%D8%AA-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D9%88%D9%85%D8%A7%D8%B3%D8%AA%D8%B1%D9%83%D8%A7%D8%B1%D8%AF",
      "section": "latest",
      "summary": "حققت حملة «بطاقة واحدة... مكافآت أكثر»، التي أطلقها البنك التجاري الكويتي بالتعاون مع «ماستركارد»، انتشاراً واسعاً على مستوى الانتشار الرقمي، حيث حصدت أكثر من 5.5 مليون مشاهدة عبر...",
-     "body": "",
+     "body": "حققت حملة «بطاقة واحدة... مكافآت أكثر»، التي أطلقها البنك التجاري الكويتي بالتعاون مع «ماستركارد»، انتشاراً واسعاً على مستوى الانتشار الرقمي، حيث حصدت أكثر من 5.5 مليون مشاهدة عبر منصة يوتيوب وحدها، في مؤشر يعكس نجاح الحملة وفاعلية رسائلها التسويقية وقدرتها على الوصول إلى شريحة واسعة من الجمهور.\n\nوجاء النجاح تتويجاً للحملة التي أطلقها البنك، والتي جمعت بين مكافآت الاسترداد النقدي وفرصة الفوز بتجربة كروية استثنائية في دوري أبطال أوروبا، في إطار حرص التجاري على تقديم مزايا تجمع بين القيمة المالية والتجارب الحصرية.\n\nولم تقتصر مكافآت الحملة على الاسترداد النقدي، بل شملت أيضاً فرصة فوز 5 عملاء بتجربة حصرية، يصطحب كل منهم مرافقاً لحضور المباراة المرتقبة بين مانشستر يونايتد وبايرن ميونخ على ملعب أولد ترافورد بتاريخ 20 يناير 2027. وتشمل التجربة تذاكر السفر والإقامة الفندقية وحضور المباراة، وذلك في إطار الشراكة مع ماستركارد. وهذه التجربة مقدمة للعملاء برعاية ماستركارد، الراعي الرسمي لدوري أبطال أوروبا.\n\nوبهذه المناسبة، أعرب «التجاري» عن اعتزازه بالانتشار الواسع الذي حققته الحملة، مؤكداً أن هذه النتائج تعكس أهمية تطوير مبادرات تسويقية مبتكرة تستجيب لتطلعات العملاء وتقدم لهم قيمة مضافة. كما أشار البنك إلى الدور المحوري الذي تلعبه القنوات الرقمية ومنصات التواصل الاجتماعي في تعزيز التفاعل مع الجمهور والتعريف بالمزايا الحصرية والمنتجات والخدمات المصرفية المتميزة.",
      "published": "2026-11-29T22:00:00+03:00",
      "tier": 1
     },
@@ -1929,44 +1855,26 @@
     }
    ],
    "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "5587462e5a110e8f",
-   "score": 11.059,
-   "sources": [
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "«العجيري»: «المربعانية» تبدأ 5 ديسمبر.. إيذاناً ببدء فصل الشتاء في الكويت",
-     "url": "https://www.aljarida.com/article/151903",
-     "section": "local",
-     "summary": "كشف مركز العجيري العلمي أن موسم المربعانية يبدأ السبت 5 ديسمبر 2026، إيذاناً ببداية فصل الشتاء الفعلية في الكويت، مشيراً إلى أن درجات الحرارة قد لا تشهد انخفاضاً مباشراً خلال...",
-     "body": "",
-     "published": "2026-11-29T08:29:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«العجيري»: موسم المربعانية يبدأ 5 ديسمبر إيذاناً بدخول الشتاء فعلياً",
-     "url": "https://www.alraimedia.com/article/10884195/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%B9%D8%AC%D9%8A%D8%B1%D9%8A-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%A8%D8%B9%D8%A7%D9%86%D9%8A%D8%A9-%D9%8A%D8%A8%D8%AF%D8%A3-5-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D8%A5%D9%8A%D8%B0%D8%A7%D9%86%D8%A7-%D8%A8%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D8%B4%D8%AA%D8%A7%D8%A1-%D9%81%D8%B9%D9%84%D9%8A%D8%A7",
-     "section": "last-page",
-     "summary": "كشف مركز العجيري العلمي أن موسم المربعانية يبدأ السبت 5 ديسمبر 2026، إيذاناً ببداية فصل الشتاء الفعلية في الكويت، مشيراً إلى أن درجات الحرارة قد لا تشهد انخفاضاً مباشراً خلال الأيا...",
-     "body": "",
-     "published": "2026-11-29T08:13:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "«بطاقة واحدة... مكافآت أكثر» من «التجاري» و«ماستركارد»",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "latest",
+     "economy"
+    ],
+    "_source": "extractive",
+    "summary_en": "حققت حملة «بطاقة واحدة... مكافآت أكثر»، التي أطلقها البنك التجاري الكويتي بالتعاون مع «ماستركارد»، انتشاراً واسعاً على مستوى الانتشار الرقمي، حيث حصدت أكثر من 5.5 مليون مشاهدة عبر منصة يوتيوب وحدها، في مؤشر يعكس نجاح الحملة وفاعلية رسائلها التسويقية وقدرتها على الوصول إلى شريحة واسعة من الجمهور. وجاء النجاح تتويجاً للحملة التي أطلقها البنك، والتي جمعت بين مكافآت الاسترداد النقدي وفرصة الفوز بتجربة كروية استثنائية في…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «التجاري»: انتشار رقمي واسع لحملة «بطاقة واحدة... مكافآت أكثر»",
+    "watch_next_en": "",
+    "summary_ar": "حققت حملة «بطاقة واحدة... مكافآت أكثر»، التي أطلقها البنك التجاري الكويتي بالتعاون مع «ماستركارد»، انتشاراً واسعاً على مستوى الانتشار الرقمي، حيث حصدت أكثر من 5.5 مليون مشاهدة عبر منصة يوتيوب وحدها، في مؤشر يعكس نجاح الحملة وفاعلية رسائلها التسويقية وقدرتها على الوصول إلى شريحة واسعة من الجمهور. وجاء النجاح تتويجاً للحملة التي أطلقها البنك، والتي جمعت بين مكافآت الاسترداد النقدي وفرصة الفوز بتجربة كروية استثنائية في…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "21f38af9894f309d",
@@ -2043,8 +1951,45 @@
    "analysis": {}
   },
   {
+   "key": "2bce05bc435922af",
+   "score": 10.159,
+   "sources": [
+    "الجريدة",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "الجيش الأميركي يعلن تدمير زورق إيراني مسير في مضيق هرمز",
+     "url": "https://www.aljarida.com/article/152008",
+     "section": "world",
+     "summary": "أعلن الجيش الأميركي أنه استهدف الأحد، زورقا مسيرا إيرانيا خلال محاولته زرع ألغام بحرية في مياه مضيق هرمز.وتشهد المنطقة التي تعد ممرا حيويا للطاقة مواجهة بين واشنطن وطهران، حيث يعمل...",
+     "body": "",
+     "published": "2026-11-30T07:06:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الجيش الأميركي يعلن تدمير زورق إيراني مسير حاول زرع ألغام بحرية في مضيق هرمز",
+     "url": "https://www.alraimedia.com/article/10884306/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B2%D9%88%D8%B1%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1-%D8%AD%D8%A7%D9%88%D9%84-%D8%B2%D8%B1%D8%B9-%D8%A3%D9%84%D8%BA%D8%A7%D9%85-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2",
+     "section": "world",
+     "summary": "أعلنت القيادة المركزية الأميركية «سنتكوم» أن قواتها دمرت زورقا إيرانيا مسيرا حاول زرع ألغام بحرية في مضيق هرمز.وقالت «سنتكوم» في بيان مساء أمس الأحد إن القوات الأميركية رصدت قيام ا...",
+     "body": "",
+     "published": "2026-11-30T06:15:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "dc63fb2dbbec2be7",
-   "score": 10.458,
+   "score": 9.858,
    "sources": [
     "الأنباء",
     "الرأي"
@@ -2069,7 +2014,7 @@
      "lang": "ar",
      "title": "التحالف: تدمير 19 هدفاً مرتبطاً بإطلاق «الباليستي» و«المسيرات» و5 أهداف تشغيلية بميناء رأس عيسى",
      "url": "https://www.alraimedia.com/article/10884299/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-19-%D9%87%D8%AF%D9%81%D8%A7-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A7-%D8%A8%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%885-%D8%A3%D9%87%D8%AF%D8%A7%D9%81-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A%D8%A9-%D8%A8%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89",
-     "section": "latest",
+     "section": "world",
      "summary": "أعلنت قيادة القوات المشتركة للتحالف لدعم الشرعية في اليمن اليوم الأحد تدمير 19 هدفا ساهمت في عمليات إطلاق الصواريخ الباليستية والطائرات المسيرة إضافة إلى خمسة أهداف لقدرات تشغيلية...",
      "body": "",
      "published": "2026-11-29T23:03:00+03:00",
@@ -2081,7 +2026,7 @@
   },
   {
    "key": "d2826562357524af",
-   "score": 10.159,
+   "score": 9.559,
    "sources": [
     "الرأي",
     "الجريدة"
@@ -2094,7 +2039,7 @@
      "lang": "ar",
      "title": "طهران تراجع منظومتها الاستخبارية والبرلمان يلغي شرط... رجل الدين",
      "url": "https://www.alraimedia.com/article/10884263/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D9%8A%D9%84%D8%BA%D9%8A-%D8%B4%D8%B1%D8%B7-%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%86",
-     "section": "latest",
+     "section": "world",
      "summary": "واشنطن، طهران، دبي - رويترز، أ ف ب - أقر مجلس الشورى الإيراني، قانوناً يلغي شرط أن يكون وزير الاستخبارات رجل دين، في سابقة منذ قيام الجمهورية الإسلامية، ما يفتح الباب أمام تعيين مس...",
      "body": "",
      "published": "2026-11-29T22:00:00+03:00",
@@ -2154,40 +2099,27 @@
    "analysis": {}
   },
   {
-   "key": "2e40d00321871ac7",
-   "score": 9.159,
+   "key": "879fa9e7ffd81bf8",
+   "score": 8.077,
    "sources": [
-    "Arab Times",
-    "Kuwait Times"
+    "الأنباء"
    ],
-   "outlet_count": 2,
+   "outlet_count": 1,
    "articles": [
     {
-     "source_id": "arabtimes",
-     "source_name": "Arab Times",
-     "lang": "en",
-     "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dies at 85",
-     "url": "https://www.arabtimesonline.com/news/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-dies-at-85/",
-     "section": "latest",
-     "summary": "LOS ANGELES, Nov 29, (AP): Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as \"Surfin’ USA” and \"California Girls,” and was the group’s...",
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "وزير الصحة يبحث مع سفير بلجيكا ومدير إقليمي في «الصحة العالمية» تعزيز التعاون الصحي وتبادل الخبرات",
+     "url": "https://www.alanba.com.kw/1387276",
+     "section": "kuwait",
+     "summary": "بحث وزير الصحة الدكتور أحمد العوضي مع سفير بلجيكا لدى دولة الكويت كريستيان دومز والمدير الإقليمي لمنظمة الصحة العالمية لإقليم أوروبا الدكتور هانز كلوغه، سبل تعزيز التعاون الصحي بين الكويت وبلجيكا وتبادل الخبرات بالمجالات ذات الاهتمام المشترك.",
      "body": "",
-     "published": "2026-11-29T11:45:00+03:00",
-     "tier": 2
-    },
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Beach Boys co-founder Mike Love dies aged 85",
-     "url": "https://kuwaittimes.com/article/54576/world/beach-boys-co-founder-mike-love-dies-aged-85/",
-     "section": "latest",
-     "summary": "WASHINGTON: Mike Love, the US musician who co-founded the Beach Boys and was known for his baritone vocals and distinctive stage presence, has died aged 85, his publicist said on S...",
-     "body": "",
-     "published": "2026-11-29T08:55:00+03:00",
+     "published": "2026-11-30T07:49:59+00:00",
      "tier": 1
     }
    ],
-   "category": "Culture & Entertainment",
+   "category": "Society & Services",
    "analysis": {}
   },
   {
@@ -2251,215 +2183,35 @@
    "analysis": {}
   },
   {
-   "key": "b0ef98e57c7be782",
-   "score": 6.659,
+   "key": "1f9584a5334115cf",
+   "score": 6.734,
    "sources": [
-    "Kuwait Times"
+    "الجريدة"
    ],
    "outlet_count": 1,
    "articles": [
     {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "FM chairs border committee meet",
-     "url": "https://kuwaittimes.com/article/54628/kuwait/fm-chairs-border-committee-meet/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Foreign Minister Sheikh Jarrah Jaber Al-Ahmad Al-Sabah chaired a meeting of the border committee at the ministry's general diwan on Sunday. The foreign ministry said in a s...",
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "سمو ولي العهد يستقبل العبدالله واليوسف والعلي والجابر",
+     "url": "https://www.aljarida.com/article/151926",
+     "section": "local",
+     "summary": "استقبل سمو ولي العهد الشيخ صباح خالد الحمد الصباح، بقصر بيان صباح اليوم، سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء.كما استقبل سمو ولي العهد، بقصر بيان صباح اليوم، الشي...",
      "body": "",
-     "published": "2026-11-29T21:55:00+03:00",
+     "published": "2026-11-29T14:31:00+03:00",
      "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "6bbbc49514a32fa3",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
+    },
     {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "PM receives acting Information Minister",
-     "url": "https://kuwaittimes.com/article/54627/kuwait/pm-receives-acting-information-minister/",
-     "section": "kuwait",
-     "summary": "KUWAIT: HH the Prime Minister Sheikh Ahmad Abdullah Al-Ahmad Al-Sabah received Minister of State for Communications and Information Technology and acting Minister of Information an...",
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "سمو الأمير يستقبل سمو ولي العهد",
+     "url": "https://www.aljarida.com/article/151920",
+     "section": "local",
+     "summary": "استقبل صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح، بقصر بيان صباح اليوم، سمو ولي العهد الشيخ صباح خالد الحمد الصباح.كما استقبل سموه بقصر بيان صباح اليوم، سمو الشيخ أحمد...",
      "body": "",
-     "published": "2026-11-29T21:54:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "a373375fc62ebfde",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Key roads closed",
-     "url": "https://kuwaittimes.com/article/54626/kuwait/key-roads-closed/",
-     "section": "kuwait",
-     "summary": "KUWAIT: The ministry of public works announced a complete closure of the Fourth Ring Road from its intersection with Damascus Street to the King Fahd Road intersection towards Salm...",
-     "body": "",
-     "published": "2026-11-29T21:51:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "3eb96e2ef7935244",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "IWG explores Kuwait Times’ rich legacy and newsroom operations",
-     "url": "https://kuwaittimes.com/article/54620/kuwait/iwg-explores-kuwait-times-rich-legacy-and-newsroom-operations/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Members of the International Women’s Group (IWG), including 11 ambassadors’ wives and 24 active members, visited the Kuwait Times and Kuwait News offices on Sunday to learn...",
-     "body": "",
-     "published": "2026-11-29T21:13:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "0338546be7cd62c9",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Kuwaiti researcher urges cooperation on health threats",
-     "url": "https://kuwaittimes.com/article/54619/kuwait/kuwaiti-researcher-urges-cooperation-on-health-threats/",
-     "section": "kuwait",
-     "summary": "DOHA: Health systems must prepare for challenges they were never designed to handle, Kuwaiti researcher Dr Abdulrahman Al-Qashaan said on Sunday, calling for closer regional cooper...",
-     "body": "",
-     "published": "2026-11-29T21:12:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "13f8e50357437cd5",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Health expert urges evidence-based thinking to combat misinformation",
-     "url": "https://kuwaittimes.com/article/54618/kuwait/health-expert-urges-evidence-based-thinking-to-combat-misinformation/",
-     "section": "kuwait",
-     "summary": "KUWAIT: When scientists revise a conclusion, the first question should be what new evidence prompted the change, public health expert Dr Hamed Al-Hussaini said. He urged readers to...",
-     "body": "",
-     "published": "2026-11-29T21:08:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "ebad71d151c2b566",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "KU lecture highlights AI impersonation and online fraud",
-     "url": "https://kuwaittimes.com/article/54617/kuwait/ku-lecture-highlights-ai-impersonation-and-online-fraud/",
-     "section": "kuwait",
-     "summary": "KUWAIT: A Kuwait University lecture examined how advances in artificial intelligence are changing the tactics used in online fraud, highlighting the risks of fake links and AI-assi...",
-     "body": "",
-     "published": "2026-11-29T21:06:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "cb50cffa6c4375a5",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Kuwait advances preventive healthcare, launches diabetic foot screening clinic",
-     "url": "https://kuwaittimes.com/article/54613/kuwait/kuwait-advances-preventive-healthcare-launches-diabetic-foot-screening-clinic/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Health Minister Dr Ahmad Al-Awadhi called on Saturday for health and quality of life to guide urban planning, saying prevention, the environments people live in and the hea...",
-     "body": "",
-     "published": "2026-11-29T20:54:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "57e7df003ac2c3fb",
-   "score": 6.659,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Book fair draws 491,000 visitors, honors writers and photographers",
-     "url": "https://kuwaittimes.com/article/54612/kuwait/book-fair-draws-491000-visitors-honors-writers-and-photographers/",
-     "section": "kuwait",
-     "summary": "KUWAIT: The 49th Kuwait International Book Fair drew about 491,000 visitors over 11 days, closing on Saturday with awards for secondary school students in short fiction, poetry and...",
-     "body": "",
-     "published": "2026-11-29T20:47:00+03:00",
+     "published": "2026-11-29T13:40:00+03:00",
      "tier": 1
     }
    ],
@@ -2563,198 +2315,6 @@
    "analysis": {}
   },
   {
-   "key": "e0ecc3307df7c50f",
-   "score": 6.659,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية",
-     "url": "https://www.alraimedia.com/article/10884217/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AE%D8%A8%D9%8A%D8%B2%D9%8A-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D9%88%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
-     "section": "local",
-     "summary": "نظم مركز خدمة المجتمع والتعليم المستمر بجامعة الكويت، اليوم الأحد، محاضرة بعنوان «الأمن السيبراني والذكاء الاصطناعي التحديات والتحولات وآليات حماية الأمن الاجتماعي» بحضور نائب مدير...",
-     "body": "",
-     "published": "2026-11-29T16:46:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "d2b968da6f4a217e",
-   "score": 6.659,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الحرس الوطني يواصل برامجه التوعوية للطلبة",
-     "url": "https://www.alraimedia.com/article/10884222/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%D9%87-%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A8%D8%A9",
-     "section": "local",
-     "summary": "واصل الحرس الوطني تقديم محاضرات وبرامج توعوية، لطلبة 49 مدرسة ثانوية في مختلف المناطق التعليمية، بهدف تعزيز الوعي الوقائي لديهم، وترسيخ مفاهيم السلامة العامة، وإكسابهم المهارات الل...",
-     "body": "",
-     "published": "2026-11-29T16:45:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "ecd630a02a5338d8",
-   "score": 6.659,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الفليج: دعم المشاريع المبتكرة في الزراعة والمياه والطاقة والاقتصاد الدائري",
-     "url": "https://www.alraimedia.com/article/10884215/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%81%D9%84%D9%8A%D8%AC-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A",
-     "section": "local",
-     "summary": "قالت وزيرة الدولة لشؤون التنمية والاستدامة الدكتورة ريم الفليج، إن الاستثمار في رأس المال البشري يمثل إحدى أهم ركائز التنمية المستدامة، مشيرة إلى أن برامج الابتكار أثمرت أفكاراً وط...",
-     "body": "",
-     "published": "2026-11-29T16:45:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "e0186daa25862654",
-   "score": 6.659,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الكويت: الدولة الفلسطينية أساس السلام العادل والشامل",
-     "url": "https://www.alraimedia.com/article/10884213/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A7%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84",
-     "section": "local",
-     "summary": "جدّدت وزارة الخارجية التأكيد على موقف دولة الكويت التاريخي والثابت في دعم الشعب الفلسطيني الشقيق، وحقه في نيل كامل حقوقه المشروعة وغير القابلة للتصرف، وفي مقدمتها حقه في تقرير مصير...",
-     "body": "",
-     "published": "2026-11-29T16:45:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "fca8a03f0645114f",
-   "score": 6.659,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "الوزيرة الفليج: الاستثمار في رأس المال البشري من أهم ركائز التنمية المستدامة",
-     "url": "https://www.aljarida.com/article/151930",
-     "section": "local",
-     "summary": "قالت وزيرة الدولة لشؤون التنمية والاستدامة د. ريم الفليج اليوم الأحد إن الاستثمار في رأس المال البشري يمثل إحدى أهم ركائز التنمية المستدامة مشيرة إلى أن برامج الإبتكار أثمرت أفكارا...",
-     "body": "",
-     "published": "2026-11-29T16:37:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "fcfa221d5ed091d4",
-   "score": 6.658,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Kuwait ratifies Gulf security pact",
-     "url": "https://kuwaittimes.com/article/54624/kuwait/kuwait-ratifies-gulf-security-pact/",
-     "section": "kuwait",
-     "summary": "By B IzzakKUWAIT: An Amiri decree was published in the official gazette on Sunday to ratify the Gulf Cooperation Council (GCC) security agreement, 14 years after the pact had been...",
-     "body": "",
-     "published": "2026-11-29T21:48:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "9c79de5eac5eb7a4",
-   "score": 6.658,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Kuwait champions innovation to drive sustainable growth",
-     "url": "https://kuwaittimes.com/article/54616/kuwait/kuwait-champions-innovation-to-drive-sustainable-growth/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Investing in people is central to sustainable development, Minister of State for Development and Sustainability Affairs Dr Reem Al-Fulaij said on Sunday. She said Kuwait’s...",
-     "body": "",
-     "published": "2026-11-29T21:05:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Sport",
-   "analysis": {}
-  },
-  {
-   "key": "2a9ddeb831bebe9c",
-   "score": 6.658,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Georgian ambassador highlights growing bilateral ties and investment opportunities",
-     "url": "https://kuwaittimes.com/article/54611/kuwait/georgian-ambassador-highlights-growing-bilateral-ties-and-investment-opportunities/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Georgian Ambassador to Kuwait Noshrevan Lomtatidze visited Kuwait Times and Kuwait News, where he met Managing Editor Shakir Reshamwala to discuss the growing ties between...",
-     "body": "",
-     "published": "2026-11-29T20:39:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
    "key": "641bd96d9ee3f32e",
    "score": 6.658,
    "sources": [
@@ -2776,54 +2336,6 @@
     }
    ],
    "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "2a5ffe86e194fe73",
-   "score": 6.657,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "«المرور»لمرتادي سوق المباركية: إغلاق كلي لشارع 350 وشارع الجزائر",
-     "url": "https://www.aljarida.com/article/151931",
-     "section": "local",
-     "summary": "أعلنت الإدارة العامة للمرور لمرتادي سوق المباركية عن إغلاق كلي لشارع 350 وشارع الجزائر، مع إغلاق مداخل ومخارج الشارعين المؤديان إلى شارع علي السالم، وذلك اعتباراً من اليوم ال...",
-     "body": "",
-     "published": "2026-11-29T17:27:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "d0d5ba0da26674c5",
-   "score": 6.656,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "طقس غائم وممطر من صباح غد الاثنين حتى صباح الخميس المقبل",
-     "url": "https://www.aljarida.com/article/151932",
-     "section": "local",
-     "summary": "قال مدير ادارة الارصاد الجوية بالندب ضرار العلي ان البلاد ستتأثر بطقس غائم مصحوب بسقوط أمطار خفيفة الى متوسطة الشدة ورعدية أحيانا على بعض المناطق بدءا من صباح غد الاثنين حتى...",
-     "body": "",
-     "published": "2026-11-29T17:42:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
    "analysis": {}
   },
   {
@@ -3067,7 +2579,7 @@
    "analysis": {}
   },
   {
-   "key": "0e1d3379d8489385",
+   "key": "1565816ae23c7983",
    "score": 6.651,
    "sources": [
     "الأنباء"
@@ -3078,10 +2590,10 @@
      "source_id": "alanba",
      "source_name": "الأنباء",
      "lang": "ar",
-     "title": "الكويت: السلام العادل والدائم يقتضي إنهاء الاحتلال الإسرائيلي وتمكين الشعب الفلسطيني من حقوقه",
-     "url": "https://www.alanba.com.kw/1387174",
-     "section": "official",
-     "summary": "القاهرة - كونا أكد مندوبنا الدائم لدى جامعة الدول العربية السفير طلال المطيري أن السلام العادل والدائم يقتضي إنهاء الاحتلال الإسرائيلي وتمكين الشعب الفلسطيني م",
+     "title": "كلية الكويت التقنية تختتم «سايبرثون 2026»",
+     "url": "https://www.alanba.com.kw/1387204",
+     "section": "kuwait",
+     "summary": "اختتمت كلية الكويت التقنية ktech فعاليات النسخة الثانية من مسابقة سايبرثون 2026 Cyberthon by ktech، التي شهدت مشاركة 600 طالب وطالبة من المدارس الثانوية والجام",
      "body": "",
      "published": "2026-11-29T18:49:17+00:00",
      "tier": 1
@@ -3091,7 +2603,7 @@
    "analysis": {}
   },
   {
-   "key": "9db8ec5c9e9bdfa7",
+   "key": "15adeee48a924573",
    "score": 6.651,
    "sources": [
     "الأنباء"
@@ -3102,34 +2614,10 @@
      "source_id": "alanba",
      "source_name": "الأنباء",
      "lang": "ar",
-     "title": "بالفيديو.. «الغذاء والتغذية» تغلق منشآت مخالفة في «الفروانية» وتحيلها إلى النيابة",
-     "url": "https://www.alanba.com.kw/1387168",
+     "title": "وكيل «الدفاع»: موقف الكويت داعم لجهود حظر الأسلحة الكيميائية وخلو المنطقة من «الدمار الشامل»",
+     "url": "https://www.alanba.com.kw/1387179",
      "section": "kuwait",
-     "summary": "ندى أبونصرنفذت الهيئة العامة للغذاء والتغذية، ممثلة بقطاع التفتيش والرقابة، جولة ميدانية تفتيشية على المنشآت الغذائية في محافظة الفروانية، للوقوف على مدى التزا",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "e686c207b26bac63",
-   "score": 6.651,
-   "sources": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "الكويت تحظر استحداث وإنتاج وتخزين واستعمال ونقل الأسلحة الكيميائية",
-     "url": "https://www.alanba.com.kw/1387182",
-     "section": "kuwait",
-     "summary": "العقوبة على المخالفين بالحبس مدة لا تقل عن 5 سنوات ولا تزيد على 15 سنةالإعفاء من العقوبات إذا بادر الجاني بإبلاغ السلطات المختصة قبل بدء تنفيذ الجريمة وقيام ال",
+     "summary": "كونا أكد وكيل وزارة الدفاع رئيس اللجنة الوطنية لحظر الأسلحة الكيميائية الشيخ د. عبدالله المشعل موقف دولة الكويت الثابت والداعم للجهود الدولية الرامية إلى حظر ا",
      "body": "",
      "published": "2026-11-29T18:49:17+00:00",
      "tier": 1
@@ -3139,7 +2627,7 @@
    "analysis": {}
   },
   {
-   "key": "52a0d7a77e5e41e5",
+   "key": "c925d30be44164c5",
    "score": 6.651,
    "sources": [
     "الأنباء"
@@ -3150,82 +2638,10 @@
      "source_id": "alanba",
      "source_name": "الأنباء",
      "lang": "ar",
-     "title": "مطار القاهرة الدولي يتيح خدمة إصدار التأشيرة إلكترونياً عند الوصول",
-     "url": "https://www.alanba.com.kw/1387187",
+     "title": "الفليج: برامج الابتكار أثمرت أفكاراً تحولت لمشاريع قابلة للتطبيق وكفاءات شبابية وصلت منصات دولية",
+     "url": "https://www.alanba.com.kw/1387173",
      "section": "kuwait",
-     "summary": "القاهرة - ناهد إمامأتاح مطار القاهرة الدولي، بالتعاون مع وزارة السياحة والآثار والجهات المعنية، خدمة إصدار التأشيرة عند الوصول إلكترونيا، بما يسهم في تبسيط إجر",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "16f23432dd861e70",
-   "score": 6.651,
-   "sources": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "فقدان شهادة الجنسية الكويتية من 27 شخصاً",
-     "url": "https://www.alanba.com.kw/1387251",
-     "section": "kuwait",
-     "summary": "صدر قرار اللجنة العليا لتحقيق الجنسية الكويتية رقم (115/22) لسنة 2026 بفقدان شهادة الجنسية الكويتية من 27 شخصا، وذلك استنادا إلى المادة 11 من المرسوم الأميري ر",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "0b6a9f2a21ca670f",
-   "score": 6.651,
-   "sources": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "«صباح الأحمد للموهبة والإبداع»: فعالية يوم الأثر 2026 فرصة لصقل مهارات الطلبة العلمية والعملية",
-     "url": "https://www.alanba.com.kw/1387207",
-     "section": "kuwait",
-     "summary": "كونا أكد مركز صباح الأحمد للموهبة والإبداع أحد مراكز مؤسسة الكويت للتقدم العلمي أن فعالية يوم الأثر 2026 تمثل فرصة لاستعراض النتائج الملموسة للبرامج والمبادرات",
-     "body": "",
-     "published": "2026-11-29T18:49:17+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "3ac3c4a11e5c2358",
-   "score": 6.651,
-   "sources": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "مرسوم بتعديل قانون التوثيق: إلزام المقبلين على الزواج ببرنامج تأهيل",
-     "url": "https://www.alanba.com.kw/1387208",
-     "section": "kuwait",
-     "summary": "استمرار العدل في توثيق عقود الشركات وتعديلاتها حتى بدء الوحدة المختصة في التجارة بأعمالهاإجازة التوثيق الإلكتروني عن بعد وتسوية المنازعات الأسرية قبل توثيق الط",
+     "summary": "كونا قالت وزيرة الدولة لشؤون التنمية والاستدامة د. ريم الفليج أمس الأحد إن الاستثمار في رأس المال البشري يمثل إحدى أهم ركائز التنمية المستدامة، مشيرة إلى أن بر",
      "body": "",
      "published": "2026-11-29T18:49:17+00:00",
      "tier": 1
@@ -3283,7 +2699,7 @@
    "analysis": {}
   },
   {
-   "key": "c925d30be44164c5",
+   "key": "0b6a9f2a21ca670f",
    "score": 6.651,
    "sources": [
     "الأنباء"
@@ -3294,10 +2710,58 @@
      "source_id": "alanba",
      "source_name": "الأنباء",
      "lang": "ar",
-     "title": "الفليج: برامج الابتكار أثمرت أفكاراً تحولت لمشاريع قابلة للتطبيق وكفاءات شبابية وصلت منصات دولية",
-     "url": "https://www.alanba.com.kw/1387173",
+     "title": "«صباح الأحمد للموهبة والإبداع»: فعالية يوم الأثر 2026 فرصة لصقل مهارات الطلبة العلمية والعملية",
+     "url": "https://www.alanba.com.kw/1387207",
      "section": "kuwait",
-     "summary": "كونا قالت وزيرة الدولة لشؤون التنمية والاستدامة د. ريم الفليج أمس الأحد إن الاستثمار في رأس المال البشري يمثل إحدى أهم ركائز التنمية المستدامة، مشيرة إلى أن بر",
+     "summary": "كونا أكد مركز صباح الأحمد للموهبة والإبداع أحد مراكز مؤسسة الكويت للتقدم العلمي أن فعالية يوم الأثر 2026 تمثل فرصة لاستعراض النتائج الملموسة للبرامج والمبادرات",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {}
+  },
+  {
+   "key": "9db8ec5c9e9bdfa7",
+   "score": 6.651,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "بالفيديو.. «الغذاء والتغذية» تغلق منشآت مخالفة في «الفروانية» وتحيلها إلى النيابة",
+     "url": "https://www.alanba.com.kw/1387168",
+     "section": "kuwait",
+     "summary": "ندى أبونصرنفذت الهيئة العامة للغذاء والتغذية، ممثلة بقطاع التفتيش والرقابة، جولة ميدانية تفتيشية على المنشآت الغذائية في محافظة الفروانية، للوقوف على مدى التزا",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "Security & Courts",
+   "analysis": {}
+  },
+  {
+   "key": "16f23432dd861e70",
+   "score": 6.651,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "فقدان شهادة الجنسية الكويتية من 27 شخصاً",
+     "url": "https://www.alanba.com.kw/1387251",
+     "section": "kuwait",
+     "summary": "صدر قرار اللجنة العليا لتحقيق الجنسية الكويتية رقم (115/22) لسنة 2026 بفقدان شهادة الجنسية الكويتية من 27 شخصا، وذلك استنادا إلى المادة 11 من المرسوم الأميري ر",
      "body": "",
      "published": "2026-11-29T18:49:17+00:00",
      "tier": 1
@@ -3307,7 +2771,7 @@
    "analysis": {}
   },
   {
-   "key": "15adeee48a924573",
+   "key": "52a0d7a77e5e41e5",
    "score": 6.651,
    "sources": [
     "الأنباء"
@@ -3318,10 +2782,10 @@
      "source_id": "alanba",
      "source_name": "الأنباء",
      "lang": "ar",
-     "title": "وكيل «الدفاع»: موقف الكويت داعم لجهود حظر الأسلحة الكيميائية وخلو المنطقة من «الدمار الشامل»",
-     "url": "https://www.alanba.com.kw/1387179",
+     "title": "مطار القاهرة الدولي يتيح خدمة إصدار التأشيرة إلكترونياً عند الوصول",
+     "url": "https://www.alanba.com.kw/1387187",
      "section": "kuwait",
-     "summary": "كونا أكد وكيل وزارة الدفاع رئيس اللجنة الوطنية لحظر الأسلحة الكيميائية الشيخ د. عبدالله المشعل موقف دولة الكويت الثابت والداعم للجهود الدولية الرامية إلى حظر ا",
+     "summary": "القاهرة - ناهد إمامأتاح مطار القاهرة الدولي، بالتعاون مع وزارة السياحة والآثار والجهات المعنية، خدمة إصدار التأشيرة عند الوصول إلكترونيا، بما يسهم في تبسيط إجر",
      "body": "",
      "published": "2026-11-29T18:49:17+00:00",
      "tier": 1
@@ -3331,7 +2795,7 @@
    "analysis": {}
   },
   {
-   "key": "1565816ae23c7983",
+   "key": "e686c207b26bac63",
    "score": 6.651,
    "sources": [
     "الأنباء"
@@ -3342,10 +2806,58 @@
      "source_id": "alanba",
      "source_name": "الأنباء",
      "lang": "ar",
-     "title": "كلية الكويت التقنية تختتم «سايبرثون 2026»",
-     "url": "https://www.alanba.com.kw/1387204",
+     "title": "الكويت تحظر استحداث وإنتاج وتخزين واستعمال ونقل الأسلحة الكيميائية",
+     "url": "https://www.alanba.com.kw/1387182",
      "section": "kuwait",
-     "summary": "اختتمت كلية الكويت التقنية ktech فعاليات النسخة الثانية من مسابقة سايبرثون 2026 Cyberthon by ktech، التي شهدت مشاركة 600 طالب وطالبة من المدارس الثانوية والجام",
+     "summary": "العقوبة على المخالفين بالحبس مدة لا تقل عن 5 سنوات ولا تزيد على 15 سنةالإعفاء من العقوبات إذا بادر الجاني بإبلاغ السلطات المختصة قبل بدء تنفيذ الجريمة وقيام ال",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "3ac3c4a11e5c2358",
+   "score": 6.651,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "مرسوم بتعديل قانون التوثيق: إلزام المقبلين على الزواج ببرنامج تأهيل",
+     "url": "https://www.alanba.com.kw/1387208",
+     "section": "kuwait",
+     "summary": "استمرار العدل في توثيق عقود الشركات وتعديلاتها حتى بدء الوحدة المختصة في التجارة بأعمالهاإجازة التوثيق الإلكتروني عن بعد وتسوية المنازعات الأسرية قبل توثيق الط",
+     "body": "",
+     "published": "2026-11-29T18:49:17+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "0e1d3379d8489385",
+   "score": 6.651,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "الكويت: السلام العادل والدائم يقتضي إنهاء الاحتلال الإسرائيلي وتمكين الشعب الفلسطيني من حقوقه",
+     "url": "https://www.alanba.com.kw/1387174",
+     "section": "official",
+     "summary": "القاهرة - كونا أكد مندوبنا الدائم لدى جامعة الدول العربية السفير طلال المطيري أن السلام العادل والدائم يقتضي إنهاء الاحتلال الإسرائيلي وتمكين الشعب الفلسطيني م",
      "body": "",
      "published": "2026-11-29T18:49:17+00:00",
      "tier": 1
@@ -3595,7 +3107,103 @@
    "analysis": {}
   },
   {
-   "key": "4b27eaaa1f987d6d",
+   "key": "e0ecc3307df7c50f",
+   "score": 6.059,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الخبيزي: ضرورة التحقق من مصادر المعلومات والروابط والحسابات الإلكترونية",
+     "url": "https://www.alraimedia.com/article/10884217/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AE%D8%A8%D9%8A%D8%B2%D9%8A-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%A8%D8%B7-%D9%88%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9",
+     "section": "local",
+     "summary": "نظم مركز خدمة المجتمع والتعليم المستمر بجامعة الكويت، اليوم الأحد، محاضرة بعنوان «الأمن السيبراني والذكاء الاصطناعي التحديات والتحولات وآليات حماية الأمن الاجتماعي» بحضور نائب مدير...",
+     "body": "",
+     "published": "2026-11-29T16:46:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "d2b968da6f4a217e",
+   "score": 6.059,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الحرس الوطني يواصل برامجه التوعوية للطلبة",
+     "url": "https://www.alraimedia.com/article/10884222/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%D9%87-%D8%A7%D9%84%D8%AA%D9%88%D8%B9%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%B7%D9%84%D8%A8%D8%A9",
+     "section": "local",
+     "summary": "واصل الحرس الوطني تقديم محاضرات وبرامج توعوية، لطلبة 49 مدرسة ثانوية في مختلف المناطق التعليمية، بهدف تعزيز الوعي الوقائي لديهم، وترسيخ مفاهيم السلامة العامة، وإكسابهم المهارات الل...",
+     "body": "",
+     "published": "2026-11-29T16:45:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {}
+  },
+  {
+   "key": "ecd630a02a5338d8",
+   "score": 6.059,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الفليج: دعم المشاريع المبتكرة في الزراعة والمياه والطاقة والاقتصاد الدائري",
+     "url": "https://www.alraimedia.com/article/10884215/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%81%D9%84%D9%8A%D8%AC-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%8A",
+     "section": "local",
+     "summary": "قالت وزيرة الدولة لشؤون التنمية والاستدامة الدكتورة ريم الفليج، إن الاستثمار في رأس المال البشري يمثل إحدى أهم ركائز التنمية المستدامة، مشيرة إلى أن برامج الابتكار أثمرت أفكاراً وط...",
+     "body": "",
+     "published": "2026-11-29T16:45:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Economy & Business",
+   "analysis": {}
+  },
+  {
+   "key": "e0186daa25862654",
+   "score": 6.059,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الكويت: الدولة الفلسطينية أساس السلام العادل والشامل",
+     "url": "https://www.alraimedia.com/article/10884213/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A7%D8%B3-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84",
+     "section": "local",
+     "summary": "جدّدت وزارة الخارجية التأكيد على موقف دولة الكويت التاريخي والثابت في دعم الشعب الفلسطيني الشقيق، وحقه في نيل كامل حقوقه المشروعة وغير القابلة للتصرف، وفي مقدمتها حقه في تقرير مصير...",
+     "body": "",
+     "published": "2026-11-29T16:45:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "fca8a03f0645114f",
    "score": 6.059,
    "sources": [
     "الجريدة"
@@ -3606,16 +3214,16 @@
      "source_id": "aljarida",
      "source_name": "الجريدة",
      "lang": "ar",
-     "title": "سمو ولي العهد يستقبل العبدالله واليوسف والعلي والجابر",
-     "url": "https://www.aljarida.com/article/151926",
+     "title": "الوزيرة الفليج: الاستثمار في رأس المال البشري من أهم ركائز التنمية المستدامة",
+     "url": "https://www.aljarida.com/article/151930",
      "section": "local",
-     "summary": "استقبل سمو ولي العهد الشيخ صباح خالد الحمد الصباح، بقصر بيان صباح اليوم، سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء.كما استقبل سمو ولي العهد، بقصر بيان صباح اليوم، الشي...",
+     "summary": "قالت وزيرة الدولة لشؤون التنمية والاستدامة د. ريم الفليج اليوم الأحد إن الاستثمار في رأس المال البشري يمثل إحدى أهم ركائز التنمية المستدامة مشيرة إلى أن برامج الإبتكار أثمرت أفكارا...",
      "body": "",
-     "published": "2026-11-29T14:31:00+03:00",
+     "published": "2026-11-29T16:37:00+03:00",
      "tier": 1
     }
    ],
-   "category": "Government & Politics",
+   "category": "Economy & Business",
    "analysis": {}
   },
   {
@@ -3715,30 +3323,6 @@
    "analysis": {}
   },
   {
-   "key": "73479d5b003d3d20",
-   "score": 6.059,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "الكويت تجدد دعمها لحقوق الفلسطينيين وإقامة دولتهم المستقلة",
-     "url": "https://www.aljarida.com/article/151905",
-     "section": "local",
-     "summary": "بمناسبة اليوم الدولي للتضامن مع الشعب الفلسطيني، الذي يصادف 29 نوفمبر من كل عام، جددت وزارة الخارجية التأكيد على موقف دولة الكويت التاريخي والثابت في دعم الشعب الفلسطيني الشقيق وحق...",
-     "body": "",
-     "published": "2026-11-29T09:38:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
    "key": "cb3326e02a64c91b",
    "score": 6.058,
    "sources": [
@@ -3787,32 +3371,8 @@
    "analysis": {}
   },
   {
-   "key": "1c2afd2a5b24da9b",
-   "score": 6.058,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الكويت تجدد موقفها التاريخي الثابت في دعم الشعب الفلسطيني",
-     "url": "https://www.alraimedia.com/article/10884197/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AC%D8%AF%D8%AF-%D9%85%D9%88%D9%82%D9%81%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D8%A7%D9%84%D8%AB%D8%A7%D8%A8%D8%AA-%D9%81%D9%8A-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A",
-     "section": "local",
-     "summary": "جددت وزارة الخارجية التأكيد على موقف دولة الكويت التاريخي والثابت في دعم الشعب الفلسطيني الشقيق وحقه في نيل كامل حقوقه المشروعة وغير القابلة للتصرف، وفي مقدمتها حقه في تقرير مصيره...",
-     "body": "",
-     "published": "2026-11-29T09:37:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "009d36cf9a5f6e7b",
-   "score": 6.058,
+   "key": "2a5ffe86e194fe73",
+   "score": 6.057,
    "sources": [
     "الجريدة"
    ],
@@ -3822,12 +3382,36 @@
      "source_id": "aljarida",
      "source_name": "الجريدة",
      "lang": "ar",
-     "title": "طقس اليوم.. دافئ وغائم نهاراً ومائل للبرودة ليلاً",
-     "url": "https://www.aljarida.com/article/151902",
+     "title": "«المرور»لمرتادي سوق المباركية: إغلاق كلي لشارع 350 وشارع الجزائر",
+     "url": "https://www.aljarida.com/article/151931",
      "section": "local",
-     "summary": "توقعت إدارة الأرصاد الجوية أن يسود البلاد اليوم الأحد طقس دافئ وغائم جزئياً إلى غائم، مع رطوبة نسبية على المناطق الساحلية، ودرجة حرارة عظمى تبلغ 27 درجة مئوية، فيما تسجل الصغرى 11...",
+     "summary": "أعلنت الإدارة العامة للمرور لمرتادي سوق المباركية عن إغلاق كلي لشارع 350 وشارع الجزائر، مع إغلاق مداخل ومخارج الشارعين المؤديان إلى شارع علي السالم، وذلك اعتباراً من اليوم ال...",
      "body": "",
-     "published": "2026-11-29T08:15:00+03:00",
+     "published": "2026-11-29T17:27:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Economy & Business",
+   "analysis": {}
+  },
+  {
+   "key": "d0d5ba0da26674c5",
+   "score": 6.056,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "طقس غائم وممطر من صباح غد الاثنين حتى صباح الخميس المقبل",
+     "url": "https://www.aljarida.com/article/151932",
+     "section": "local",
+     "summary": "قال مدير ادارة الارصاد الجوية بالندب ضرار العلي ان البلاد ستتأثر بطقس غائم مصحوب بسقوط أمطار خفيفة الى متوسطة الشدة ورعدية أحيانا على بعض المناطق بدءا من صباح غد الاثنين حتى...",
+     "body": "",
+     "published": "2026-11-29T17:42:00+03:00",
      "tier": 1
     }
    ],
@@ -3955,6 +3539,54 @@
    "analysis": {}
   },
   {
+   "key": "912222f9f72bf821",
+   "score": 5.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "هجمات نفذها الجيش في ميانمار قتلت عشرات في راخين وكايا",
+     "url": "https://www.alraimedia.com/article/10884309/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D9%86%D9%81%D8%B0%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%81%D9%8A-%D9%85%D9%8A%D8%A7%D9%86%D9%85%D8%A7%D8%B1-%D9%82%D8%AA%D9%84%D8%AA-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B1%D8%A7%D8%AE%D9%8A%D9%86-%D9%88%D9%83%D8%A7%D9%8A%D8%A7",
+     "section": "world",
+     "summary": "ذكر سكان ​وأحد العاملين في مجال الإغاثة في ميانمار أن 49 قتيلا ⁠وأكثر من 90 مصابا سقطوا في غارات جوية وقصف ​مدفعي من تنفيذ الجيش، وذلك في هجمات منفصلة استهدفت مناطق في ولايتي راخين...",
+     "body": "",
+     "published": "2026-11-30T09:10:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "23134ad7d1e7573e",
+   "score": 5.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "رئيس إندونيسيا يتهم قائد الشرطة السابق بالتآمر لعزله وقتله",
+     "url": "https://www.alraimedia.com/article/10884308/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D9%8A%D8%AA%D9%87%D9%85-%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%A8%D8%A7%D9%84%D8%AA%D8%A2%D9%85%D8%B1-%D9%84%D8%B9%D8%B2%D9%84%D9%87-%D9%88%D9%82%D8%AA%D9%84%D9%87",
+     "section": "world",
+     "summary": "⁠اتهم الرئيس الإندونيسي برابوو سوبيانتو ​قائدا سابقا للشرطة بالوقوف وراء مؤامرة تهدف إلى زعزعة استقرار ⁠الحكومة وإقالته من منصبه و«قتله»، وذلك في أول تصريح ​له يتحدث فيه بالتفصيل ع...",
+     "body": "",
+     "published": "2026-11-30T08:13:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "1db0eed99722c195",
    "score": 5.9,
    "sources": [
@@ -4020,54 +3652,6 @@
      "summary": "قد لا تقتصر فوائد الأنظمة الغذائية الغنية بالأطعمة النباتية على حماية القلب وتحسين الوزن، بل قد تمتد أيضاً إلى الكبد. فقد ربطت دراسة بريطانية واسعة بين الالتزام بحمية «النظام الغذا...",
      "body": "",
      "published": "2026-11-30T03:25:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "294e7291b17fd83e",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "إسبانيا.. اليمين واليمين المتطرف يحققان غالبية مطلقة في الانتخابات",
-     "url": "https://www.alraimedia.com/article/10884301/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%8A%D8%AD%D9%82%D9%82%D8%A7%D9%86-%D8%BA%D8%A7%D9%84%D8%A8%D9%8A%D8%A9-%D9%85%D8%B7%D9%84%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA",
-     "section": "latest",
-     "summary": "فاز الحزب الشعبي اليميني بزعامة ألبرتو نونييز فييخو في الانتخابات التشريعية المبكرة في إسبانيا متقدماً على الاشتراكيين بقيادة رئيس الوزراء بيدرو سانشيز، وسيحقق مع اليمين المتطرف ال...",
-     "body": "",
-     "published": "2026-11-30T01:22:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "2ebc17af9689006f",
-   "score": 5.755,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "زعيم كوريا الشمالية يدعو إلى توسيع نطاق التدريب على الصواريخ وأنظمة الأسلحة",
-     "url": "https://www.alraimedia.com/article/10884304/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B2%D8%B9%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D8%B7%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%88%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9",
-     "section": "latest",
-     "summary": "ذكرت وكالة ​الأنباء المركزية الكورية ‌الحكومية اليوم الاثنين أن الزعيم الكوري الشمالي كيم ⁠جونغ أون دعا ⁠إلى توسيع نطاق ⁠تدريب ‌خبراء أنظمة الأسلحة وقوات الصواريخ خلال زي...",
-     "body": "",
-     "published": "2026-11-30T04:38:00+03:00",
      "tier": 1
     }
    ],
@@ -4195,51 +3779,39 @@
    "analysis": {}
   },
   {
-   "key": "291c7352c1e59bea",
-   "score": 5.451,
+   "key": "3edbdf59ae4c9477",
+   "score": 5.234,
    "sources": [
-    "الأنباء"
+    "Kuwait Times"
    ],
    "outlet_count": 1,
    "articles": [
     {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "«التحالف» يعلن تنفيذ رد عسكري على ميليشيا الحوثي",
-     "url": "https://www.alanba.com.kw/1387210",
-     "section": "gulf",
-     "summary": "باكستان ترسل قواتإلى السعودية في إطار التعاون الدفاعيعواصم - وكالاتأعلن تحالف دعم الشرعية في اليمن أمس تنفيذ عملية عسكرية ضد ميليشيا الحوثي الإرهابية، طالبا من",
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "One killed in Bangladesh clashes ahead of Hasina's planned return",
+     "url": "https://kuwaittimes.com/article/54582/world/one-killed-in-bangladesh-clashes-ahead-of-hasinas-planned-return/",
+     "section": "latest",
+     "summary": "GOPALGANJ, Bangladesh: Supporters of ousted Bangladeshi Prime Minister Sheikh Hasina clashed with rival groups in her hometown on Sunday, with some carrying machetes and setting fi...",
      "body": "",
-     "published": "2026-11-29T22:47:31+00:00",
+     "published": "2026-11-29T14:17:00+03:00",
      "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "379d071348243855",
-   "score": 5.4,
-   "sources": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "articles": [
+    },
     {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "\"التحالف\": تدمير 16 هدفاً عسكرياً للحوثيين في صنعاء وصعدة وعمران باليمن",
-     "url": "https://www.alanba.com.kw/1387264",
-     "section": "gulf",
-     "summary": "",
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "One killed in Bangladesh clashes ahead of Hasina's planned return",
+     "url": "https://kuwaittimes.com/article/54582/top-stories/one-killed-in-bangladesh-clashes-ahead-of-hasinas-planned-return/",
+     "section": "top-stories",
+     "summary": "GOPALGANJ, Bangladesh: Supporters of ousted Bangladeshi Prime Minister Sheikh Hasina clashed with rival groups in her hometown on Sunday, with some carrying machetes and setting fi...",
      "body": "",
-     "published": "2026-11-29T21:15:17+00:00",
+     "published": "2026-11-29T14:17:00+03:00",
      "tier": 1
     }
    ],
-   "category": "World & Region",
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -4260,30 +3832,6 @@
      "summary": "ذكرت وكالة الأنباء المركزية الكورية الرسمية يوم الاثنين أن الزعيم الكوري الشمالي كيم جونج ⁠أون سيزور الصين قريبا بدعوة من الرئيس ⁠الصيني شي جين بينغ.وأفادت وكالة أنباء شينخوا الصين...",
      "body": "",
      "published": "2026-11-30T04:53:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "43bfc03d2eb25f5f",
-   "score": 5.159,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "المحافظون واليمين المتطرف يتجهون للفوز في الانتخابات البرلمانية الإسبانية بعد فرز 90 % من الأصوات",
-     "url": "https://www.aljarida.com/article/152001",
-     "section": "world",
-     "summary": "مع فرز 90% من الأصوات في إسبانيا، يتجه المحافظون واليمين المتطرف للفوز في الانتخابات والإطاحة ببيدرو سانشيز.هذا الخبر من وكالة أسوشيتد برس (أ ب) ترجمه من الإنجليزية محرر من وكالة ا...",
-     "body": "",
-     "published": "2026-11-30T01:33:00+03:00",
      "tier": 1
     }
    ],
@@ -4627,126 +4175,6 @@
    "analysis": {}
   },
   {
-   "key": "fd3c9050ef83b7c9",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "قوات باكستانية إلى السعودية في إطار التعاون الدفاعي",
-     "url": "https://www.alraimedia.com/article/10884265/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%82%D9%88%D8%A7%D8%AA-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A",
-     "section": "latest",
-     "summary": "أعلن الجيش الباكستاني، إرسال قوات عسكرية إلى السعودية، في خطوة تهدف إلى دعم القدرات الدفاعية للمملكة وتعزيز أمنها وسيادتها، بموجب ترتيبات التعاون الدفاعي القائمة.وفي وقت نفّذ تحالف...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "6897e772947f0cdb",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "النيابة العامة العسكرية الإسرائيلية ستطلب للمرة الأولى إعدام فلسطيني قتل مستوطناً",
-     "url": "https://www.alraimedia.com/article/10884262/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B3%D8%AA%D8%B7%D9%84%D8%A8-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D9%82%D8%AA%D9%84-%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D8%A7",
-     "section": "latest",
-     "summary": "القدس - أ ف ب - أبلغت النيابة العسكرية الإسرائيلية عائلة إسرائيلي قُتل على يد فلسطيني في سبتمبر الماضي، أنها تعتزم المطالبة بإنزال عقوبة الإعدام بحق القاتل.وأعلن الجيش في بيان، الأ...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "14c273288b368668",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«حزب الله» يُكاسِر الدولة ويوغل في تخريب علاقاتها الخليجية",
-     "url": "https://www.alraimedia.com/article/10884261/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%83%D8%A7%D8%B3%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D9%8A%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%AA%D8%AE%D8%B1%D9%8A%D8%A8-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9",
-     "section": "latest",
-     "summary": "كلما تَقَدَّم لبنان خطوةً على طريقِ الحدّ من أضرارِ رَبْطِه بالمحور الإيراني ومسار المساسِ بأمن دول الخليج العربي، أعاده «حزب الله» خطوتين إلى الوراء، في تظهيرٍ متجدّد لواقع العربة...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Sport",
-   "analysis": {}
-  },
-  {
-   "key": "8380463668cffe66",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "من التحذيرات النووية إلى الأسلحة الكيماوية... نتنياهو يسعى لحرب أخرى على إيران",
-     "url": "https://www.alraimedia.com/article/10884260/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B5%D8%A9/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D8%AE%D8%B1%D9%89-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
-     "section": "latest",
-     "summary": "يضغط رئيس الوزراء الإسرائيلي المنتهية ولايته بنيامين نتنياهو، من أجل شنّ حملة عسكرية أخرى ضد إيران، بينما عرض على رئيس الحكومة المُكلف غادي آيزنكوت، تولي رئاسة الوزراء أولاً في اتف...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "376cc629c0a6bee9",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "السيسي يؤكد الدور «المحوري» للبرلمان العربي في الحفاظ على وحدة الصف ومواجهة التحديات",
-     "url": "https://www.alraimedia.com/article/10884259/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%AD%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D9%81%D8%A7%D8%B8-%D8%B9%D9%84%D9%89-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D9%88%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA",
-     "section": "latest",
-     "summary": "أكد الرئيس عبدالفتاح السيسي، «أهمية تعزيز دور البرلمان العربي في تسليط الضوء على التحديات التي تواجه الأمة العربية وبحث الحلول المستدامة لها»، مشيراً إلى «أهمية توسيع التعاون المؤس...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
    "key": "f9d361fbb970bb63",
    "score": 5.159,
    "sources": [
@@ -4786,78 +4214,6 @@
      "url": "https://www.alraimedia.com/article/10884257/%D9%81%D9%86%D9%88%D9%86/%D8%AE%D8%A7%D9%84%D8%AF-%D8%A3%D9%85%D9%8A%D9%86-%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D9%8A-%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B9%D8%A7%D8%AF%D9%8A%D8%A9-%D8%AC%D8%AF%D8%A7-%D8%AA%D8%B3%D9%83%D9%8A%D8%B1-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86",
      "section": "latest",
      "summary": "عبّر الفنان خالد أمين عن سعادته واعتزازه بالمشاركة في فيلم «حياة عادية جداً»، واصفاً إياه بأنه من التجارب السينمائية الجميلة التي تشرّف من خلالها بتمثيل دولة قطر، وتجسيد شخصية مواط...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "0394711aa7a0cdd2",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "مكمل غذائي يحارب القلق ويعزز القدرات المعرفية",
-     "url": "https://www.alraimedia.com/article/10884256/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%85%D9%83%D9%85%D9%84-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A-%D9%8A%D8%AD%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D9%82%D9%84%D9%82-%D9%88%D9%8A%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D9%8A%D8%A9",
-     "section": "latest",
-     "summary": "«روسيا اليوم» - أظهرت دراسة أجراها علماء جامعة ولاية أريزونا أن الاستهلاك المنتظم للـ«سبيرولينا»، وهي مكمل غذائي مصنوع من الطحالب، يحارب القلق ويعزز القدرات المعرفية.شملت التجربة م...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "8548d978269bacd5",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«رقائق بطاطا»... على المريخ!",
-     "url": "https://www.alraimedia.com/article/10884255/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE",
-     "section": "latest",
-     "summary": "«روسيا اليوم» - رصدت مركبة كيوريوسيتي التابعة لـ«ناسا» تشكيلة غريبة على سطح المريخ، بدت للوهلة الأولى وكأنها رقائق بطاطا، فيما لا يزال العلماء عاجزين عن تفسير طبيعتها.وظهرت هذه الت...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "b7a7d6a8274aaebe",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "8 فوائد للبصل... قد لا تعرفها",
-     "url": "https://www.alraimedia.com/article/10884253/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/8-%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D9%84%D9%84%D8%A8%D8%B5%D9%84-%D9%82%D8%AF-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81%D9%87%D8%A7",
-     "section": "latest",
-     "summary": "لا يضفي إضافة البصل إلى الحساء أو السلطات أو الأطباق المقلية نكهة مميزة على الوجبات فحسب، بل يقدم أيضاً فوائد صحية عديدة، إذ كشف تقرير لموقع «هيلث» (Health) الطبي عن منافع متعددة ل...",
      "body": "",
      "published": "2026-11-29T22:00:00+03:00",
      "tier": 1
@@ -4963,8 +4319,8 @@
    "analysis": {}
   },
   {
-   "key": "83ff168f67c3ac4a",
-   "score": 5.157,
+   "key": "7158fc49f144b2ca",
+   "score": 5.158,
    "sources": [
     "الرأي"
    ],
@@ -4974,40 +4330,40 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "العراق لن يسمح باستخدام أراضيه أو أجوائه... منطلقاً لتهديد الجوار",
-     "url": "https://www.alraimedia.com/article/10884264/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D9%86-%D9%8A%D8%B3%D9%85%D8%AD-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87-%D8%A3%D9%88-%D8%A3%D8%AC%D9%88%D8%A7%D8%A6%D9%87-%D9%85%D9%86%D8%B7%D9%84%D9%82%D8%A7-%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%B1",
+     "title": "«لولو» تطلق «WOW Style & Beauty»",
+     "url": "https://www.alraimedia.com/article/10884281/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%84%D9%88%D9%84%D9%88-%D8%AA%D8%B7%D9%84%D9%82-wow-style-beauty",
      "section": "latest",
-     "summary": "طهران، بغداد - أ ف ب، رويترز - أبلغ مستشار الأمن القومي العراقي قاسم العبودي، وزير الخارجية الإيراني ​عباس عراقجي، أن الحكومة العراقية وحكومة ‌إقليم كردستان تتخذان إجراءات لتأ...",
-     "body": "",
-     "published": "2026-11-29T22:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "05e6e106b44e9a74",
-   "score": 5.157,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "السويسريون يؤيدون حظر الألعاب النارية المزعجة",
-     "url": "https://www.alraimedia.com/article/10884254/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D9%8A%D9%88%D9%86-%D9%8A%D8%A4%D9%8A%D8%AF%D9%88%D9%86-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D8%AC%D8%A9",
-     "section": "latest",
-     "summary": "جنيف- «رويترز»- وافق الناخبون في سويسرا على فرض قيود على الألعاب النارية ​المزعجة، في خطوة دافع عنها نشطاء حقوق الحيوان، لكن المعارضين وصفوها بأنها اعتداء ‌على الحريات الفردية...",
+     "summary": "تستعد شركة لولو هايبر ماركت الكويت لتقديم احتفالية مميزة بعالم الجمال والأناقة، تجمع التألق والقيمة الاستثنائية، من خلال حملتها الترويجية الخاصة عالم العناية والعافية «WOW Style &...",
      "body": "",
      "published": "2026-11-29T22:00:00+03:00",
      "tier": 1
     }
    ],
    "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "e271436c2dbbbe42",
+   "score": 5.157,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "رفع تحذير تسونامي في ألاسكا عقب زلزال بقوة 7.5 درجات قبالة الساحل",
+     "url": "https://www.alraimedia.com/article/10884307/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D9%81%D8%B9-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D8%AA%D8%B3%D9%88%D9%86%D8%A7%D9%85%D9%8A-%D9%81%D9%8A-%D8%A3%D9%84%D8%A7%D8%B3%D9%83%D8%A7-%D8%B9%D9%82%D8%A8-%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-75-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84",
+     "section": "world",
+     "summary": "رفعت السلطات ⁠الأميركية تحذيرا من تسونامي كان ​ساريا للمناطق الساحلية في جزر ألوشيان بولاية ألاسكا، ‌بعد زلزال بلغت قوته 7.5 درجات ضرب قرب سلسلة الجزر في وقت متأخر من يوم أمس....",
+     "body": "",
+     "published": "2026-11-30T07:07:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -5028,6 +4384,30 @@
      "summary": "رحب الرئيس الأميركي دونالد ترامب بهزيمة رئيس الوزراء اليساري بيدرو سانشيز في الانتخابات الإسبانية التي جرت يوم الأحد.وقال ترامب للصحفيين: «هذا أمر جيد، فقد كان أداؤه سيئاً لل...",
      "body": "",
      "published": "2026-11-30T03:56:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "2ebc17af9689006f",
+   "score": 5.155,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "زعيم كوريا الشمالية يدعو إلى توسيع نطاق التدريب على الصواريخ وأنظمة الأسلحة",
+     "url": "https://www.alraimedia.com/article/10884304/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B2%D8%B9%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D8%B7%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%88%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9",
+     "section": "world",
+     "summary": "ذكرت وكالة ​الأنباء المركزية الكورية ‌الحكومية اليوم الاثنين أن الزعيم الكوري الشمالي كيم ⁠جونغ أون دعا ⁠إلى توسيع نطاق ⁠تدريب ‌خبراء أنظمة الأسلحة وقوات الصواريخ خلال زي...",
+     "body": "",
+     "published": "2026-11-30T04:38:00+03:00",
      "tier": 1
     }
    ],
@@ -5083,6 +4463,102 @@
    "analysis": {}
   },
   {
+   "key": "291c7352c1e59bea",
+   "score": 4.851,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "«التحالف» يعلن تنفيذ رد عسكري على ميليشيا الحوثي",
+     "url": "https://www.alanba.com.kw/1387210",
+     "section": "gulf",
+     "summary": "باكستان ترسل قواتإلى السعودية في إطار التعاون الدفاعيعواصم - وكالاتأعلن تحالف دعم الشرعية في اليمن أمس تنفيذ عملية عسكرية ضد ميليشيا الحوثي الإرهابية، طالبا من",
+     "body": "",
+     "published": "2026-11-29T22:47:31+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "379d071348243855",
+   "score": 4.8,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "\"التحالف\": تدمير 16 هدفاً عسكرياً للحوثيين في صنعاء وصعدة وعمران باليمن",
+     "url": "https://www.alanba.com.kw/1387264",
+     "section": "gulf",
+     "summary": "",
+     "body": "",
+     "published": "2026-11-29T21:15:17+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "43bfc03d2eb25f5f",
+   "score": 4.559,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "المحافظون واليمين المتطرف يتجهون للفوز في الانتخابات البرلمانية الإسبانية بعد فرز 90 % من الأصوات",
+     "url": "https://www.aljarida.com/article/152001",
+     "section": "world",
+     "summary": "مع فرز 90% من الأصوات في إسبانيا، يتجه المحافظون واليمين المتطرف للفوز في الانتخابات والإطاحة ببيدرو سانشيز.هذا الخبر من وكالة أسوشيتد برس (أ ب) ترجمه من الإنجليزية محرر من وكالة ا...",
+     "body": "",
+     "published": "2026-11-30T01:33:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "294e7291b17fd83e",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "إسبانيا.. اليمين واليمين المتطرف يحققان غالبية مطلقة في الانتخابات",
+     "url": "https://www.alraimedia.com/article/10884301/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%8A%D8%AD%D9%82%D9%82%D8%A7%D9%86-%D8%BA%D8%A7%D9%84%D8%A8%D9%8A%D8%A9-%D9%85%D8%B7%D9%84%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA",
+     "section": "world",
+     "summary": "فاز الحزب الشعبي اليميني بزعامة ألبرتو نونييز فييخو في الانتخابات التشريعية المبكرة في إسبانيا متقدماً على الاشتراكيين بقيادة رئيس الوزراء بيدرو سانشيز، وسيحقق مع اليمين المتطرف ال...",
+     "body": "",
+     "published": "2026-11-30T01:22:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "518fd2d3010f7bab",
    "score": 4.559,
    "sources": [
@@ -5100,6 +4576,126 @@
      "summary": "أعلنت وزيرة التضامن الاجتماعي المصرية الدكتورة مايا مرسي، وصول إجمالي التبرعات التي تلقتها الحكومة لصالح أسر ضحايا ومصابي حادث الطريق الدائري بمنطقة الوراق إلى 430 مليون جنيه، وذلك...",
      "body": "",
      "published": "2026-11-29T22:33:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "376cc629c0a6bee9",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "السيسي يؤكد الدور «المحوري» للبرلمان العربي في الحفاظ على وحدة الصف ومواجهة التحديات",
+     "url": "https://www.alraimedia.com/article/10884259/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%AD%D9%88%D8%B1%D9%8A-%D9%84%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D9%81%D8%A7%D8%B8-%D8%B9%D9%84%D9%89-%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B5%D9%81-%D9%88%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA",
+     "section": "world",
+     "summary": "أكد الرئيس عبدالفتاح السيسي، «أهمية تعزيز دور البرلمان العربي في تسليط الضوء على التحديات التي تواجه الأمة العربية وبحث الحلول المستدامة لها»، مشيراً إلى «أهمية توسيع التعاون المؤس...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "8380463668cffe66",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "من التحذيرات النووية إلى الأسلحة الكيماوية... نتنياهو يسعى لحرب أخرى على إيران",
+     "url": "https://www.alraimedia.com/article/10884260/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%AE%D8%A7%D8%B5%D8%A9/%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D9%85%D8%A7%D9%88%D9%8A%D8%A9-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D8%AE%D8%B1%D9%89-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+     "section": "world",
+     "summary": "يضغط رئيس الوزراء الإسرائيلي المنتهية ولايته بنيامين نتنياهو، من أجل شنّ حملة عسكرية أخرى ضد إيران، بينما عرض على رئيس الحكومة المُكلف غادي آيزنكوت، تولي رئاسة الوزراء أولاً في اتف...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "14c273288b368668",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«حزب الله» يُكاسِر الدولة ويوغل في تخريب علاقاتها الخليجية",
+     "url": "https://www.alraimedia.com/article/10884261/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%83%D8%A7%D8%B3%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%88%D9%8A%D9%88%D8%BA%D9%84-%D9%81%D9%8A-%D8%AA%D8%AE%D8%B1%D9%8A%D8%A8-%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9",
+     "section": "world",
+     "summary": "كلما تَقَدَّم لبنان خطوةً على طريقِ الحدّ من أضرارِ رَبْطِه بالمحور الإيراني ومسار المساسِ بأمن دول الخليج العربي، أعاده «حزب الله» خطوتين إلى الوراء، في تظهيرٍ متجدّد لواقع العربة...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Sport",
+   "analysis": {}
+  },
+  {
+   "key": "6897e772947f0cdb",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "النيابة العامة العسكرية الإسرائيلية ستطلب للمرة الأولى إعدام فلسطيني قتل مستوطناً",
+     "url": "https://www.alraimedia.com/article/10884262/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B3%D8%AA%D8%B7%D9%84%D8%A8-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D9%82%D8%AA%D9%84-%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D8%A7",
+     "section": "world",
+     "summary": "القدس - أ ف ب - أبلغت النيابة العسكرية الإسرائيلية عائلة إسرائيلي قُتل على يد فلسطيني في سبتمبر الماضي، أنها تعتزم المطالبة بإنزال عقوبة الإعدام بحق القاتل.وأعلن الجيش في بيان، الأ...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "fd3c9050ef83b7c9",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "قوات باكستانية إلى السعودية في إطار التعاون الدفاعي",
+     "url": "https://www.alraimedia.com/article/10884265/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%82%D9%88%D8%A7%D8%AA-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A5%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A",
+     "section": "world",
+     "summary": "أعلن الجيش الباكستاني، إرسال قوات عسكرية إلى السعودية، في خطوة تهدف إلى دعم القدرات الدفاعية للمملكة وتعزيز أمنها وسيادتها، بموجب ترتيبات التعاون الدفاعي القائمة.وفي وقت نفّذ تحالف...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
      "tier": 1
     }
    ],
@@ -5176,6 +4772,78 @@
     }
    ],
    "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "b7a7d6a8274aaebe",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "8 فوائد للبصل... قد لا تعرفها",
+     "url": "https://www.alraimedia.com/article/10884253/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/8-%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D9%84%D9%84%D8%A8%D8%B5%D9%84-%D9%82%D8%AF-%D9%84%D8%A7-%D8%AA%D8%B9%D8%B1%D9%81%D9%87%D8%A7",
+     "section": "last-page",
+     "summary": "لا يضفي إضافة البصل إلى الحساء أو السلطات أو الأطباق المقلية نكهة مميزة على الوجبات فحسب، بل يقدم أيضاً فوائد صحية عديدة، إذ كشف تقرير لموقع «هيلث» (Health) الطبي عن منافع متعددة ل...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "8548d978269bacd5",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«رقائق بطاطا»... على المريخ!",
+     "url": "https://www.alraimedia.com/article/10884255/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D8%A8%D8%B7%D8%A7%D8%B7%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D8%AE",
+     "section": "last-page",
+     "summary": "«روسيا اليوم» - رصدت مركبة كيوريوسيتي التابعة لـ«ناسا» تشكيلة غريبة على سطح المريخ، بدت للوهلة الأولى وكأنها رقائق بطاطا، فيما لا يزال العلماء عاجزين عن تفسير طبيعتها.وظهرت هذه الت...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "0394711aa7a0cdd2",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "مكمل غذائي يحارب القلق ويعزز القدرات المعرفية",
+     "url": "https://www.alraimedia.com/article/10884256/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%85%D9%83%D9%85%D9%84-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A-%D9%8A%D8%AD%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D9%82%D9%84%D9%82-%D9%88%D9%8A%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D9%8A%D8%A9",
+     "section": "last-page",
+     "summary": "«روسيا اليوم» - أظهرت دراسة أجراها علماء جامعة ولاية أريزونا أن الاستهلاك المنتظم للـ«سبيرولينا»، وهي مكمل غذائي مصنوع من الطحالب، يحارب القلق ويعزز القدرات المعرفية.شملت التجربة م...",
+     "body": "",
+     "published": "2026-11-29T22:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -5371,30 +5039,6 @@
    "analysis": {}
   },
   {
-   "key": "3fd6d666e56cb53c",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«الأرصاد»: مطر ورياح باردة من الاثنين حتى الخميس",
-     "url": "https://www.alraimedia.com/article/10884221/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D9%85%D8%B7%D8%B1-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3",
-     "section": "last-page",
-     "summary": "قال مدير ادارة الارصاد الجوية بالندب ضرار العلي ان البلاد ستتأثر بطقس غائم مصحوب بسقوط أمطار خفيفة الى متوسطة الشدة ورعدية أحيانا على بعض المناطق بدءا من صباح غد الاثنين حتى صباح ا...",
-     "body": "",
-     "published": "2026-11-29T17:50:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
    "key": "4cd13250bdc14b39",
    "score": 4.559,
    "sources": [
@@ -5436,30 +5080,6 @@
      "summary": "KARACHI: The death toll from the collapse of a building under construction in Karachi has risen to 15, an official said on Sunday, as rescue and recovery work continued.A spokesman...",
      "body": "",
      "published": "2026-11-29T14:19:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "3edbdf59ae4c9477",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "One killed in Bangladesh clashes ahead of Hasina's planned return",
-     "url": "https://kuwaittimes.com/article/54582/world/one-killed-in-bangladesh-clashes-ahead-of-hasinas-planned-return/",
-     "section": "latest",
-     "summary": "GOPALGANJ, Bangladesh: Supporters of ousted Bangladeshi Prime Minister Sheikh Hasina clashed with rival groups in her hometown on Sunday, with some carrying machetes and setting fi...",
-     "body": "",
-     "published": "2026-11-29T14:17:00+03:00",
      "tier": 1
     }
    ],
@@ -5563,56 +5183,8 @@
    "analysis": {}
   },
   {
-   "key": "15caf93439cb3504",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Today in Kuwait's history",
-     "url": "https://kuwaittimes.com/article/54573/kuwait/today-in-kuwaits-history/",
-     "section": "latest",
-     "summary": "KUWAIT: Following are events that took place in Kuwait on November 29:1976 — Deputy Amir Sheikh Jaber Al-Ahmad Al-Jaber Al-Sabah signed a decree exempting Arab and foreign airlines...",
-     "body": "",
-     "published": "2026-11-29T08:13:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "ee3c224ca87cb739",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Warm day, chance of light rain tonight; thundery rain possible from Monday",
-     "url": "https://kuwaittimes.com/article/54572/kuwait/warm-day-chance-of-light-rain-tonight-thundery-rain-possible-from-monday/",
-     "section": "latest",
-     "summary": "KUWAIT: Weather in Kuwait will be warm on Sunday, partly cloudy to cloudy and relatively humid in coastal areas, with light variable to light to moderate southeasterly winds at 8 t...",
-     "body": "",
-     "published": "2026-11-29T08:11:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "d194e004be1c587d",
-   "score": 4.558,
+   "key": "83ff168f67c3ac4a",
+   "score": 4.557,
    "sources": [
     "الرأي"
    ],
@@ -5622,12 +5194,12 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "نتنياهو وآيزنكوت أمام طريق مسدود... حكومة الوحدة تتعثّر وخيار الأقلية يتقدم",
-     "url": "https://www.alraimedia.com/article/10884218/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%AA%D8%AA%D8%B9%D8%AB%D8%B1-%D9%88%D8%AE%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%82%D9%84%D9%8A%D8%A9-%D9%8A%D8%AA%D9%82%D8%AF%D9%85",
+     "title": "العراق لن يسمح باستخدام أراضيه أو أجوائه... منطلقاً لتهديد الجوار",
+     "url": "https://www.alraimedia.com/article/10884264/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%84%D9%86-%D9%8A%D8%B3%D9%85%D8%AD-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%87-%D8%A3%D9%88-%D8%A3%D8%AC%D9%88%D8%A7%D8%A6%D9%87-%D9%85%D9%86%D8%B7%D9%84%D9%82%D8%A7-%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D8%B1",
      "section": "world",
-     "summary": "أقرّ رئيس الوزراء الإسرائيلي المنتهية ولايته بنيامين نتنياهو ورئيس الحكومة المكلف غادي آيزنكوت، بوجود «خلافات جوهرية» بينهما، عقب انتهاء مباحثاتهما بشأن تشكيل حكومة وحدة وطنية، في...",
+     "summary": "طهران، بغداد - أ ف ب، رويترز - أبلغ مستشار الأمن القومي العراقي قاسم العبودي، وزير الخارجية الإيراني ​عباس عراقجي، أن الحكومة العراقية وحكومة ‌إقليم كردستان تتخذان إجراءات لتأ...",
      "body": "",
-     "published": "2026-11-29T17:24:00+03:00",
+     "published": "2026-11-29T22:00:00+03:00",
      "tier": 1
     }
    ],
@@ -5635,8 +5207,8 @@
    "analysis": {}
   },
   {
-   "key": "4e428223f6b4b754",
-   "score": 4.558,
+   "key": "05e6e106b44e9a74",
+   "score": 4.557,
    "sources": [
     "الرأي"
    ],
@@ -5646,64 +5218,16 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "مصر: اكتشاف بقايا مستوطنة من عصور ما قبل التاريخ",
-     "url": "https://www.alraimedia.com/article/10884216/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%85%D8%B5%D8%B1-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A8%D9%82%D8%A7%D9%8A%D8%A7-%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D8%A9-%D9%85%D9%86-%D8%B9%D8%B5%D9%88%D8%B1-%D9%85%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE",
+     "title": "السويسريون يؤيدون حظر الألعاب النارية المزعجة",
+     "url": "https://www.alraimedia.com/article/10884254/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%D8%B1%D9%8A%D9%88%D9%86-%D9%8A%D8%A4%D9%8A%D8%AF%D9%88%D9%86-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D8%AC%D8%A9",
      "section": "last-page",
-     "summary": "القاهرة - «رويترز» - قالت وزارة السياحة ​والآثار المصرية إن بعثة أثرية ⁠مصرية إيطالية مشتركة تعمل في إطار مشروع ​عصور ما قبل التاريخ بواحة الفرافرة في الصحراء الغربية اكتشفت بقايا...",
+     "summary": "جنيف- «رويترز»- وافق الناخبون في سويسرا على فرض قيود على الألعاب النارية ​المزعجة، في خطوة دافع عنها نشطاء حقوق الحيوان، لكن المعارضين وصفوها بأنها اعتداء ‌على الحريات الفردية...",
      "body": "",
-     "published": "2026-11-29T16:49:00+03:00",
+     "published": "2026-11-29T22:00:00+03:00",
      "tier": 1
     }
    ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "1f6662035bdd05e1",
-   "score": 4.558,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "UN chief condemns killing of 2 MSF staff in Gaza; Israel says pair were Hamas members",
-     "url": "https://kuwaittimes.com/article/54575/world/un-chief-condemns-killing-of-2-msf-staff-in-gaza-israel-says-pair-were-hamas-members/",
-     "section": "latest",
-     "summary": "GAZA CITY: UN Secretary-General Antonio Guterres said on Saturday he was \"shocked and saddened\" by the killing of two Doctors Without Borders (MSF) staff in an Israeli strike on a...",
-     "body": "",
-     "published": "2026-11-29T08:23:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "550170810dce91aa",
-   "score": 4.558,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Coalition intercepts Houthi missiles fired at Riyadh, Eastern Province, strikes launch pad",
-     "url": "https://kuwaittimes.com/article/54574/world/coalition-intercepts-houthi-missiles-fired-at-riyadh-eastern-province-strikes-launch-pad/",
-     "section": "latest",
-     "summary": "RIYADH: Air defenses intercepted and destroyed a ballistic missile fired by Yemen's Houthi militia towards Riyadh early on Sunday, the Saudi-led Coalition to Restore Legitimacy in...",
-     "body": "",
-     "published": "2026-11-29T08:18:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -5728,30 +5252,6 @@
     }
    ],
    "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "adc2a59c26c09be4",
-   "score": 4.552,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "محكمة التمييز الأردنية تؤيد إعدام مرتكبي هجوم كنيسة الكرك",
-     "url": "https://www.aljarida.com/article/151933",
-     "section": "world",
-     "summary": "ذكرت ⁠وكالة الأنباء الأردنية ⁠اليوم الأحد أن ‌محكمة ​التمييز أيدت ‌أحكام ​الإعدام الصادرة ‌بحق منفذي ‌هجوم على كنيسة أسفر ​عن مقتل تسعة أشخاص ​في سبتمبر.وقالت &...",
-     "body": "",
-     "published": "2026-11-29T17:42:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -5899,6 +5399,30 @@
    "analysis": {}
   },
   {
+   "key": "a302da26f7898731",
+   "score": 4.059,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "Viral video captures dramatic jewellery heist at Indian gold showroom",
+     "url": "https://www.arabtimesonline.com/news/viral-video-captures-dramatic-jewellery-heist-at-indian-gold-showroom/",
+     "section": "latest",
+     "summary": "BARIPADA, Nov 30: Dramatic CCTV footage of an armed robbery at a Senco Gold showroom in Baripada, Odisha, has gone viral, showing six armed men storming the jewellery store and esc...",
+     "body": "",
+     "published": "2026-11-30T10:02:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
    "key": "b820c5b01dfca9b8",
    "score": 4.059,
    "sources": [
@@ -5947,7 +5471,79 @@
    "analysis": {}
   },
   {
-   "key": "31e6c052ce9c8db0",
+   "key": "83d5e8fddc81726b",
+   "score": 4.058,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "Ex-Philippine president Duterte's trial opens at ICC over drug crackdown",
+     "url": "https://www.arabtimesonline.com/news/ex-philippine-president-dutertes-trial-opens-at-icc-over-drug-crackdown/",
+     "section": "latest",
+     "summary": "THE HAGUE, Netherlands, Nov 30, (AP): The trial of former Philippine president Rodrigo Duterte is starting Monday at the International Criminal Court, where prosecutors will argu...",
+     "body": "",
+     "published": "2026-11-30T11:21:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "Security & Courts",
+   "analysis": {}
+  },
+  {
+   "key": "d3d628c19c3b012c",
+   "score": 4.058,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
+     "url": "https://www.arabtimesonline.com/news/bus-on-a-school-trip-crashes-in-myanmar-ravine-killing-24-students-and-staff/",
+     "section": "latest",
+     "summary": "MANDALAY, Myanmar, Nov 30, (AP): A bus carrying students and staff from a private school veered off a mountain road and plunged into a ravine in Myanmar, killing 24 people, rescu...",
+     "body": "",
+     "published": "2026-11-30T11:14:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {}
+  },
+  {
+   "key": "2c15e9fb4f302849",
+   "score": 4.058,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit",
+     "url": "https://www.arabtimesonline.com/news/chinas-xi-jinping-to-host-north-koreas-kim-jong-un-in-state-visit/",
+     "section": "latest",
+     "summary": "SEOUL, South Korea, Nov 30, (AP): North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to...",
+     "body": "",
+     "published": "2026-11-30T11:29:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "3fd6d666e56cb53c",
    "score": 3.959,
    "sources": [
     "الرأي"
@@ -5958,16 +5554,16 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "إسبانيا تتجه إلى صناديق الاقتراع مع اقتراب اليمين المتطرف من الحكم",
-     "url": "https://www.alraimedia.com/article/10884196/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D8%AC%D9%87-%D8%A5%D9%84%D9%89-%D8%B5%D9%86%D8%A7%D8%AF%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%B9-%D9%85%D8%B9-%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D9%8A%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D8%B1%D9%81-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%85",
-     "section": "world",
-     "summary": "يصوت الإسبان ال⁠يوم على منح رئيس الوزراء الاشتراكي بيدرو ​سانشيز أحد آخر القادة اليساريين في أوروبا، ولاية أخرى، أو إفساح المجال لمعارضيه المحافظين الذين قد يضطرون ⁠إلى الحكم في ائ...",
+     "title": "«الأرصاد»: مطر ورياح باردة من الاثنين حتى الخميس",
+     "url": "https://www.alraimedia.com/article/10884221/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D9%85%D8%B7%D8%B1-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D8%A8%D8%A7%D8%B1%D8%AF%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3",
+     "section": "last-page",
+     "summary": "قال مدير ادارة الارصاد الجوية بالندب ضرار العلي ان البلاد ستتأثر بطقس غائم مصحوب بسقوط أمطار خفيفة الى متوسطة الشدة ورعدية أحيانا على بعض المناطق بدءا من صباح غد الاثنين حتى صباح ا...",
      "body": "",
-     "published": "2026-11-29T09:29:00+03:00",
+     "published": "2026-11-29T17:50:00+03:00",
      "tier": 1
     }
    ],
-   "category": "World & Region",
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -6160,6 +5756,54 @@
     }
    ],
    "category": "Opinion & Analysis",
+   "analysis": {}
+  },
+  {
+   "key": "d194e004be1c587d",
+   "score": 3.958,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "نتنياهو وآيزنكوت أمام طريق مسدود... حكومة الوحدة تتعثّر وخيار الأقلية يتقدم",
+     "url": "https://www.alraimedia.com/article/10884218/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D8%AA%D8%AA%D8%B9%D8%AB%D8%B1-%D9%88%D8%AE%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%82%D9%84%D9%8A%D8%A9-%D9%8A%D8%AA%D9%82%D8%AF%D9%85",
+     "section": "world",
+     "summary": "أقرّ رئيس الوزراء الإسرائيلي المنتهية ولايته بنيامين نتنياهو ورئيس الحكومة المكلف غادي آيزنكوت، بوجود «خلافات جوهرية» بينهما، عقب انتهاء مباحثاتهما بشأن تشكيل حكومة وحدة وطنية، في...",
+     "body": "",
+     "published": "2026-11-29T17:24:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "4e428223f6b4b754",
+   "score": 3.958,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "مصر: اكتشاف بقايا مستوطنة من عصور ما قبل التاريخ",
+     "url": "https://www.alraimedia.com/article/10884216/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%85%D8%B5%D8%B1-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D8%A8%D9%82%D8%A7%D9%8A%D8%A7-%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D8%A9-%D9%85%D9%86-%D8%B9%D8%B5%D9%88%D8%B1-%D9%85%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE",
+     "section": "last-page",
+     "summary": "القاهرة - «رويترز» - قالت وزارة السياحة ​والآثار المصرية إن بعثة أثرية ⁠مصرية إيطالية مشتركة تعمل في إطار مشروع ​عصور ما قبل التاريخ بواحة الفرافرة في الصحراء الغربية اكتشفت بقايا...",
+     "body": "",
+     "published": "2026-11-29T16:49:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -6379,6 +6023,30 @@
    "analysis": {}
   },
   {
+   "key": "adc2a59c26c09be4",
+   "score": 3.952,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "محكمة التمييز الأردنية تؤيد إعدام مرتكبي هجوم كنيسة الكرك",
+     "url": "https://www.aljarida.com/article/151933",
+     "section": "world",
+     "summary": "ذكرت ⁠وكالة الأنباء الأردنية ⁠اليوم الأحد أن ‌محكمة ​التمييز أيدت ‌أحكام ​الإعدام الصادرة ‌بحق منفذي ‌هجوم على كنيسة أسفر ​عن مقتل تسعة أشخاص ​في سبتمبر.وقالت &...",
+     "body": "",
+     "published": "2026-11-29T17:42:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "aec2e4483812cf0e",
    "score": 3.952,
    "sources": [
@@ -6400,30 +6068,6 @@
     }
    ],
    "category": "Opinion & Analysis",
-   "analysis": {}
-  },
-  {
-   "key": "ecd17228dec09c59",
-   "score": 3.951,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "منصور عباس يصف «حماس» بـ«الإرهابية» للمرة الأولى",
-     "url": "https://www.aljarida.com/article/151904",
-     "section": "world",
-     "summary": "وصف رئيس القائمة العربية الموحدة منصور عباس حركة المقاومة الإسلامية (حماس) بأنها منظمة «إرهابية»، في استجابة لأحد الشروط الأربعة التي وضعها رئيس حزب «يشار»...",
-     "body": "",
-     "published": "2026-11-29T09:24:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -6931,8 +6575,32 @@
    "analysis": {}
   },
   {
+   "key": "754da1ad9e8686f1",
+   "score": 3.058,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "الأجانب يسيطرون على 86% من القيمة السوقية لـ«دوري روشن» السعودي.. 1.1 مليار يورو موزعة على 61 جنسية",
+     "url": "https://www.aljarida.com/article/151914",
+     "section": "sport",
+     "summary": "استحوذ اللاعبون الأجانب في دوري روشن السعودي في الموسم الحالي على 86.25% من إجمالي القيمة السوقية للمسابقة، بعدما بلغت قيمتهم نحو 1.104 مليار يورو من أصل 1.28 مليار يورو هي القيمة...",
+     "body": "",
+     "published": "2026-11-29T11:36:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Sport",
+   "analysis": {}
+  },
+  {
    "key": "68f4dab317dfb9d9",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -6956,7 +6624,7 @@
   },
   {
    "key": "b8dca81072456417",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -6980,7 +6648,7 @@
   },
   {
    "key": "20bd74e03a58b94c",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -7004,7 +6672,7 @@
   },
   {
    "key": "0fb219357464ca23",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -7028,7 +6696,7 @@
   },
   {
    "key": "b78b90418850108f",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -7048,54 +6716,6 @@
     }
    ],
    "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "075c6196202465a3",
-   "score": 3.059,
-   "sources": [
-    "Arab Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "arabtimes",
-     "source_name": "Arab Times",
-     "lang": "en",
-     "title": "Kuwait dissolves two public benefit associations by ministerial decree",
-     "url": "https://www.arabtimesonline.com/news/kuwait-dissolves-two-public-benefit-associations-by-ministerial-decree/",
-     "section": "kuwait",
-     "summary": "KUWAIT CITY, Nov 29: Kuwait’s Ministry of Social Affairs has issued two ministerial decrees dissolving the Developmental Entrepreneurship Association and the Kuwaiti Society for So...",
-     "body": "",
-     "published": "2026-11-29T09:51:00+03:00",
-     "tier": 2
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "754da1ad9e8686f1",
-   "score": 3.058,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "الأجانب يسيطرون على 86% من القيمة السوقية لـ«دوري روشن» السعودي.. 1.1 مليار يورو موزعة على 61 جنسية",
-     "url": "https://www.aljarida.com/article/151914",
-     "section": "sport",
-     "summary": "استحوذ اللاعبون الأجانب في دوري روشن السعودي في الموسم الحالي على 86.25% من إجمالي القيمة السوقية للمسابقة، بعدما بلغت قيمتهم نحو 1.104 مليار يورو من أصل 1.28 مليار يورو هي القيمة...",
-     "body": "",
-     "published": "2026-11-29T11:36:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Sport",
    "analysis": {}
   },
   {
@@ -7411,30 +7031,6 @@
    "analysis": {}
   },
   {
-   "key": "c3730b861b450474",
-   "score": 2.658,
-   "sources": [
-    "Arab Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "arabtimes",
-     "source_name": "Arab Times",
-     "lang": "en",
-     "title": "Iran boasts military deterrence as inflation hits 85.8% and currency plunges to historic low",
-     "url": "https://www.arabtimesonline.com/news/iran-boasts-military-deterrence-as-inflation-hits-858-and-currency-plunges-to-historic-low/",
-     "section": "latest",
-     "summary": "TEHRAN, Nov 29 : Iranian Parliament Speaker Mohammad Bagher Ghalibaf on Sunday claimed that Iran had achieved military deterrence against the United States and Israel, even as the...",
-     "body": "",
-     "published": "2026-11-29T16:04:00+03:00",
-     "tier": 2
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
    "key": "4d5b645e0588d1d7",
    "score": 2.6,
    "sources": [
@@ -7603,6 +7199,30 @@
    "analysis": {}
   },
   {
+   "key": "c3730b861b450474",
+   "score": 2.058,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "Iran boasts military deterrence as inflation hits 85.8% and currency plunges to historic low",
+     "url": "https://www.arabtimesonline.com/news/iran-boasts-military-deterrence-as-inflation-hits-858-and-currency-plunges-to-historic-low/",
+     "section": "latest",
+     "summary": "TEHRAN, Nov 29 : Iranian Parliament Speaker Mohammad Bagher Ghalibaf on Sunday claimed that Iran had achieved military deterrence against the United States and Israel, even as the...",
+     "body": "",
+     "published": "2026-11-29T16:04:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "af123b1d3aeeace9",
    "score": 2.058,
    "sources": [
@@ -7624,6 +7244,30 @@
     }
    ],
    "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "935b44616cf7adf9",
+   "score": 2.058,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ dies at 85",
+     "url": "https://www.arabtimesonline.com/news/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-dies-at-85/",
+     "section": "latest",
+     "summary": "LOS ANGELES, Nov 29, (AP): Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as \"Surfin’ USA” and \"California Girls,” and was the group’s...",
+     "body": "",
+     "published": "2026-11-29T11:45:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "Culture & Entertainment",
    "analysis": {}
   },
   {
