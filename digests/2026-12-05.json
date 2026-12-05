@@ -1,28 +1,28 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T11:14:51.079376+03:00",
+ "generated_at": "2026-12-05T11:39:08.489639+03:00",
  "window_hours": 26,
  "provider": "cerebras",
  "stats": {
-  "total_articles": 141,
-  "outlets_reporting": 6,
-  "total_stories": 122,
-  "major_stories": 2,
+  "total_articles": 131,
+  "outlets_reporting": 5,
+  "total_stories": 115,
+  "major_stories": 1,
   "analysed_stories": 28,
-  "window_start": "2026-12-04T09:14:51.079376+03:00",
-  "window_end": "2026-12-05T11:14:51.079376+03:00",
+  "window_start": "2026-12-04T09:39:08.489639+03:00",
+  "window_end": "2026-12-05T11:39:08.489639+03:00",
   "major_threshold": 3,
   "categories": {
-   "Economy & Business": 17,
-   "World & Region": 36,
-   "Government & Politics": 37,
-   "Society & Services": 14,
-   "Security & Courts": 8,
-   "Culture & Entertainment": 1,
-   "Sport": 9
+   "World & Region": 45,
+   "Government & Politics": 35,
+   "Society & Services": 8,
+   "Economy & Business": 13,
+   "Security & Courts": 5,
+   "Sport": 8,
+   "Culture & Entertainment": 1
   },
   "analysis_retries": 7,
-  "analysis_splits": 34,
+  "analysis_splits": 38,
   "analysis_missing": 0,
   "analysis_providers": []
  },
@@ -30,12 +30,12 @@
   "story_of_the_day": "S1",
   "top_themes": [],
   "_source": "extractive",
-  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 2 of them by three or more outlets. The leading story was: بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين. This extractive fallback does not infer subtext or verify cross-day trends.",
+  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 1 of them by three or more outlets. The leading story was: التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. This extractive fallback does not infer subtext or verify cross-day trends.",
   "not_being_said_en": "Not assessed: a deterministic fallback cannot infer omissions or intent from story counts alone.",
   "tactical_en": "Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status.",
   "strategic_en": "Historical context from previous editions (context only, not evidence of a current development):\n- 2026-12-04: 28 distinct stories were carried across the Kuwaiti press in this window, 13 of them by three or more outlets. The leading story was: وكيل الحرس الوطني يزور إيطاليا لتوقيع مذكرة تفاهم مع قوات الدرك «الكارابينييري». This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior watchlist: Compare future reports against the historical notes and verify any carry-over against current source material. | pattern under way: Historical context from previous editions (context only, not evidence of a current development): - 2026-12-03: 28 distinct stories were carried across the Kuwaiti press in this window, 14 of them by three or more outlets. The leading story was: سمو ولي العهد يستقبل وزير الشؤون الخارجية بـ«جزر القمر». This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this…\n\nThis deterministic fallback cannot determine whether today's coverage continues, reverses, or extends those patterns.",
   "watchlist_en": "Compare future reports against the historical notes and verify any carry-over against current source material.",
-  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 2 منها ثلاثة مصادر أو أكثر.",
+  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 1 منها ثلاثة مصادر أو أكثر.",
   "not_being_said_ar": "لم يُقيّم هذا الجانب؛ لا يمكن استنتاج ما لم يُذكر أو نية التغطية من عدد الأخبار وحده.",
   "tactical_ar": "تحقق من القرارات والمسؤوليات والمواعيد في تقارير المصادر الحالية؛ لا يستطيع هذا الملخص الاستخراجي تأكيد حالتها.",
   "strategic_ar": "السياق التاريخي وارد في الملاحظة الإنجليزية أعلاه، ولا يثبت وحده استمرار التغطية أو تغيرها اليوم.",
@@ -126,17 +126,17 @@
    "source_id": "timeskuwait",
    "name": "Times Kuwait",
    "tier": 2,
-   "ok": true,
-   "articles": 10,
-   "targets": "1/1",
+   "ok": false,
+   "articles": 0,
+   "targets": "0/1",
    "optional": false,
    "error": ""
   }
  ],
  "errors": [
-  "S1 بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة…: batch S1: no provider available",
-  "S2 التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية…: batch S2: no provider available",
-  "S3 سفير الكويت لدى ألبانيا يقدم أوراق اعتماده سفيراً غير مقيم ومحالاً…: batch S3: no provider available",
+  "S1 التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية…: batch S1: no provider available",
+  "S2 سفير الكويت لدى ألبانيا يقدم أوراق اعتماده سفيراً غير مقيم ومحالاً…: batch S2: no provider available",
+  "S3 بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة…: batch S3: no provider available",
   "S4 «الشؤون» تعلن قبول 66 مترشحا للوظائف الإشرافية في 57 جمعية تعاونية: batch S4: no provider available",
   "S5 عسل «السدر» الكويتي.. من شجرة في الصحراء إلى الأفضل عالمياً: batch S5: no provider available",
   "S6 هيثم الغيص: «أوبك» و«أوبك+» ركيزتان أساسيتان لاستقرار أسواق الطاقة…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
@@ -145,114 +145,49 @@
   "S9 الحكم على مستشار الأمن القومي السابق لترامب جون بولتون بالسجن ستة أشهر: batch S9: no provider available",
   "S10 رئيس الوزراء يهنئ ملك تايلند بالعيد الوطني لبلاده: batch S10: no provider available",
   "S11 Philippine VP Sara Duterte takes the stand, defends her wealth: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S12 F-16 fighter jet goes down near Oman, US investigates, tensions…: https://api.cerebras.ai/v1/chat/completions: HTTP Error 402: Payment Required",
-  "S13 «الأرصاد»: طقس معتدل و غائم جزئيا إلى غائم والرياح متقلبة الإتجاه إلى…: batch S13: no provider available",
-  "S14 النفط الكويتي ينخفض إلى 79.23 دولار للبرميل: batch S14: no provider available",
-  "S15 Keeta makes its Kuwait event debut at Flare Fitness Festival,…: batch S15: no provider available",
-  "S16 كبس مركبة وإحالة قائدها إلى «المركزي» لقيادته بسرعة تجاوزت 240 كم/ساعة: batch S16: no provider available",
-  "S17 «الصحة»: إصابات الدراجات النارية خطر عالمي: batch S17: no provider available",
-  "S18 أول أكسيد الكربون خطر من أسبابه استخدام الفحم بالأماكن المغلقة: batch S18: no provider available",
-  "S19 مركز الكويت للوقاية من الأمراض ينظم حملة توعوية لمكافحة مقاومة مضادات…: batch S19: no provider available",
-  "S20 وزير الصحة: 60 طبيب روماتيزم يعملون في 85 عيادة بجميع المحافظات: batch S20: no provider available",
-  "S21 سفيرنا لدى النمسا بحث سبل تطوير الشراكة الإستراتيجية مع رئيس «صندوق…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S22 سفيرنا لدى پولندا بحث مع مسؤول پولندي تعزيز العلاقات والتعاون في…: batch S22: no provider available",
-  "S23 سفيرنا لدى الهند استضاف اجتماع مجلس السفراء العرب في نيودلهي: batch S23: no provider available",
-  "S24 تقرير الشال: 18.8 مليار دينار حجم سيولة البورصة الكويتية في 11 شهرا: batch S24: no provider available",
-  "S25 قلبك يرسل إشارات قبل عقود.. دراسة تكشف متى يبدأ خطر النوبة القلبية: batch S25: no provider available",
-  "S26 ترامب يعين سفير واشنطن لدى الأمم المتحدة مايك والتز متحدثا باسم البيت…: batch S26: no provider available",
-  "S27 فتح باب التسجيل للحج عبر «سهل» غداً حتى 5 يناير: batch S27: no provider available",
-  "S28 الذهب يتجه لتحقيق مكاسب للأسبوع الثاني على التوالي: batch S28: no provider available",
-  "S1 بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة…: batch S1: no provider available",
-  "S2 التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية…: batch S2: no provider available",
-  "S3 سفير الكويت لدى ألبانيا يقدم أوراق اعتماده سفيراً غير مقيم ومحالاً…: batch S3: no provider available",
+  "S12 «الأرصاد»: طقس معتدل و غائم جزئيا إلى غائم والرياح متقلبة الإتجاه إلى…: batch S12: no provider available",
+  "S13 النفط الكويتي ينخفض إلى 79.23 دولار للبرميل: batch S13: no provider available",
+  "S14 Keeta makes its Kuwait event debut at Flare Fitness Festival,…: batch S14: no provider available",
+  "S15 «الصحة»: إصابات الدراجات النارية خطر عالمي: batch S15: no provider available",
+  "S16 أول أكسيد الكربون خطر من أسبابه استخدام الفحم بالأماكن المغلقة: batch S16: no provider available",
+  "S17 مركز الكويت للوقاية من الأمراض ينظم حملة توعوية لمكافحة مقاومة مضادات…: batch S17: no provider available",
+  "S18 وزير الصحة: 60 طبيب روماتيزم يعملون في 85 عيادة بجميع المحافظات: batch S18: no provider available",
+  "S19 سفيرنا لدى النمسا بحث سبل تطوير الشراكة الإستراتيجية مع رئيس «صندوق…: batch S19: no provider available",
+  "S20 سفيرنا لدى پولندا بحث مع مسؤول پولندي تعزيز العلاقات والتعاون في…: batch S20: no provider available",
+  "S21 سفيرنا لدى الهند استضاف اجتماع مجلس السفراء العرب في نيودلهي: batch S21: no provider available",
+  "S22 تقرير الشال: 18.8 مليار دينار حجم سيولة البورصة الكويتية في 11 شهرا: batch S22: no provider available",
+  "S23 قلبك يرسل إشارات قبل عقود.. دراسة تكشف متى يبدأ خطر النوبة القلبية: batch S23: no provider available",
+  "S24 فتح باب التسجيل للحج عبر «سهل» غداً حتى 5 يناير: batch S24: no provider available",
+  "S25 الذهب يتجه لتحقيق مكاسب للأسبوع الثاني على التوالي: batch S25: no provider available",
+  "S26 كبس مركبة وإحالة قائدها إلى «المركزي» لقيادته بسرعة تجاوزت 240 كم/ساعة: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S27 وزير الصحة: الكويت قطعت خطوات مهمة في بناء خدمات «الروماتيزم»: batch S27: no provider available",
+  "S28 السفير الزمانان: العمل الخيري الكويتي امتداد لقيم أصيلة متجذرة في…: batch S28: no provider available",
+  "S1 التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية…: batch S1: no provider available",
+  "S2 سفير الكويت لدى ألبانيا يقدم أوراق اعتماده سفيراً غير مقيم ومحالاً…: batch S2: no provider available",
+  "S3 بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة…: batch S3: no provider available",
   "S4 «الشؤون» تعلن قبول 66 مترشحا للوظائف الإشرافية في 57 جمعية تعاونية: batch S4: no provider available",
   "S5 عسل «السدر» الكويتي.. من شجرة في الصحراء إلى الأفضل عالمياً: batch S5: no provider available",
-  "S6 هيثم الغيص: «أوبك» و«أوبك+» ركيزتان أساسيتان لاستقرار أسواق الطاقة…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S7 «فيتش» تُعدّل نظرتها المستقبلية لسلطنة عُمان إلى إيجابية: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S6 هيثم الغيص: «أوبك» و«أوبك+» ركيزتان أساسيتان لاستقرار أسواق الطاقة…: batch S6: no provider available",
+  "S7 «فيتش» تُعدّل نظرتها المستقبلية لسلطنة عُمان إلى إيجابية: batch S7: no provider available",
   "S8 26 قتيلا جراء اندلاع حريق داخل نفق في شرق الصين: batch S8: no provider available",
   "S9 الحكم على مستشار الأمن القومي السابق لترامب جون بولتون بالسجن ستة أشهر: batch S9: no provider available",
   "S10 رئيس الوزراء يهنئ ملك تايلند بالعيد الوطني لبلاده: batch S10: no provider available",
-  "S11 Philippine VP Sara Duterte takes the stand, defends her wealth: batch S11: no provider available",
-  "S12 F-16 fighter jet goes down near Oman, US investigates, tensions…: batch S12: no provider available",
-  "S13 «الأرصاد»: طقس معتدل و غائم جزئيا إلى غائم والرياح متقلبة الإتجاه إلى…: batch S13: no provider available",
-  "S14 النفط الكويتي ينخفض إلى 79.23 دولار للبرميل: batch S14: no provider available",
-  "S15 Keeta makes its Kuwait event debut at Flare Fitness Festival,…: batch S15: no provider available",
+  "S11 Philippine VP Sara Duterte takes the stand, defends her wealth: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S12 «الأرصاد»: طقس معتدل و غائم جزئيا إلى غائم والرياح متقلبة الإتجاه إلى…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S13 النفط الكويتي ينخفض إلى 79.23 دولار للبرميل: batch S13: no provider available",
+  "S14 Keeta makes its Kuwait event debut at Flare Fitness Festival,…: batch S14: no provider available",
+  "S15 «الصحة»: إصابات الدراجات النارية خطر عالمي: batch S15: no provider available",
+  "S16 أول أكسيد الكربون خطر من أسبابه استخدام الفحم بالأماكن المغلقة: batch S16: no provider available",
+  "S17 مركز الكويت للوقاية من الأمراض ينظم حملة توعوية لمكافحة مقاومة مضادات…: batch S17: no provider available",
+  "S18 وزير الصحة: 60 طبيب روماتيزم يعملون في 85 عيادة بجميع المحافظات: batch S18: no provider available",
+  "S19 سفيرنا لدى النمسا بحث سبل تطوير الشراكة الإستراتيجية مع رئيس «صندوق…: batch S19: no provider available",
+  "S20 سفيرنا لدى پولندا بحث مع مسؤول پولندي تعزيز العلاقات والتعاون في…: batch S20: no provider available",
   "synthesis: synthesis: the analysis budget ran out before the call was made"
  ],
  "stories": [
   {
-   "key": "fd403d40aa9f7604",
-   "score": 19.759,
-   "sources": [
-    "الأنباء",
-    "الرأي",
-    "Times Kuwait"
-   ],
-   "outlet_count": 3,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "«البلدية»: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
-     "url": "https://www.alanba.com.kw/1387937",
-     "section": "kuwait",
-     "summary": "",
-     "body": "",
-     "published": "2026-12-04T16:57:56+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
-     "url": "https://www.alraimedia.com/article/10884824/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-25-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D9%88%D8%AA%D9%88%D8%AC%D9%8A%D9%87-38-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7-%D9%88%D8%B1%D9%81%D8%B9-7-%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D9%85%D9%87%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D9%86",
-     "section": "local",
-     "summary": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خد...",
-     "body": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خدمات البلدية، الأربعاء الموافق 2 ديسمبر 2026، على المحلات والأنشطة التجارية بمنطقة أسواق القرين، عن تحرير 25 مخالفة وتوجيه 38 إنذارًا ورفع 7 مركبات مهملة.وأسفرت جهود إدارة النظافة العامة وإشغالات الطرق خلال الحملة عن تحرير 9 مخالفات نظافة ومخالفتين لإشغالات الطرق، وتوجيه 27 إنذار نظافة و11 إنذار إشغالات طرق، إلى جانب رفع 7 مركبات مهملة.فيما أسفرت جهود إدارة التدقيق ومتابعة خدمات البلدية عن تحرير 14 مخالفة إعلانات.",
-     "published": "2026-12-04T19:08:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "Municipality issues 25 citations, removes 7 abandoned vehicles from Al-Qurain Markets",
-     "url": "https://timeskuwait.com/municipality-issues-25-citations-removes-7-abandoned-vehicles-from-al-qurain-markets/",
-     "section": "latest",
-     "summary": "Kuwait Municipality intensified inspections of commercial establishments in Al-Qurain Markets, issuing 25 violations, serving 38 warnings and removing seven abandoned vehicles during a joint field campaign aimed at improving public hygiene, regulating road usage and enforcing municipal regulations. The campaign was conducted on Wednesday, December 2, 2026, by the Ministry of Interior in cooperation with …\n\nThe post Municipality issues 25 citations, removes 7 abandoned vehicles from Al-Qurain Markets appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-05T06:45:09+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "kuwait",
-     "local",
-     "latest"
-    ],
-    "_source": "extractive",
-    "summary_en": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خدمات البلدية، الأربعاء الموافق 2 ديسمبر 2026، على المحلات والأنشطة التجارية بمنطقة أسواق القرين، عن تحرير 25 مخالفة وتوجيه 38 إنذارًا ورفع 7 مركبات مهملة.وأسفرت جهود إدارة النظافة العامة وإشغالات الطرق خلال الحملة عن تحرير 9 مخالفات نظافة…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, Times Kuwait.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «البلدية»: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين; Municipality issues 25 citations, removes 7 abandoned vehicles from Al-Qurain Markets",
-    "watch_next_en": "",
-    "summary_ar": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خدمات البلدية، الأربعاء الموافق 2 ديسمبر 2026، على المحلات والأنشطة التجارية بمنطقة أسواق القرين، عن تحرير 25 مخالفة وتوجيه 38 إنذارًا ورفع 7 مركبات مهملة.وأسفرت جهود إدارة النظافة العامة وإشغالات الطرق خلال الحملة عن تحرير 9 مخالفات نظافة…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, Times Kuwait.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
    "key": "93888b36120bf4f9",
-   "score": 16.509,
+   "score": 15.819,
    "sources": [
     "الأنباء",
     "الرأي",
@@ -278,7 +213,7 @@
      "lang": "ar",
      "title": "التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض",
      "url": "https://www.alraimedia.com/article/10884845/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A3%D8%B7%D9%84%D9%82%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-     "section": "latest",
+     "section": "world",
      "summary": "أعلن المتحدث الرسمي باسم قوات تحالف دعم الشرعية في اليمن اللواء الركن تركي المالكي، اليوم السبت، أن الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه م...",
      "body": "أعلن المتحدث الرسمي باسم قوات تحالف دعم الشرعية في اليمن اللواء الركن تركي المالكي، اليوم السبت، أن الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.",
      "published": "2026-12-05T06:10:00+03:00",
@@ -302,7 +237,7 @@
      "lang": "ar",
      "title": "التحالف: اعتراض وتدمير صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض",
      "url": "https://www.alraimedia.com/article/10884838/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A8%D8%A7%D9%84%D9%8A%D8%B3%D8%AA%D9%8A-%D8%A3%D8%B7%D9%84%D9%82%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-     "section": "latest",
+     "section": "world",
      "summary": "أعلن المتحدث الرسمي باسم قوات تحالف دعم الشرعية في اليمن اللواء الركن تركي المالكي، اليوم السبت، أن الدفاع الجوي اعترض ودمر صاروخ باليستي أطلقته الميليشيا الحوثية الإرهابية باتجاه...",
      "body": "",
      "published": "2026-12-05T01:36:00+03:00",
@@ -318,7 +253,6 @@
     "entities": [],
     "tags": [
      "gulf",
-     "latest",
      "world"
     ],
     "_source": "extractive",
@@ -384,6 +318,62 @@
     "watch_next_en": "",
     "summary_ar": "جرى خلال اللقاء الإشادة بالعلاقات بين البلدين الصديقين والتأكيد على أهمية تعزيز التعاون المشترك قدم سفير دولة الكويت لدى ألبانيا محسن العجمي اليوم الجمعة أوراق اعتماده سفيرا غير مقيم ومحالا لدى كوسوفو إلى رئيسة الجمهورية يوستينا شيروكا بولا وذلك خلال مراسم رسمية أقيمت في العاصمة بريشتينا. وذكرت سفارة دولة الكويت لدى ألبانيا في بيان أنه خلال مراسم تقديم أوراق الاعتماد نقل السفير العجمي تحيات حضرة صاحب السمو أمير…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الأنباء.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
+   "key": "fd403d40aa9f7604",
+   "score": 13.759,
+   "sources": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "«البلدية»: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
+     "url": "https://www.alanba.com.kw/1387937",
+     "section": "kuwait",
+     "summary": "",
+     "body": "",
+     "published": "2026-12-04T16:57:56+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
+     "url": "https://www.alraimedia.com/article/10884824/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-25-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D9%88%D8%AA%D9%88%D8%AC%D9%8A%D9%87-38-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1%D8%A7-%D9%88%D8%B1%D9%81%D8%B9-7-%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D9%85%D9%87%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D9%86",
+     "section": "local",
+     "summary": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خد...",
+     "body": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خدمات البلدية، الأربعاء الموافق 2 ديسمبر 2026، على المحلات والأنشطة التجارية بمنطقة أسواق القرين، عن تحرير 25 مخالفة وتوجيه 38 إنذارًا ورفع 7 مركبات مهملة.وأسفرت جهود إدارة النظافة العامة وإشغالات الطرق خلال الحملة عن تحرير 9 مخالفات نظافة ومخالفتين لإشغالات الطرق، وتوجيه 27 إنذار نظافة و11 إنذار إشغالات طرق، إلى جانب رفع 7 مركبات مهملة.فيما أسفرت جهود إدارة التدقيق ومتابعة خدمات البلدية عن تحرير 14 مخالفة إعلانات.",
+     "published": "2026-12-04T19:08:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "بلدية الكويت: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "kuwait",
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خدمات البلدية، الأربعاء الموافق 2 ديسمبر 2026، على المحلات والأنشطة التجارية بمنطقة أسواق القرين، عن تحرير 25 مخالفة وتوجيه 38 إنذارًا ورفع 7 مركبات مهملة.وأسفرت جهود إدارة النظافة العامة وإشغالات الطرق خلال الحملة عن تحرير 9 مخالفات نظافة…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «البلدية»: تحرير 25 مخالفة وتوجيه 38 إنذاراً ورفع 7 مركبات مهملة في أسواق القرين",
+    "watch_next_en": "",
+    "summary_ar": "أسفرت الحملة الميدانية التي نفذتها وزارة الداخلية بمشاركة جهات الدولة، وبالتعاون مع فرع بلدية محافظة مبارك الكبير، ممثلًا بإدارتي النظافة العامة وإشغالات الطرق، والتدقيق ومتابعة خدمات البلدية، الأربعاء الموافق 2 ديسمبر 2026، على المحلات والأنشطة التجارية بمنطقة أسواق القرين، عن تحرير 25 مخالفة وتوجيه 38 إنذارًا ورفع 7 مركبات مهملة.وأسفرت جهود إدارة النظافة العامة وإشغالات الطرق خلال الحملة عن تحرير 9 مخالفات نظافة…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -624,7 +614,7 @@
   },
   {
    "key": "c7adf721ce3ef9c3",
-   "score": 11.159,
+   "score": 10.559,
    "sources": [
     "الرأي",
     "Arab Times"
@@ -637,7 +627,7 @@
      "lang": "ar",
      "title": "26 قتيلا جراء اندلاع حريق داخل نفق في شرق الصين",
      "url": "https://www.alraimedia.com/article/10884844/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/26-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%86%D8%AF%D9%84%D8%A7%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D8%AF%D8%A7%D8%AE%D9%84-%D9%86%D9%81%D9%82-%D9%81%D9%8A-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B5%D9%8A%D9%86",
-     "section": "latest",
+     "section": "world",
      "summary": "أدى اندلاع حريق داخل نفق على طريق سريع في شرق الصين إلى مقتل 26 شخصا حوصروا بعد اشتعال النيران في شاحنة، وفق ما ذكرت وسائل إعلام رسمية صينية اليوم السبت.وأفادت شبكة «سي سي تي في» ا...",
      "body": "أدى اندلاع حريق داخل نفق على طريق سريع في شرق الصين إلى مقتل 26 شخصا حوصروا بعد اشتعال النيران في شاحنة، وفق ما ذكرت وسائل إعلام رسمية صينية اليوم السبت.\n\nوأفادت شبكة «سي سي تي في» الصينية الرسمية بأن الحادث وقع قرابة الساعة 11.50 من مساء أمس الجمعة (15.50 توقيت غرينتش) حين «اشتعلت النيران في شاحنة نقل ثقيلة نصف مقطورة، ما أدى إلى احتجاز مركبات وأشخاص» داخل نفق جيكنغ الواقع على طريق شنيانغ-هايكو السريع في مقاطعة فوجيان.\n\n«سنتكوم»: إنقاذ طيار مقاتلة «إف-16» أميركية بنجاح بعد قفزه من الطائرة قرب سواحل سلطنة عمان منذ 33 دقيقة ترامب: الحرب على إيران تهدف إلى إعادتها لطاولة المفاوضات ومنعها من امتلاك سلاح نووي منذ ساعتين\n\nوكان تقرير أولي قد ذكر بأنه عُثر على 26 شخصا عالقين في الموقع، حيث لم تظهر على 22 منهم «أي مؤشرات على الحياة»، بينما نُقل أربعة أشخاص إلى المستشفى لتلقي العلاج.\n\nوأفادت الشبكة الرسمية لاحقا بارتفاع حصيلة الوفيات إلى 26 شخصا، نقلا عن «جهات معنية».\n\nوبدت أجزاء من الطريق السريع بالقرب من النفق مغلقة السبت، وفقا لخرائط «بايدو» التي أشارت إلى وجود «تدابير للتحكم في حركة المرور».\n\nوأكدت «سي سي تي في» السبت السيطرة على الحريق، مشيرة إلى فتح تحقيق في الحادث.",
      "published": "2026-12-05T05:43:00+03:00",
@@ -656,7 +646,7 @@
      "tier": 2
     }
    ],
-   "category": "Society & Services",
+   "category": "World & Region",
    "analysis": {
     "headline_en": "",
     "headline_ar": "26 قتيلا جراء اندلاع حريق داخل نفق في شرق الصين",
@@ -664,6 +654,7 @@
     "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
     "entities": [],
     "tags": [
+     "world",
      "latest"
     ],
     "_source": "extractive",
@@ -679,7 +670,7 @@
   },
   {
    "key": "53296c8f53231017",
-   "score": 10.159,
+   "score": 9.559,
    "sources": [
     "الجريدة",
     "الرأي"
@@ -704,7 +695,7 @@
      "lang": "ar",
      "title": "الحكم على مستشار الأمن القومي السابق لترامب جون بولتون بالسجن ستة أشهر",
      "url": "https://www.alraimedia.com/article/10884830/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%84%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AC%D9%88%D9%86-%D8%A8%D9%88%D9%84%D8%AA%D9%88%D9%86-%D8%A8%D8%A7%D9%84%D8%B3%D8%AC%D9%86-%D8%B3%D8%AA%D8%A9-%D8%A3%D8%B4%D9%87%D8%B1",
-     "section": "latest",
+     "section": "world",
      "summary": "قضت محكمة أميركية الجمعة بالسجن ستة أشهر بحق جون بولتون الذي شغل منصب مستشار الأمن القومي أثناء ولاية الرئيس دونالد ترامب قبل أن يصبح من أشد منتقديه، في قضية احتفاظه بمعلومات سرية،...",
      "body": "قضت محكمة أميركية الجمعة بالسجن ستة أشهر بحق جون بولتون الذي شغل منصب مستشار الأمن القومي أثناء ولاية الرئيس دونالد ترامب قبل أن يصبح من أشد منتقديه، في قضية احتفاظه بمعلومات سرية، حسبما أعلنت وسائل إعلام أميركية.\n\nوكان المدعون الفدراليون قد طلبوا إنزال عقوبة السجن خمس سنوات بحق بولتون (78 عاما)، فيما طلب محاموه تجنيبه الحبس والاكتفاء بوضعه تحت المراقبة القضائية، حسبما ذكرت شبكة «سي إن إن» ووسائل إعلام أخرى.\n\nبريطانيا وفرنسا ترفضان الاتهامات الروسية في شأن محادثة مزعومة بين زعيمي البلدين منذ ساعة روسيا تستدعي سفيري بريطانيا وفرنسا وتلوح بالرد على أي تصعيد منذ ساعتين",
      "published": "2026-12-04T21:57:00+03:00",
@@ -719,8 +710,7 @@
     "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
     "entities": [],
     "tags": [
-     "world",
-     "latest"
+     "world"
     ],
     "_source": "extractive",
     "summary_en": "قضت محكمة أميركية الجمعة بالسجن ستة أشهر بحق جون بولتون الذي شغل منصب مستشار الأمن القومي أثناء ولاية الرئيس دونالد ترامب قبل أن يصبح من أشد منتقديه، في قضية احتفاظه بمعلومات سرية، حسبما أعلنت وسائل إعلام أميركية. وكان المدعون الفدراليون قد طلبوا إنزال عقوبة السجن خمس سنوات بحق بولتون (78 عاما)، فيما طلب محاموه تجنيبه الحبس والاكتفاء بوضعه تحت المراقبة القضائية، حسبما ذكرت شبكة «سي إن إن» ووسائل إعلام أخرى. بريطانيا…",
@@ -850,73 +840,6 @@
     "watch_next_en": "",
     "summary_ar": "",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: Kuwait Times, Arab Times.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "ecd219ae8d394515",
-   "score": 9.051,
-   "sources": [
-    "Times Kuwait",
-    "Arab Times"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "F-16 fighter jet goes down near Oman, US investigates, tensions intensify",
-     "url": "https://timeskuwait.com/f-16-fighter-jet-goes-down-near-oman-us-investigates-tensions-intensify/",
-     "section": "latest",
-     "summary": "Aircraft believed to have been brought down by a surface-to-air missile, although this has not been officially confirmed – US official tells CBS News Tensions in the strategically vital Strait of Hormuz intensified after a US F-16 fighter jet went down near Oman’s coast, prompting a rescue operation that successfully recovered the pilot, as Washington …\n\nThe post F-16 fighter jet goes down near Oman, US investigates, tensions intensify appeared first on Times Kuwait.",
-     "body": "Aircraft believed to have been brought down by a surface-to-air missile, although this has not been officially confirmed – US official tells CBS News\n\nTensions in the strategically vital Strait of Hormuz intensified after a US F-16 fighter jet went down near Oman’s coast, prompting a rescue operation that successfully recovered the pilot, as Washington investigates the cause of the incident amid continuing military confrontations with Iran.\n\nUS President Donald Trump confirmed that the pilot was in good condition, saying American forces had recovered him. “They have him 100%. They went out and picked him up,” Trump told Fox News, adding that the pilot was in great shape but the exact circumstances surrounding the aircraft’s loss remained unclear.\n\nA US official, speaking to CBS News, said the aircraft was believed to have been brought down by a surface-to-air missile, although this has not been officially confirmed.\n\nSeparately, CENTCOM announced that its forces had intercepted another Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz. The unmanned vessel was reportedly launched by Iran’s Islamic Revolutionary Guard Corps from its central coastal region. It was the second such interception announced by the US military during the week.\n\nThe latest developments come amid continuing tensions over control and security of the strategic waterway, through which a significant share of global energy supplies passes.",
-     "published": "2026-12-05T07:40:40+00:00",
-     "tier": 2
-    },
-    {
-     "source_id": "arabtimes",
-     "source_name": "Arab Times",
-     "lang": "en",
-     "title": "US Rescues F-16 Pilot After Fighter Jet Goes Down Near Oman Coast",
-     "url": "https://www.arabtimesonline.com/news/us-rescues-f-16-pilot-after-fighter-jet-goes-down-near-oman-coast/",
-     "section": "latest",
-     "summary": "WASHINGTON, Dec 5: US Central Command (CENTCOM) forces have successfully rescued a US Air Force F-16 fighter jet pilot following an emergency ejection near the coast of Oman on Dec...",
-     "body": "",
-     "published": "2026-12-05T09:30:00+03:00",
-     "tier": 2
-    },
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "Trump Confirms US F-16 Fighter Jet Crash Near Strait of Hormuz, Pilot Rescued",
-     "url": "https://timeskuwait.com/trump-confirms-us-f-16-fighter-jet-crash-near-strait-of-hormuz-pilot-rescued/",
-     "section": "latest",
-     "summary": "US President Donald Trump confirmed on Friday night that a US Air Force F-16 fighter jet crashed near the Strait of Hormuz, with its pilot successfully rescued and reported to be in good condition. Speaking to reporters at the Ronald Reagan Presidential Library in Simi Valley, California, Trump said the exact cause of the crash …\n\nThe post Trump Confirms US F-16 Fighter Jet Crash Near Strait of Hormuz, Pilot Rescued appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-05T03:30:47+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {
-    "headline_en": "F-16 fighter jet goes down near Oman, US investigates, tensions intensify",
-    "headline_ar": "",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "latest"
-    ],
-    "_source": "extractive",
-    "summary_en": "Aircraft believed to have been brought down by a surface-to-air missile, although this has not been officially confirmed – US official tells CBS News Tensions in the strategically vital Strait of Hormuz intensified after a US F-16 fighter jet went down near Oman’s coast, prompting a rescue operation that successfully recovered the pilot, as Washington investigates the cause of the incident amid continuing military…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): Times Kuwait, Arab Times.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: US Rescues F-16 Pilot After Fighter Jet Goes Down Near Oman Coast; Trump Confirms US F-16 Fighter Jet Crash Near Strait of Hormuz, Pilot Rescued",
-    "watch_next_en": "",
-    "summary_ar": "",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: Times Kuwait, Arab Times.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -1056,48 +979,6 @@
     "watch_next_en": "",
     "summary_ar": "",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: Kuwait Times.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "7e3deb6fa96b225d",
-   "score": 6.659,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "كبس مركبة وإحالة قائدها إلى «المركزي» لقيادته بسرعة تجاوزت 240 كم/ساعة",
-     "url": "https://www.aljarida.com/article/152492",
-     "section": "local",
-     "summary": "تمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر.ورصدت إدارة الرقاب...",
-     "body": "«الداخلية»: لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر\n\nتمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر.\n\nورصدت إدارة الرقابة الأمنية مقطعاً مصوراً للمركبة أظهرت بياناته أن قائدها كان يقود بسرعة تجاوزت 240 كم / ساعة، وباستكمال أعمال البحث والتحري تم رصد مقطع مصور آخر للمركبة ذاتها أثناء ارتكاب قائدها مخالفة الاستهتار والرعونة بالقيادة.\n\nوأكدت وزارة الداخلية أنها لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر، وأنها ماضية في ضبط المخالفين واتخاذ الإجراءات القانونية الرادعة بحقهم، حفاظاً على الأرواح والممتلكات.",
-     "published": "2026-12-04T17:31:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "كبس مركبة وإحالة قائدها إلى «المركزي» لقيادته بسرعة تجاوزت 240 كم/ساعة",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "«الداخلية»: لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر تمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر. ورصدت إدارة الرقابة الأمنية مقطعاً مصوراً للمركبة أظهرت بياناته أن قائدها كان يقود بسرعة تجاوزت 240 كم / ساعة، وباستكمال أعمال البحث والتحري تم رصد مقطع مصور آخر للمركبة ذاتها…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
-    "watch_next_en": "",
-    "summary_ar": "«الداخلية»: لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر تمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر. ورصدت إدارة الرقابة الأمنية مقطعاً مصوراً للمركبة أظهرت بياناته أن قائدها كان يقود بسرعة تجاوزت 240 كم / ساعة، وباستكمال أعمال البحث والتحري تم رصد مقطع مصور آخر للمركبة ذاتها…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -1481,48 +1362,6 @@
    }
   },
   {
-   "key": "91eb218cf4b6476a",
-   "score": 6.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "ترامب يعين سفير واشنطن لدى الأمم المتحدة مايك والتز متحدثا باسم البيت الأبيض",
-     "url": "https://www.alraimedia.com/article/10884847/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%8A%D9%86-%D8%B3%D9%81%D9%8A%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%85%D8%A7%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D8%AA%D8%B2-%D9%85%D8%AA%D8%AD%D8%AF%D8%AB%D8%A7-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
-     "section": "latest",
-     "summary": "أعلن الرئيس الأميركي دونالد ترامب في وقت متأخر أمس الجمعة، أن مايك والتز الذي يشغل منصب سفير واشنطن لدى الأمم المتحدة سيتولى مهام المتحدث باسم الأبيض.وكتب ترامب على منصته «تروث سوش...",
-     "body": "أعلن الرئيس الأميركي دونالد ترامب في وقت متأخر أمس الجمعة، أن مايك والتز الذي يشغل منصب سفير واشنطن لدى الأمم المتحدة سيتولى مهام المتحدث باسم الأبيض.\n\nوكتب ترامب على منصته «تروث سوشال» للتواصل الاجتماعي «كان مايك متميزا على كل المستويات، ولا يساورني أدنى شك في أنه سيكون متحدثا إعلاميا رائعا بحق، يسير على خطى كارولاين ليفيت وآخرين ممن أدوا عملا رائعا».",
-     "published": "2026-12-05T07:52:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "ترامب يعين سفير واشنطن لدى الأمم المتحدة مايك والتز متحدثا باسم البيت الأبيض",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "latest"
-    ],
-    "_source": "extractive",
-    "summary_en": "أعلن الرئيس الأميركي دونالد ترامب في وقت متأخر أمس الجمعة، أن مايك والتز الذي يشغل منصب سفير واشنطن لدى الأمم المتحدة سيتولى مهام المتحدث باسم الأبيض. وكتب ترامب على منصته «تروث سوشال» للتواصل الاجتماعي «كان مايك متميزا على كل المستويات، ولا يساورني أدنى شك في أنه سيكون متحدثا إعلاميا رائعا بحق، يسير على خطى كارولاين ليفيت وآخرين ممن أدوا عملا رائعا».",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
-    "watch_next_en": "",
-    "summary_ar": "أعلن الرئيس الأميركي دونالد ترامب في وقت متأخر أمس الجمعة، أن مايك والتز الذي يشغل منصب سفير واشنطن لدى الأمم المتحدة سيتولى مهام المتحدث باسم الأبيض. وكتب ترامب على منصته «تروث سوشال» للتواصل الاجتماعي «كان مايك متميزا على كل المستويات، ولا يساورني أدنى شك في أنه سيكون متحدثا إعلاميا رائعا بحق، يسير على خطى كارولاين ليفيت وآخرين ممن أدوا عملا رائعا».",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
    "key": "6b05243ac1a5b845",
    "score": 6.558,
    "sources": [
@@ -1607,6 +1446,48 @@
    }
   },
   {
+   "key": "7e3deb6fa96b225d",
+   "score": 6.059,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "كبس مركبة وإحالة قائدها إلى «المركزي» لقيادته بسرعة تجاوزت 240 كم/ساعة",
+     "url": "https://www.aljarida.com/article/152492",
+     "section": "local",
+     "summary": "تمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر.ورصدت إدارة الرقاب...",
+     "body": "«الداخلية»: لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر\n\nتمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر.\n\nورصدت إدارة الرقابة الأمنية مقطعاً مصوراً للمركبة أظهرت بياناته أن قائدها كان يقود بسرعة تجاوزت 240 كم / ساعة، وباستكمال أعمال البحث والتحري تم رصد مقطع مصور آخر للمركبة ذاتها أثناء ارتكاب قائدها مخالفة الاستهتار والرعونة بالقيادة.\n\nوأكدت وزارة الداخلية أنها لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر، وأنها ماضية في ضبط المخالفين واتخاذ الإجراءات القانونية الرادعة بحقهم، حفاظاً على الأرواح والممتلكات.",
+     "published": "2026-12-04T17:31:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "كبس مركبة وإحالة قائدها إلى «المركزي» لقيادته بسرعة تجاوزت 240 كم/ساعة",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "«الداخلية»: لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر تمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر. ورصدت إدارة الرقابة الأمنية مقطعاً مصوراً للمركبة أظهرت بياناته أن قائدها كان يقود بسرعة تجاوزت 240 كم / ساعة، وباستكمال أعمال البحث والتحري تم رصد مقطع مصور آخر للمركبة ذاتها…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
+    "watch_next_en": "",
+    "summary_ar": "«الداخلية»: لن تتهاون مع الاستهتار بالقيادة وتعريض أرواح مستخدمي الطريق للخطر تمكنت الإدارة العامة للمرور، ممثلة بإدارة الرقابة الأمنية، من ضبط مركبة وقائدها لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر. ورصدت إدارة الرقابة الأمنية مقطعاً مصوراً للمركبة أظهرت بياناته أن قائدها كان يقود بسرعة تجاوزت 240 كم / ساعة، وباستكمال أعمال البحث والتحري تم رصد مقطع مصور آخر للمركبة ذاتها…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
    "key": "d2e038992a7f1c9a",
    "score": 6.059,
    "sources": [
@@ -1622,13 +1503,31 @@
      "url": "https://www.alraimedia.com/article/10884819/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%82%D8%B7%D8%B9%D8%AA-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D9%85%D9%87%D9%85%D8%A9-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D8%B2%D9%85",
      "section": "local",
      "summary": "أكد وزير الصحة الدكتور أحمد العوضي اليوم أن دولة الكويت قد قطعت خطوات مهمة في بناء خدمات الروماتيزم حيث يعمل في البلاد اليوم نحو 60 طبيبا وطبيبة متخصصين في روماتيزم الكبار والأطفال...",
-     "body": "",
+     "body": "أكد وزير الصحة الدكتور أحمد العوضي اليوم أن دولة الكويت قد قطعت خطوات مهمة في بناء خدمات الروماتيزم حيث يعمل في البلاد اليوم نحو 60 طبيبا وطبيبة متخصصين في روماتيزم الكبار والأطفال في 85 عيادة بجميع المحافظات ويقدمون خبراتهم التي اكتسبوها من برامج تخصصية في الكويت وكندا وبريطانيا والولايات المتحدة.\n\nالسفير الزمانان: العمل الخيري الكويتي امتداد لقيم أصيلة متجذرة في مجتمعنا منذ ساعة العمر يبحث مع كبير مستشاري رئيس الوزراء البريطاني وسفير المملكة المتحدة تعزيز التعاون في عدة مجالات منذ ساعة\n\nقال الوزير العوضي إن هذا اللقاء يفتح المجال للحوار وتبادل الخبرات بين أطباء الروماتيزم وزملائهم في الأمراض الجلدية والجهاز الهضمي والجهاز التنفسي وسائر التخصصات.\n\nوأضاف \"إن حجم هذه الأمراض يضع أمامنا مسؤولية واضحة وذلك وفقا لمنظمة الصحة العالمية التي تقدر أن نحو 1.71 مليار شخص حول العالم يعيشون مع حالات عضلية هيكلية ويشمل هذا العبء أمراضا متعددة منها التهاب المفاصل الروماتويدي.\n\nوأوضح أن عدد العيادات المشتركة بين التخصصات بلغ 21 عيادة منها سبع عيادات للروماتيزم والجلدية، وثماني عيادات للروماتيزم والجهاز التنفسي، وأربع عيادات للروماتيزم والحمل، واثنتين لأمراض الكلى، مبينا أن هذه الخدمات أضيف إليها عيادات سونار المفاصل إلى جانب سونار الأوعية الدموية وفحص الشعيرات الدموية بالمجهر عبر جهود تعكس تطور الخدمة وتؤكد قيمة التعاون بين التخصصات في تشخيص الحالات ومتابعتها، ومؤكدا أن المريض لا يأتي إلينا بمرض منفصل عن بقية حياته.\n\nولفت إلى أن العلاج البيولوجي أصبح خيارا مهما في علاج عدد من الأمراض وفتح أمام المرضى فرصا علاجية واسعة إذ أصدر في أغسطس الماضي قرارا وزاريا ينظم وصف العلاجات البيولوجية وصرفها ومتابعتها في وزارة الصحة ما أسس لأول إطار تنظيمي متكامل لها ويشمل ذلك اعتماد البروتوكولات ومعايير اختيار المرضى ومتابعة مأمونية العلاج ونتائجه السريرية والاقتصادية وتعزيز الإبلاغ عن الآثار الجانبية واليقظة الدوائية.\n\nوبين أن القرار ينظم الاستخدام العلمي للعلاجات البيولوجية المشابهة وفق الضوابط المعتمدة ويهيئ للتعامل المسؤول مع العلاجات المتقدمة ذات المنشأ البيولوجي من خلال قصر استخدامها على المراكز المؤهلة وضمان تتبعها ومتابعة نتائجها.\n\nوأكد الوزير العوضي أهمية أن يصل العلاج المناسب إلى المريض المناسب وفق الدليل العلمي وأحدث البروتوكولات مع قياس القيمة العلاجية الفعلية وكفاءة استخدام الموارد من دون أن يكون ترشيد الاستخدام على حساب جودة الرعاية أو سلامة المرضى.\n\nوذكر أنه لا يكتمل تطوير الخدمة من دون الاستثمار في الكفاءات حيث إن برامج البورد الكويتي والزمالات داخل البلاد وخارجها تمثل مسارا أساسيا لإعداد أطباء مؤهلين وتعزيز الخبرة الوطنية.\n\nوأعرب الوزير العوضي في هذا الصدد عن اعتزازه بأن عددا من المتخصصين في هذه المجالات يشاركون اليوم في تدريب أطباء البورد الكويتي والزمالات، مؤكدا أنهم يقدمون الرعاية وينقلون المعرفة ويسهمون في إعداد جيل جديد من الكفاءات الوطنية.\n\nوشدد على ضرورة استمرارية التعليم الطبي ومراجعة الممارسات في ضوء الأدلة الحديثة والعمل كفريق ضمن منظومة صحية واحدة، داعيا المولى عز وجل بأن يحفظ الكويت ويديم عليها نعمة الأمن والأمان في ظل القيادة الرشيدة.\n\nكما أعرب عن شكره وتقديره لرئيسة المؤتمر ورئيسة رابطة أطباء الروماتيزم الكويتية الدكتورة هبة الهاجري ولأعضاء الرابطة واللجنة المنظمة على جهودهم بانعقاد هذا المؤتمر الذي يعد ثمرة عمل مهني متواصل ورؤية تؤمن بأن تطوير الرعاية يبدأ من جمع الخبرات حول احتياجات المرضى.\n\nبدورها أعربت الهاجري عن شكرها وتقديرها لوزير الصحة على دعمه المتواصل للأنشطة العلمية والطبية وحرصه على تمكين الكفاءات الوطنية والارتقاء بمنظومة الرعاية الصحية في دولة الكويت.\n\nوقالت إن «ما يميز مؤتمرنا اليوم أنه مؤتمر وطني بكل تفاصيله بدءا من التخطيط والإعداد مرورا بالشركة المنظمة وإعداد المحتوى والمادة العلمية وصولا إلى المحاضرين ومديري الجلسات والمناقشين الذين يمثلون نخبة من الكفاءات الطبية الوطنية».\n\nوأضافت أن هذا المؤتمر الذي يشهد مشاركة من دول مجلس التعاون لدول الخليج العربية وفي مقدمتهم رؤساء جمعيات الروماتيزم الخليجية أو من يمثلهم يقوم على خبرات كويتية ويعكس ما تزخر به دولة الكويت من كفاءات طبية وعلمية وتنظيمية قادرة على إعداد وقيادة مؤتمرات علمية متخصصة وتقديم محتوى علمي رصين يواكب المستجدات العالمية ويلبي احتياجات منظومتنا الصحية.\n\nوذكرت أن الجمع بين تخصصات الروماتيزم والجلدية والجهاز الهضمي في هذا المؤتمر يأتي انطلاقا من واقع الممارسة السريرية إذ إن العديد من الأمراض الالتهابية والمناعية قد تؤثر في أكثر من جهاز في جسم المريض الأمر الذي يستدعي تنسيق الجهود والقرارات العلاجية بين مختلف التخصصات.\n\nوأشارت إلى أن تخصص الروماتيزم في دولة الكويت شهد تطورا ملحوظا على مستوى الكفاءات البشرية والخدمات التشخيصية والعلاجية إذ تشير الإحصاءات إلى وجود 59 طبيبا وطبيبة في تخصص الروماتيزم بواقع 33 طبيبا و26 طبيبة إلى جانب 85 عيادة للروماتيزم.",
      "published": "2026-12-04T16:30:00+03:00",
      "tier": 1
     }
    ],
    "category": "Society & Services",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "وزير الصحة: الكويت قطعت خطوات مهمة في بناء خدمات «الروماتيزم»",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "أكد وزير الصحة الدكتور أحمد العوضي اليوم أن دولة الكويت قد قطعت خطوات مهمة في بناء خدمات الروماتيزم حيث يعمل في البلاد اليوم نحو 60 طبيبا وطبيبة متخصصين في روماتيزم الكبار والأطفال في 85 عيادة بجميع المحافظات ويقدمون خبراتهم التي اكتسبوها من برامج تخصصية في الكويت وكندا وبريطانيا والولايات المتحدة. السفير الزمانان: العمل الخيري الكويتي امتداد لقيم أصيلة متجذرة في مجتمعنا منذ ساعة العمر يبحث مع كبير مستشاري رئيس…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
+    "watch_next_en": "",
+    "summary_ar": "أكد وزير الصحة الدكتور أحمد العوضي اليوم أن دولة الكويت قد قطعت خطوات مهمة في بناء خدمات الروماتيزم حيث يعمل في البلاد اليوم نحو 60 طبيبا وطبيبة متخصصين في روماتيزم الكبار والأطفال في 85 عيادة بجميع المحافظات ويقدمون خبراتهم التي اكتسبوها من برامج تخصصية في الكويت وكندا وبريطانيا والولايات المتحدة. السفير الزمانان: العمل الخيري الكويتي امتداد لقيم أصيلة متجذرة في مجتمعنا منذ ساعة العمر يبحث مع كبير مستشاري رئيس…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "067d3bfa98bb2209",
@@ -1646,13 +1545,31 @@
      "url": "https://www.alraimedia.com/article/10884817/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D8%A7%D9%85%D8%AA%D8%AF%D8%A7%D8%AF-%D9%84%D9%82%D9%8A%D9%85-%D8%A3%D8%B5%D9%8A%D9%84%D8%A9-%D9%85%D8%AA%D8%AC%D8%B0%D8%B1%D8%A9-%D9%81%D9%8A-%D9%85%D8%AC%D8%AA%D9%85%D8%B9%D9%86%D8%A7",
      "section": "local",
      "summary": "قال سفير دولة الكويت لدى الأردن سامي الزمانان إن العمل الخيري الكويتي يمثل امتدادا لقيم أصيلة متجذرة في المجتمع ويعكس الصورة الحضارية والإنسانية لدولة الكويت. وذكرت سفارة دولة الكو...",
-     "body": "",
+     "body": "قال سفير دولة الكويت لدى الأردن سامي الزمانان إن العمل الخيري الكويتي يمثل امتدادا لقيم أصيلة متجذرة في المجتمع ويعكس الصورة الحضارية والإنسانية لدولة الكويت.\n\nالعمر يبحث مع كبير مستشاري رئيس الوزراء البريطاني وسفير المملكة المتحدة تعزيز التعاون في عدة مجالات منذ 36 دقيقة ‏محافظ الجهراء: تسريع الإجراءات الفنية اللازمة للمحافظة على مبنى القصر الأحمر منذ 45 دقيقة\n\nونقل البيان عن السفير الزمانان إشادته بهذه المبادرات التي تسهم في مساندة الفئات الأكثر احتياجا وتعزز قيم التكافل والتراحم، موضحا أن ما يشهده القطاع الخيري من نشاط ومبادرات يعكس الدعم والرعاية اللذين توليهما القيادة السياسية في دولة الكويت للعمل الخيري والإنساني بما يسهم في تمكين المؤسسات الخيرية من مواصلة رسالتها وتعزيز دورها المجتمعي والإنساني.\n\nمن جانبه قال رئيس قطاع البرامج والمبادرات في (نماء الخيرية) خالد الشامري إن الرحلة التطوعية التي ينظمها (مركز نماء للعمل التطوعي) تزامنا مع (اليوم الدولي للعمل التطوعي) الذي يصادف غدا السبت تتضمن تنفيذ مجموعة من المشروعات الإنسانية أبرزها تقديم الكسوة الشتوية للأيتام وتنظيم رحلة ترفيهية لإدخال السرور إلى نفوسهم إلى جانب توزيع السلال الغذائية على الأسر المستحقة وتنفيذ عدد من المبادرات الإغاثية والإنسانية الأخرى.\n\nوأشار الى أن الرحلة تمثل فرصة عملية للمتطوعين لتجسيد قيم العطاء على أرض الواقع واكتساب الخبرات الإنسانية وتعزيز روح المبادرة والعمل الجماعي.",
      "published": "2026-12-04T15:49:00+03:00",
      "tier": 1
     }
    ],
    "category": "Government & Politics",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "السفير الزمانان: العمل الخيري الكويتي امتداد لقيم أصيلة متجذرة في مجتمعنا",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "قال سفير دولة الكويت لدى الأردن سامي الزمانان إن العمل الخيري الكويتي يمثل امتدادا لقيم أصيلة متجذرة في المجتمع ويعكس الصورة الحضارية والإنسانية لدولة الكويت. العمر يبحث مع كبير مستشاري رئيس الوزراء البريطاني وسفير المملكة المتحدة تعزيز التعاون في عدة مجالات منذ 36 دقيقة ‏محافظ الجهراء: تسريع الإجراءات الفنية اللازمة للمحافظة على مبنى القصر الأحمر منذ 45 دقيقة ونقل البيان عن السفير الزمانان إشادته بهذه المبادرات…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
+    "watch_next_en": "",
+    "summary_ar": "قال سفير دولة الكويت لدى الأردن سامي الزمانان إن العمل الخيري الكويتي يمثل امتدادا لقيم أصيلة متجذرة في المجتمع ويعكس الصورة الحضارية والإنسانية لدولة الكويت. العمر يبحث مع كبير مستشاري رئيس الوزراء البريطاني وسفير المملكة المتحدة تعزيز التعاون في عدة مجالات منذ 36 دقيقة ‏محافظ الجهراء: تسريع الإجراءات الفنية اللازمة للمحافظة على مبنى القصر الأحمر منذ 45 دقيقة ونقل البيان عن السفير الزمانان إشادته بهذه المبادرات…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "f23713b468949abb",
@@ -1724,54 +1641,6 @@
     }
    ],
    "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "15caf93439cb3504",
-   "score": 6.059,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Today in Kuwait's history",
-     "url": "https://kuwaittimes.com/article/54943/kuwait/today-in-kuwaits-history/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Following are events that took place in Kuwait on December 4:1954 — The Kuwaiti government formed a special panel chaired by Sheikh Jaber Al-Ali Al-Sabah to help people reb...",
-     "body": "",
-     "published": "2026-12-04T12:51:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "9299a07bde60bd0e",
-   "score": 6.059,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Beekeepers harvest Kuwait's Sidr honey as local producers collect international awards",
-     "url": "https://kuwaittimes.com/article/54942/kuwait/beekeepers-harvest-kuwaits-sidr-honey-as-local-producers-collect-international-awards/",
-     "section": "kuwait",
-     "summary": "KUWAIT: Beekeepers across Kuwait are harvesting this season's Sidr honey, a dark golden variety made from the nectar of the desert-hardy Sidr tree. Local producers have collected d...",
-     "body": "",
-     "published": "2026-12-04T12:45:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Culture & Entertainment",
    "analysis": {}
   },
   {
@@ -1919,6 +1788,30 @@
    "analysis": {}
   },
   {
+   "key": "91eb218cf4b6476a",
+   "score": 5.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "ترامب يعين سفير واشنطن لدى الأمم المتحدة مايك والتز متحدثا باسم البيت الأبيض",
+     "url": "https://www.alraimedia.com/article/10884847/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%8A%D9%86-%D8%B3%D9%81%D9%8A%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D9%85%D8%A7%D9%8A%D9%83-%D9%88%D8%A7%D9%84%D8%AA%D8%B2-%D9%85%D8%AA%D8%AD%D8%AF%D8%AB%D8%A7-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6",
+     "section": "world",
+     "summary": "أعلن الرئيس الأميركي دونالد ترامب في وقت متأخر أمس الجمعة، أن مايك والتز الذي يشغل منصب سفير واشنطن لدى الأمم المتحدة سيتولى مهام المتحدث باسم الأبيض.وكتب ترامب على منصته «تروث سوش...",
+     "body": "",
+     "published": "2026-12-05T07:52:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "2862bb1d3ba2e6d2",
    "score": 5.958,
    "sources": [
@@ -1960,6 +1853,30 @@
      "summary": "بحث وزيرا خارجية سلطنة عمان السيد بدر البوسعيدي وإيران عباس عراقجي في طهران أمس الجمعة تطورات المشهد الإقليمي وانعكاساته على أمن المنطقة ومصالح دولها.وذكرت وزارة الخارجية العمانية...",
      "body": "",
      "published": "2026-12-05T09:42:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "ab8e828965f69c2e",
+   "score": 5.9,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "«حاسوب» جديد يجمع بين الخلايا الدماغية الحية والمكونات الإلكترونية المتطورة",
+     "url": "https://www.alanba.com.kw/1387964",
+     "section": "world",
+     "summary": "",
+     "body": "",
+     "published": "2026-12-05T07:53:40+00:00",
      "tier": 1
     }
    ],
@@ -2015,7 +1932,7 @@
    "analysis": {}
   },
   {
-   "key": "3850607267509ba0",
+   "key": "d17c3fae40295502",
    "score": 5.759,
    "sources": [
     "الرأي"
@@ -2026,112 +1943,16 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "«سنتكوم»: إنقاذ طيار مقاتلة «إف-16» أميركية بنجاح بعد قفزه من الطائرة قرب سواحل سلطنة عمان",
-     "url": "https://www.alraimedia.com/article/10884846/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%86%D8%AA%D9%83%D9%88%D9%85-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%B7%D9%8A%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%86%D8%AC%D8%A7%D8%AD-%D8%A8%D8%B9%D8%AF-%D9%82%D9%81%D8%B2%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%82%D8%B1%D8%A8-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
+     "title": "دراسة: ارتباط مقلق بين السكري من النوع الثاني وألزهايمر",
+     "url": "https://www.alraimedia.com/article/10884842/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D9%85%D9%82%D9%84%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%88%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%88%D8%A3%D9%84%D8%B2%D9%87%D8%A7%D9%8A%D9%85%D8%B1",
      "section": "latest",
-     "summary": "أعلنت القيادة المركزية الأميركية «سنتكوم»، اليوم السبت، إنقاذ طيار مقاتلة «إف-16» أميركية بنجاح عقب اضطراره لاستخدام مقعد القذف للطوارئ بالقرب من ساحل سلطنة عُمان.وقالت «سنتكوم» إن...",
+     "summary": "كشفت مراجعة علمية واسعة أن المصابين بالسكري من النوع الثاني يواجهون خطرا أعلى بنسبة 53 في المئة للإصابة بمرض ألزهايمر مقارنة بغير المصابين بالسكري.وحلل باحثون بقيادة جامعة كيرتن ال...",
      "body": "",
-     "published": "2026-12-05T06:57:00+03:00",
+     "published": "2026-12-05T04:25:00+03:00",
      "tier": 1
     }
    ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "362a2f75c4f78f32",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "ترامب: الحرب على إيران تهدف إلى إعادتها لطاولة المفاوضات ومنعها من امتلاك سلاح نووي",
-     "url": "https://www.alraimedia.com/article/10884843/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%87%D8%AF%D9%81-%D8%A5%D9%84%D9%89-%D8%A5%D8%B9%D8%A7%D8%AF%D8%AA%D9%87%D8%A7-%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%88%D9%85%D9%86%D8%B9%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%85%D8%AA%D9%84%D8%A7%D9%83-%D8%B3%D9%84%D8%A7%D8%AD-%D9%86%D9%88%D9%88%D9%8A",
-     "section": "latest",
-     "summary": "أكد الرئيس الأميركي دونالد ترامب أمس الجمعة أن الحرب التي تشنها بلاده على إيران لها هدف واضح يتمثل في إعادة طهران إلى طاولة المفاوضات ومنعها من تطوير أسلحة نووية، مشددا على أنها لن...",
-     "body": "",
-     "published": "2026-12-05T04:42:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "fcfd72ab6d9160be",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "ترامب: طيار الـ«إف-16» بخير.. ولا أحد يعرف بالضبط ما الذي حدث للطائرة",
-     "url": "https://www.alraimedia.com/article/10884841/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81-16-%D8%A8%D8%AE%D9%8A%D8%B1-%D9%88%D9%84%D8%A7-%D8%A3%D8%AD%D8%AF-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A8%D8%A7%D9%84%D8%B6%D8%A8%D8%B7-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AD%D8%AF%D8%AB-%D9%84%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9",
-     "section": "latest",
-     "summary": "أعلن الرئيس الأميركي دونالد ترامب عن إنقاذ طيار مقاتلة «إف-16» وهو «في حالة ممتازة»، وذلك في أعقاب ورود تقارير إعلامية أميركية عن فقدان طائرة من هذا الطراز بالقرب من إيران، مع احتم...",
-     "body": "",
-     "published": "2026-12-05T03:17:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "10b414af2367f170",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الاتحاد الأوروبي و«ناتو» وبريطانيا يدعون روسيا إلى الانخراط فورا في مفاوضات لإنهاء الحرب في أوكرانيا",
-     "url": "https://www.alraimedia.com/article/10884839/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%88%D9%86%D8%A7%D8%AA%D9%88-%D9%88%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%8A%D8%AF%D8%B9%D9%88%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D9%86%D8%AE%D8%B1%D8%A7%D8%B7-%D9%81%D9%88%D8%B1%D8%A7-%D9%81%D9%8A-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
-     "section": "latest",
-     "summary": "دعا الاتحاد الأوروبي وحلف شمال الأطلسي (ناتو) وبريطانيا أمس الجمعة روسيا إلى الانخراط الجاد ودون مزيد من التأخير في مفاوضات تهدف إلى إنهاء الحرب في أوكرانيا، مطالبين موسكو بالموافق...",
-     "body": "",
-     "published": "2026-12-05T02:34:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "851a659f9caede40",
-   "score": 5.755,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«وول ​ستريت جورنال»: سقوط مقاتلة «إف-16» قرب مضيق ‌هرمز وزورق مسير أميركي أنقذ الطيار",
-     "url": "https://www.alraimedia.com/article/10884840/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AC%D9%88%D8%B1%D9%86%D8%A7%D9%84-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B2%D9%88%D8%B1%D9%82-%D9%85%D8%B3%D9%8A%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A3%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1",
-     "section": "latest",
-     "summary": "⁠ذكرت صحيفة «وول ​ستريت جورنال»، نقلا ‌عن مصادر مطلعة، أن طائرة مقاتلة من ⁠طراز «إف-16» سقطت ⁠أمس الجمعة بالقرب من ⁠مضيق ‌هرمز، مضيفة أنه تم إنقاذ الطيار بواسطة زورق &zwn...",
-     "body": "",
-     "published": "2026-12-05T02:43:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -2231,7 +2052,7 @@
    "analysis": {}
   },
   {
-   "key": "d17c3fae40295502",
+   "key": "3850607267509ba0",
    "score": 5.159,
    "sources": [
     "الرأي"
@@ -2242,20 +2063,20 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "دراسة: ارتباط مقلق بين السكري من النوع الثاني وألزهايمر",
-     "url": "https://www.alraimedia.com/article/10884842/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D9%85%D9%82%D9%84%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%88%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D9%88%D8%A3%D9%84%D8%B2%D9%87%D8%A7%D9%8A%D9%85%D8%B1",
-     "section": "last-page",
-     "summary": "كشفت مراجعة علمية واسعة أن المصابين بالسكري من النوع الثاني يواجهون خطرا أعلى بنسبة 53 في المئة للإصابة بمرض ألزهايمر مقارنة بغير المصابين بالسكري.وحلل باحثون بقيادة جامعة كيرتن ال...",
+     "title": "«سنتكوم»: إنقاذ طيار مقاتلة «إف-16» أميركية بنجاح بعد قفزه من الطائرة قرب سواحل سلطنة عمان",
+     "url": "https://www.alraimedia.com/article/10884846/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%86%D8%AA%D9%83%D9%88%D9%85-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%B7%D9%8A%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D9%86%D8%AC%D8%A7%D8%AD-%D8%A8%D8%B9%D8%AF-%D9%82%D9%81%D8%B2%D9%87-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%82%D8%B1%D8%A8-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86",
+     "section": "world",
+     "summary": "أعلنت القيادة المركزية الأميركية «سنتكوم»، اليوم السبت، إنقاذ طيار مقاتلة «إف-16» أميركية بنجاح عقب اضطراره لاستخدام مقعد القذف للطوارئ بالقرب من ساحل سلطنة عُمان.وقالت «سنتكوم» إن...",
      "body": "",
-     "published": "2026-12-05T04:25:00+03:00",
+     "published": "2026-12-05T06:57:00+03:00",
      "tier": 1
     }
    ],
-   "category": "Government & Politics",
+   "category": "World & Region",
    "analysis": {}
   },
   {
-   "key": "73d6a83d87b7fa54",
+   "key": "362a2f75c4f78f32",
    "score": 5.159,
    "sources": [
     "الرأي"
@@ -2266,12 +2087,60 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "أمير قطر وترامب بحثا هاتفياً خفض التوتر في المنطقة وضمان حرية الملاحة البحرية والوضع في غزة",
-     "url": "https://www.alraimedia.com/article/10884835/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A3%D9%85%D9%8A%D8%B1-%D9%82%D8%B7%D8%B1-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%AD%D8%AB%D8%A7-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A7-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%B6%D9%85%D8%A7%D9%86-%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
-     "section": "latest",
-     "summary": "ذكر الديوان الأميري القطر أنَّ أمير قطر الشيخ تميم بن حمد آل ثاني، تلقى اليوم الجمعة، اتصالاً هاتفياً من الرئيس الأميركي دونالد ترامب.وأوضح الديوان أنّه جرى خلال الاتصال بحث العلاق...",
+     "title": "ترامب: الحرب على إيران تهدف إلى إعادتها لطاولة المفاوضات ومنعها من امتلاك سلاح نووي",
+     "url": "https://www.alraimedia.com/article/10884843/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B9%D9%84%D9%89-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D9%87%D8%AF%D9%81-%D8%A5%D9%84%D9%89-%D8%A5%D8%B9%D8%A7%D8%AF%D8%AA%D9%87%D8%A7-%D9%84%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%88%D9%85%D9%86%D8%B9%D9%87%D8%A7-%D9%85%D9%86-%D8%A7%D9%85%D8%AA%D9%84%D8%A7%D9%83-%D8%B3%D9%84%D8%A7%D8%AD-%D9%86%D9%88%D9%88%D9%8A",
+     "section": "world",
+     "summary": "أكد الرئيس الأميركي دونالد ترامب أمس الجمعة أن الحرب التي تشنها بلاده على إيران لها هدف واضح يتمثل في إعادة طهران إلى طاولة المفاوضات ومنعها من تطوير أسلحة نووية، مشددا على أنها لن...",
      "body": "",
-     "published": "2026-12-04T23:39:00+03:00",
+     "published": "2026-12-05T04:42:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "fcfd72ab6d9160be",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "ترامب: طيار الـ«إف-16» بخير.. ولا أحد يعرف بالضبط ما الذي حدث للطائرة",
+     "url": "https://www.alraimedia.com/article/10884841/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B7%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%A5%D9%81-16-%D8%A8%D8%AE%D9%8A%D8%B1-%D9%88%D9%84%D8%A7-%D8%A3%D8%AD%D8%AF-%D9%8A%D8%B9%D8%B1%D9%81-%D8%A8%D8%A7%D9%84%D8%B6%D8%A8%D8%B7-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%AD%D8%AF%D8%AB-%D9%84%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9",
+     "section": "world",
+     "summary": "أعلن الرئيس الأميركي دونالد ترامب عن إنقاذ طيار مقاتلة «إف-16» وهو «في حالة ممتازة»، وذلك في أعقاب ورود تقارير إعلامية أميركية عن فقدان طائرة من هذا الطراز بالقرب من إيران، مع احتم...",
+     "body": "",
+     "published": "2026-12-05T03:17:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "10b414af2367f170",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الاتحاد الأوروبي و«ناتو» وبريطانيا يدعون روسيا إلى الانخراط فورا في مفاوضات لإنهاء الحرب في أوكرانيا",
+     "url": "https://www.alraimedia.com/article/10884839/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%88%D9%86%D8%A7%D8%AA%D9%88-%D9%88%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%8A%D8%AF%D8%B9%D9%88%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D9%86%D8%AE%D8%B1%D8%A7%D8%B7-%D9%81%D9%88%D8%B1%D8%A7-%D9%81%D9%8A-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D9%84%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7",
+     "section": "world",
+     "summary": "دعا الاتحاد الأوروبي وحلف شمال الأطلسي (ناتو) وبريطانيا أمس الجمعة روسيا إلى الانخراط الجاد ودون مزيد من التأخير في مفاوضات تهدف إلى إنهاء الحرب في أوكرانيا، مطالبين موسكو بالموافق...",
+     "body": "",
+     "published": "2026-12-05T02:34:00+03:00",
      "tier": 1
     }
    ],
@@ -2300,30 +2169,6 @@
     }
    ],
    "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "6e3e14cc885ee846",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "انتخاب كريستين لاغارد على رأس المنتدى الاقتصادي العالمي",
-     "url": "https://www.alraimedia.com/article/10884832/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D9%86-%D9%84%D8%A7%D8%BA%D8%A7%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A",
-     "section": "latest",
-     "summary": "أعلن المنتدى الاقتصادي العالمي الجمعة انتخاب كريستين لاغارد رئيسة له، قبل نحو شهرين من مغادرتها منصبها رئيسة للبنك المركزي الأوروبي.وأفاد المنتدى في بيان أن مجلس إدارته صوّت بالإجم...",
-     "body": "",
-     "published": "2026-12-04T22:35:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
    "analysis": {}
   },
   {
@@ -2375,78 +2220,6 @@
    "analysis": {}
   },
   {
-   "key": "31a380b9905c3d58",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "بريطانيا وفرنسا ترفضان الاتهامات الروسية في شأن محادثة مزعومة بين زعيمي البلدين",
-     "url": "https://www.alraimedia.com/article/10884827/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B1%D9%81%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D8%B2%D8%B9%D9%88%D9%85%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B2%D8%B9%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D9%86",
-     "section": "latest",
-     "summary": "رفضت بريطانيا وفرنسا بشدة اليوم الجمعة الاتهامات الروسية لهما على خلفية المحادثة الهاتفية المنسوبة لرئيس الوزراء البريطاني اندي بورنهام والرئيس الفرنسي ايمانويل ماكرون.وأكد البلدان...",
-     "body": "",
-     "published": "2026-12-04T20:44:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "9d9c481dd7f56a74",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "روسيا تستدعي سفيري بريطانيا وفرنسا وتلوح بالرد على أي تصعيد",
-     "url": "https://www.alraimedia.com/article/10884825/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%B3%D9%81%D9%8A%D8%B1%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%88%D8%AA%D9%84%D9%88%D8%AD-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A3%D9%8A-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
-     "section": "latest",
-     "summary": "أعلنت روسيا اليوم الجمعة أنها استدعت السفيرين الفرنسي والبريطاني لديها للاحتجاج على خلفية نشر نص محادثة منسوبة إلى كل من الرئيس الفرنسي إيمانويل ماكرون ورئيس الوزراء البريطاني آندي...",
-     "body": "",
-     "published": "2026-12-04T19:32:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "11182e14cf51a699",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الإمارات تدين بشدة استهداف «الحوثي» مدينة الرياض",
-     "url": "https://www.alraimedia.com/article/10884823/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-     "section": "latest",
-     "summary": "دانت دولة الإمارات العربية المتحدة اليوم الجمعة بأشد العبارات استهداف جماعة (الحوثي) مدينة الرياض بالمملكة العربية السعودية ما تسبب في إصابة عدد من الأشخاص.وذكرت وزارة الخارجية الإ...",
-     "body": "",
-     "published": "2026-12-04T18:49:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
    "key": "01e684d0c2c09582",
    "score": 5.157,
    "sources": [
@@ -2471,8 +2244,8 @@
    "analysis": {}
   },
   {
-   "key": "a06bea2de1ec29ff",
-   "score": 5.157,
+   "key": "851a659f9caede40",
+   "score": 5.155,
    "sources": [
     "الرأي"
    ],
@@ -2482,16 +2255,16 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "رئيس أركان ألمانيا: توغل صواريخ روسية إلى بولندا «إشارة واضحة» للغرب",
-     "url": "https://www.alraimedia.com/article/10884831/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%88%D8%BA%D9%84-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A8%D9%88%D9%84%D9%86%D8%AF%D8%A7-%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D8%B6%D8%AD%D8%A9-%D9%84%D9%84%D8%BA%D8%B1%D8%A8",
-     "section": "latest",
-     "summary": "​وصف رئيس الأركان الألماني الجنرال ⁠كارستن بروير اليوم الجمعة توغل ​ثلاثة صواريخ كروز روسية داخل بولندا قبل أسبوعين بأنه ‌هجوم ورسالة واضحة موجهة إلى الغرب.وأضاف بروير في مقاب...",
+     "title": "«وول ​ستريت جورنال»: سقوط مقاتلة «إف-16» قرب مضيق ‌هرمز وزورق مسير أميركي أنقذ الطيار",
+     "url": "https://www.alraimedia.com/article/10884840/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D9%88%D9%88%D9%84-%D8%B3%D8%AA%D8%B1%D9%8A%D8%AA-%D8%AC%D9%88%D8%B1%D9%86%D8%A7%D9%84-%D8%B3%D9%82%D9%88%D8%B7-%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-%D8%A5%D9%81-16-%D9%82%D8%B1%D8%A8-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B2%D9%88%D8%B1%D9%82-%D9%85%D8%B3%D9%8A%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A3%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%B7%D9%8A%D8%A7%D8%B1",
+     "section": "world",
+     "summary": "⁠ذكرت صحيفة «وول ​ستريت جورنال»، نقلا ‌عن مصادر مطلعة، أن طائرة مقاتلة من ⁠طراز «إف-16» سقطت ⁠أمس الجمعة بالقرب من ⁠مضيق ‌هرمز، مضيفة أنه تم إنقاذ الطيار بواسطة زورق &zwn...",
      "body": "",
-     "published": "2026-12-04T22:34:00+03:00",
+     "published": "2026-12-05T02:43:00+03:00",
      "tier": 1
     }
    ],
-   "category": "Government & Politics",
+   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -2519,6 +2292,150 @@
    "analysis": {}
   },
   {
+   "key": "73d6a83d87b7fa54",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "أمير قطر وترامب بحثا هاتفياً خفض التوتر في المنطقة وضمان حرية الملاحة البحرية والوضع في غزة",
+     "url": "https://www.alraimedia.com/article/10884835/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A3%D9%85%D9%8A%D8%B1-%D9%82%D8%B7%D8%B1-%D9%88%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A8%D8%AD%D8%AB%D8%A7-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A7-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%B6%D9%85%D8%A7%D9%86-%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9",
+     "section": "world",
+     "summary": "ذكر الديوان الأميري القطر أنَّ أمير قطر الشيخ تميم بن حمد آل ثاني، تلقى اليوم الجمعة، اتصالاً هاتفياً من الرئيس الأميركي دونالد ترامب.وأوضح الديوان أنّه جرى خلال الاتصال بحث العلاق...",
+     "body": "",
+     "published": "2026-12-04T23:39:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "6e3e14cc885ee846",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "انتخاب كريستين لاغارد على رأس المنتدى الاقتصادي العالمي",
+     "url": "https://www.alraimedia.com/article/10884832/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D9%83%D8%B1%D9%8A%D8%B3%D8%AA%D9%8A%D9%86-%D9%84%D8%A7%D8%BA%D8%A7%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A",
+     "section": "world",
+     "summary": "أعلن المنتدى الاقتصادي العالمي الجمعة انتخاب كريستين لاغارد رئيسة له، قبل نحو شهرين من مغادرتها منصبها رئيسة للبنك المركزي الأوروبي.وأفاد المنتدى في بيان أن مجلس إدارته صوّت بالإجم...",
+     "body": "",
+     "published": "2026-12-04T22:35:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "31a380b9905c3d58",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "بريطانيا وفرنسا ترفضان الاتهامات الروسية في شأن محادثة مزعومة بين زعيمي البلدين",
+     "url": "https://www.alraimedia.com/article/10884827/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%B1%D9%81%D8%B6%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A9-%D9%85%D8%B2%D8%B9%D9%88%D9%85%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B2%D8%B9%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D9%8A%D9%86",
+     "section": "world",
+     "summary": "رفضت بريطانيا وفرنسا بشدة اليوم الجمعة الاتهامات الروسية لهما على خلفية المحادثة الهاتفية المنسوبة لرئيس الوزراء البريطاني اندي بورنهام والرئيس الفرنسي ايمانويل ماكرون.وأكد البلدان...",
+     "body": "",
+     "published": "2026-12-04T20:44:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "9d9c481dd7f56a74",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "روسيا تستدعي سفيري بريطانيا وفرنسا وتلوح بالرد على أي تصعيد",
+     "url": "https://www.alraimedia.com/article/10884825/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%B3%D9%81%D9%8A%D8%B1%D9%8A-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%88%D8%AA%D9%84%D9%88%D8%AD-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A3%D9%8A-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+     "section": "world",
+     "summary": "أعلنت روسيا اليوم الجمعة أنها استدعت السفيرين الفرنسي والبريطاني لديها للاحتجاج على خلفية نشر نص محادثة منسوبة إلى كل من الرئيس الفرنسي إيمانويل ماكرون ورئيس الوزراء البريطاني آندي...",
+     "body": "",
+     "published": "2026-12-04T19:32:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "11182e14cf51a699",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الإمارات تدين بشدة استهداف «الحوثي» مدينة الرياض",
+     "url": "https://www.alraimedia.com/article/10884823/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+     "section": "world",
+     "summary": "دانت دولة الإمارات العربية المتحدة اليوم الجمعة بأشد العبارات استهداف جماعة (الحوثي) مدينة الرياض بالمملكة العربية السعودية ما تسبب في إصابة عدد من الأشخاص.وذكرت وزارة الخارجية الإ...",
+     "body": "",
+     "published": "2026-12-04T18:49:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "a825192d4c7836f9",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«المرور»: ضبط قائد مركبة تجاوزت سرعته 240 كيلومترا وارتكب مخالفة «الاستهتار والرعونة»",
+     "url": "https://www.alraimedia.com/article/10884820/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D8%B6%D8%A8%D8%B7-%D9%82%D8%A7%D8%A6%D8%AF-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%AA-%D8%B3%D8%B1%D8%B9%D8%AA%D9%87-240-%D9%83%D9%8A%D9%84%D9%88%D9%85%D8%AA%D8%B1%D8%A7-%D9%88%D8%A7%D8%B1%D8%AA%D9%83%D8%A8-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AA%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%B1%D8%B9%D9%88%D9%86%D8%A9",
+     "section": "latest",
+     "summary": "ضبط رجال إدارة الرقابة الأمنية في الإدارة العامة للمرور قائد مركبة لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر. وأفادت «المرور» في بيان أن «إد...",
+     "body": "",
+     "published": "2026-12-04T17:10:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Security & Courts",
+   "analysis": {}
+  },
+  {
    "key": "50595014076f3077",
    "score": 4.559,
    "sources": [
@@ -2540,54 +2457,6 @@
     }
    ],
    "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "f141389afcda3684",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "رئيس الوزراء اللبناني: لا تهاون مع قطع الطرقات",
-     "url": "https://www.alraimedia.com/article/10884815/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%84%D8%A7-%D8%AA%D9%87%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA",
-     "section": "latest",
-     "summary": "شدد رئيس الوزراء اللبناني نواف سلام اليوم على «عدم التهاون مع قطع الطرقات والتعدي على الأملاك العامة والمباني الحكومية وتعطيل أرزاق الناس وترويعهم». وقال المكتب الإعلامي لرئيس الوز...",
-     "body": "",
-     "published": "2026-12-04T15:38:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "c7f1ccca991848b6",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "رويترز: متسللون إلكترونيون على صلة بإيران يهددون مراكز احتجاز أميركية بعد سرقة بيانات",
-     "url": "https://www.alraimedia.com/article/10884812/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D9%85%D8%AA%D8%B3%D9%84%D9%84%D9%88%D9%86-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D9%84%D8%A9-%D8%A8%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%B2-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%B3%D8%B1%D9%82%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA",
-     "section": "latest",
-     "summary": "ذكرت مجموعة قرصنة إلكترونية مرتبطة بإيران، سبق ⁠أن استهدفت مؤسسات أميركية، أنها سرقت بيانات محتجزين في عدة ولايات أميركية واستخدمت الأجهزة اللوحية الخاصة بهم لإرسال تهديدات بوجود ​...",
-     "body": "",
-     "published": "2026-12-04T14:43:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -2711,51 +2580,51 @@
    "analysis": {}
   },
   {
-   "key": "96980189297b79c5",
+   "key": "15caf93439cb3504",
    "score": 4.559,
    "sources": [
-    "الرأي"
+    "Kuwait Times"
    ],
    "outlet_count": 1,
    "articles": [
     {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "5 قتلى إثر حادث في مركز نووي بمدينة ساروف الروسية",
-     "url": "https://www.alraimedia.com/article/10884806/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/5-%D9%82%D8%AA%D9%84%D9%89-%D8%A5%D8%AB%D8%B1-%D8%AD%D8%A7%D8%AF%D8%AB-%D9%81%D9%8A-%D9%85%D8%B1%D9%83%D8%B2-%D9%86%D9%88%D9%88%D9%8A-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%B3%D8%A7%D8%B1%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "Today in Kuwait's history",
+     "url": "https://kuwaittimes.com/article/54943/kuwait/today-in-kuwaits-history/",
      "section": "latest",
-     "summary": "أعلن المركز الفيدرالي النووي الروسي، الواقع في مدينة ساروف بمنطقة نيجني نوفغورود، عن سقوط 5 قتلى، إثر حادث وقع خلال أعمال مخططة في أحد المواقع الإنتاجية التابعة للمركز. ولم يكشف ال...",
+     "summary": "KUWAIT: Following are events that took place in Kuwait on December 4:1954 — The Kuwaiti government formed a special panel chaired by Sheikh Jaber Al-Ali Al-Sabah to help people reb...",
      "body": "",
-     "published": "2026-12-04T11:42:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "e755e9df3765b283",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "باريس تستدعي القائم بالأعمال الروسي ردا على إجراء مماثل اتخذته موسكو",
-     "url": "https://www.alraimedia.com/article/10884805/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85-%D8%A8%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1-%D9%85%D9%85%D8%A7%D8%AB%D9%84-%D8%A7%D8%AA%D8%AE%D8%B0%D8%AA%D9%87-%D9%85%D9%88%D8%B3%D9%83%D9%88",
-     "section": "latest",
-     "summary": "استدعت الخارجية الفرنسية اليوم القائم بالأعمال الروسي في فرنسا، ردا على إجراء مماثل اتخذته موسكو بحق السفيرين الفرنسي والبريطاني، على خلفية ما تقول روسيا إنه نص مسرب لمحادثة بين ال...",
-     "body": "",
-     "published": "2026-12-04T11:11:00+03:00",
+     "published": "2026-12-04T12:51:00+03:00",
      "tier": 1
     }
    ],
    "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "9299a07bde60bd0e",
+   "score": 4.559,
+   "sources": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "Beekeepers harvest Kuwait's Sidr honey as local producers collect international awards",
+     "url": "https://kuwaittimes.com/article/54942/kuwait/beekeepers-harvest-kuwaits-sidr-honey-as-local-producers-collect-international-awards/",
+     "section": "latest",
+     "summary": "KUWAIT: Beekeepers across Kuwait are harvesting this season's Sidr honey, a dark golden variety made from the nectar of the desert-hardy Sidr tree. Local producers have collected d...",
+     "body": "",
+     "published": "2026-12-04T12:45:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Culture & Entertainment",
    "analysis": {}
   },
   {
@@ -2807,6 +2676,30 @@
    "analysis": {}
   },
   {
+   "key": "a06bea2de1ec29ff",
+   "score": 4.557,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "رئيس أركان ألمانيا: توغل صواريخ روسية إلى بولندا «إشارة واضحة» للغرب",
+     "url": "https://www.alraimedia.com/article/10884831/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%88%D8%BA%D9%84-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%A8%D9%88%D9%84%D9%86%D8%AF%D8%A7-%D8%A5%D8%B4%D8%A7%D8%B1%D8%A9-%D9%88%D8%A7%D8%B6%D8%AD%D8%A9-%D9%84%D9%84%D8%BA%D8%B1%D8%A8",
+     "section": "world",
+     "summary": "​وصف رئيس الأركان الألماني الجنرال ⁠كارستن بروير اليوم الجمعة توغل ​ثلاثة صواريخ كروز روسية داخل بولندا قبل أسبوعين بأنه ‌هجوم ورسالة واضحة موجهة إلى الغرب.وأضاف بروير في مقاب...",
+     "body": "",
+     "published": "2026-12-04T22:34:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "e7bdc24342b4cdde",
    "score": 4.557,
    "sources": [
@@ -2828,54 +2721,6 @@
     }
    ],
    "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "80c8999f328873ff",
-   "score": 4.555,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "هيئة بحرية بريطانية: حريق في ناقلة قبالة الفجيرة وإصابة بعض أفراد الطاقم",
-     "url": "https://www.alraimedia.com/article/10884821/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D8%AC%D9%8A%D8%B1%D8%A9-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D8%B9%D8%B6-%D8%A3%D9%81%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D9%85",
-     "section": "latest",
-     "summary": "ذكرت هيئة عمليات ​التجارة البحرية البريطانية اليوم ‌إن حريقا اندلع في غرفة محركات ناقلة ⁠على بعد تسعة ⁠أميال بحرية ⁠شرقي ‌الفجيرة في الإمارات، مضيفة أن تقارير وردت عن إصا...",
-     "body": "",
-     "published": "2026-12-04T16:57:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "f9ea0318646ddbe8",
-   "score": 4.555,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "سفير بريطانيا في روسيا: النص المزعوم لمكالمة بيرنام وماكرون مزيف",
-     "url": "https://www.alraimedia.com/article/10884807/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%81%D9%8A%D8%B1-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D9%88%D9%85-%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9-%D8%A8%D9%8A%D8%B1%D9%86%D8%A7%D9%85-%D9%88%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%85%D8%B2%D9%8A%D9%81",
-     "section": "latest",
-     "summary": "وصل ​سفير بريطانيا لدى موسكو ‌نايجل كيسي إلى وزارة الخارجية الروسية اليوم الجمعة بعد تلقيه استدعاء ⁠يتعلق بنص قيل إنه ⁠لما دار في ⁠مكالمة ‌هاتفية بين رئيس الوزراء البريطا...",
-     "body": "",
-     "published": "2026-12-04T12:07:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -2924,30 +2769,6 @@
     }
    ],
    "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "7a01f034fa462d59",
-   "score": 4.554,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "تخفيف عقوبة بحق الرئيس الكوري الجنوبي السابق إلى السجن 23 سنة",
-     "url": "https://www.alraimedia.com/article/10884803/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-23-%D8%B3%D9%86%D8%A9",
-     "section": "latest",
-     "summary": "ذكرت ‌وكالة يونهاب للأنباء أن محكمة استئناف كورية ⁠جنوبية خففت ⁠اليوم، ⁠عقوبة سجن ‌صادرة بحق الرئيس السابق يون سوك ‌يول إلى 23 سنة، وذلك ​بعد إدانته بإصدار ⁠أوامر بت...",
-     "body": "",
-     "published": "2026-12-04T10:29:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
    "analysis": {}
   },
   {
@@ -3020,78 +2841,6 @@
     }
    ],
    "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "822f690d551634b0",
-   "score": 4.163,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "Kuwait prepares multi-bln-dinar power push to strengthen energy security",
-     "url": "https://timeskuwait.com/kuwait-prepares-multi-bln-dinar-power-push-to-strengthen-energy-security/",
-     "section": "latest",
-     "summary": "Kuwait is preparing a major expansion of its electricity generation capacity, with a package of proposed and planned projects expected to add approximately 12,854 megawatts to the national grid, strengthen energy security and eventually transform the country from an electricity importer into an exporter through the Gulf Cooperation Council Interconnection Network. The projects include power …\n\nThe post Kuwait prepares multi-bln-dinar power push to strengthen energy security appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-05T06:36:26+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "5197efb9ab558bf9",
-   "score": 4.16,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "‘Kuwait’s health expertise deserves global recognition’",
-     "url": "https://timeskuwait.com/kuwaits-health-expertise-deserves-global-recognition/",
-     "section": "latest",
-     "summary": "Kuwait has the healthcare expertise, research capabilities and medical innovations to serve as a model for other countries — Dr. Hans Henri Kluge, World Health Organization (WHO) Regional Director for Europe and Belgium’s candidate for WHO Director-General for the 2027–2032 term. Kuwait’s healthcare expertise is poised for greater international recognition, with WHO Director-General candidate Dr. …\n\nThe post ‘Kuwait’s health expertise deserves global recognition’ appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-05T07:33:38+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "37ed1ce02ba0542b",
-   "score": 4.155,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "‘Education’ moves to end cash spending in schools with prepaid cards",
-     "url": "https://timeskuwait.com/education-moves-to-end-cash-spending-in-schools-with-prepaid-cards/",
-     "section": "latest",
-     "summary": "The draft proposes annual school allocations of 4,514 to 5,739 dinars, distributed in three instalments, potentially increased to four if allocations rise. The amounts are 5,739 dinars for kindergartens; 4,585 dinars for primary schools (boys and girls); 4,514 dinars for intermediate boys’ schools and 4,880 dinars for girls’ schools; and 4,770 dinars for secondary boys’ …\n\nThe post ‘Education’ moves to end cash spending in schools with prepaid cards appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-05T06:12:02+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Society & Services",
    "analysis": {}
   },
   {
@@ -3191,6 +2940,30 @@
    "analysis": {}
   },
   {
+   "key": "678f9416bbb38cbb",
+   "score": 4.059,
+   "sources": [
+    "Arab Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "US Rescues F-16 Pilot After Fighter Jet Goes Down Near Oman Coast",
+     "url": "https://www.arabtimesonline.com/news/us-rescues-f-16-pilot-after-fighter-jet-goes-down-near-oman-coast/",
+     "section": "latest",
+     "summary": "WASHINGTON, Dec 5: US Central Command (CENTCOM) forces have successfully rescued a US Air Force F-16 fighter jet pilot following an emergency ejection near the coast of Oman on Dec...",
+     "body": "",
+     "published": "2026-12-05T09:30:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "838e35d7144de0e6",
    "score": 4.058,
    "sources": [
@@ -3215,7 +2988,7 @@
    "analysis": {}
   },
   {
-   "key": "a825192d4c7836f9",
+   "key": "f141389afcda3684",
    "score": 3.959,
    "sources": [
     "الرأي"
@@ -3226,16 +2999,88 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "«المرور»: ضبط قائد مركبة تجاوزت سرعته 240 كيلومترا وارتكب مخالفة «الاستهتار والرعونة»",
-     "url": "https://www.alraimedia.com/article/10884820/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D8%B6%D8%A8%D8%B7-%D9%82%D8%A7%D8%A6%D8%AF-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%AA-%D8%B3%D8%B1%D8%B9%D8%AA%D9%87-240-%D9%83%D9%8A%D9%84%D9%88%D9%85%D8%AA%D8%B1%D8%A7-%D9%88%D8%A7%D8%B1%D8%AA%D9%83%D8%A8-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AA%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%B1%D8%B9%D9%88%D9%86%D8%A9",
-     "section": "last-page",
-     "summary": "ضبط رجال إدارة الرقابة الأمنية في الإدارة العامة للمرور قائد مركبة لارتكابه مخالفات تجاوز السرعة المقررة، والاستهتار والرعونة بالقيادة والتعرض للخطر. وأفادت «المرور» في بيان أن «إد...",
+     "title": "رئيس الوزراء اللبناني: لا تهاون مع قطع الطرقات",
+     "url": "https://www.alraimedia.com/article/10884815/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%84%D8%A7-%D8%AA%D9%87%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82%D8%A7%D8%AA",
+     "section": "world",
+     "summary": "شدد رئيس الوزراء اللبناني نواف سلام اليوم على «عدم التهاون مع قطع الطرقات والتعدي على الأملاك العامة والمباني الحكومية وتعطيل أرزاق الناس وترويعهم». وقال المكتب الإعلامي لرئيس الوز...",
      "body": "",
-     "published": "2026-12-04T17:10:00+03:00",
+     "published": "2026-12-04T15:38:00+03:00",
      "tier": 1
     }
    ],
-   "category": "Security & Courts",
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "c7f1ccca991848b6",
+   "score": 3.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "رويترز: متسللون إلكترونيون على صلة بإيران يهددون مراكز احتجاز أميركية بعد سرقة بيانات",
+     "url": "https://www.alraimedia.com/article/10884812/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D9%85%D8%AA%D8%B3%D9%84%D9%84%D9%88%D9%86-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%B5%D9%84%D8%A9-%D8%A8%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%8A%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%B2-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%B3%D8%B1%D9%82%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA",
+     "section": "world",
+     "summary": "ذكرت مجموعة قرصنة إلكترونية مرتبطة بإيران، سبق ⁠أن استهدفت مؤسسات أميركية، أنها سرقت بيانات محتجزين في عدة ولايات أميركية واستخدمت الأجهزة اللوحية الخاصة بهم لإرسال تهديدات بوجود ​...",
+     "body": "",
+     "published": "2026-12-04T14:43:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "96980189297b79c5",
+   "score": 3.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "5 قتلى إثر حادث في مركز نووي بمدينة ساروف الروسية",
+     "url": "https://www.alraimedia.com/article/10884806/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/5-%D9%82%D8%AA%D9%84%D9%89-%D8%A5%D8%AB%D8%B1-%D8%AD%D8%A7%D8%AF%D8%AB-%D9%81%D9%8A-%D9%85%D8%B1%D9%83%D8%B2-%D9%86%D9%88%D9%88%D9%8A-%D8%A8%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%B3%D8%A7%D8%B1%D9%88%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9",
+     "section": "world",
+     "summary": "أعلن المركز الفيدرالي النووي الروسي، الواقع في مدينة ساروف بمنطقة نيجني نوفغورود، عن سقوط 5 قتلى، إثر حادث وقع خلال أعمال مخططة في أحد المواقع الإنتاجية التابعة للمركز. ولم يكشف ال...",
+     "body": "",
+     "published": "2026-12-04T11:42:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "e755e9df3765b283",
+   "score": 3.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "باريس تستدعي القائم بالأعمال الروسي ردا على إجراء مماثل اتخذته موسكو",
+     "url": "https://www.alraimedia.com/article/10884805/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D8%A7%D8%B1%D9%8A%D8%B3-%D8%AA%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85-%D8%A8%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%B1%D8%AF%D8%A7-%D8%B9%D9%84%D9%89-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1-%D9%85%D9%85%D8%A7%D8%AB%D9%84-%D8%A7%D8%AA%D8%AE%D8%B0%D8%AA%D9%87-%D9%85%D9%88%D8%B3%D9%83%D9%88",
+     "section": "world",
+     "summary": "استدعت الخارجية الفرنسية اليوم القائم بالأعمال الروسي في فرنسا، ردا على إجراء مماثل اتخذته موسكو بحق السفيرين الفرنسي والبريطاني، على خلفية ما تقول روسيا إنه نص مسرب لمحادثة بين ال...",
+     "body": "",
+     "published": "2026-12-04T11:11:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -3263,8 +3108,8 @@
    "analysis": {}
   },
   {
-   "key": "8bf67bd9974773da",
-   "score": 3.958,
+   "key": "80c8999f328873ff",
+   "score": 3.955,
    "sources": [
     "الرأي"
    ],
@@ -3274,12 +3119,60 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "إندونيسيا: 62 قتيلا في أعمال عنف في إقليم بابوا",
-     "url": "https://www.alraimedia.com/article/10884801/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-62-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%B9%D9%86%D9%81-%D9%81%D9%8A-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%A8%D8%A7%D8%A8%D9%88%D8%A7",
+     "title": "هيئة بحرية بريطانية: حريق في ناقلة قبالة الفجيرة وإصابة بعض أفراد الطاقم",
+     "url": "https://www.alraimedia.com/article/10884821/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D8%AC%D9%8A%D8%B1%D8%A9-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D8%B9%D8%B6-%D8%A3%D9%81%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D9%85",
      "section": "world",
-     "summary": "ارتفعت حصيلة أعمال العنف التي اندلعت على خلفية المطالب باستقلال إقليم بابوا في شرق إندونيسيا إلى 62 قتيلا على الأقل في يومين، بحسب ما أعلنت الشرطة الجمعة. وقال المتحدث باسم الشرطة...",
+     "summary": "ذكرت هيئة عمليات ​التجارة البحرية البريطانية اليوم ‌إن حريقا اندلع في غرفة محركات ناقلة ⁠على بعد تسعة ⁠أميال بحرية ⁠شرقي ‌الفجيرة في الإمارات، مضيفة أن تقارير وردت عن إصا...",
      "body": "",
-     "published": "2026-12-04T09:30:00+03:00",
+     "published": "2026-12-04T16:57:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "f9ea0318646ddbe8",
+   "score": 3.955,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "سفير بريطانيا في روسيا: النص المزعوم لمكالمة بيرنام وماكرون مزيف",
+     "url": "https://www.alraimedia.com/article/10884807/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%81%D9%8A%D8%B1-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%85%D8%B2%D8%B9%D9%88%D9%85-%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9-%D8%A8%D9%8A%D8%B1%D9%86%D8%A7%D9%85-%D9%88%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%85%D8%B2%D9%8A%D9%81",
+     "section": "world",
+     "summary": "وصل ​سفير بريطانيا لدى موسكو ‌نايجل كيسي إلى وزارة الخارجية الروسية اليوم الجمعة بعد تلقيه استدعاء ⁠يتعلق بنص قيل إنه ⁠لما دار في ⁠مكالمة ‌هاتفية بين رئيس الوزراء البريطا...",
+     "body": "",
+     "published": "2026-12-04T12:07:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "7a01f034fa462d59",
+   "score": 3.954,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "تخفيف عقوبة بحق الرئيس الكوري الجنوبي السابق إلى السجن 23 سنة",
+     "url": "https://www.alraimedia.com/article/10884803/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A8%D8%AD%D9%82-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-23-%D8%B3%D9%86%D8%A9",
+     "section": "world",
+     "summary": "ذكرت ‌وكالة يونهاب للأنباء أن محكمة استئناف كورية ⁠جنوبية خففت ⁠اليوم، ⁠عقوبة سجن ‌صادرة بحق الرئيس السابق يون سوك ‌يول إلى 23 سنة، وذلك ​بعد إدانته بإصدار ⁠أوامر بت...",
+     "body": "",
+     "published": "2026-12-04T10:29:00+03:00",
      "tier": 1
     }
    ],
@@ -3503,54 +3396,6 @@
    "analysis": {}
   },
   {
-   "key": "5b35cd9ea372e6c8",
-   "score": 2.762,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "From Over 240 km/h to Central Prison – Kuwait Police Crush Car, Arrest Driver",
-     "url": "https://timeskuwait.com/from-over-240-km-h-to-central-prison-kuwait-police-crush-car-arrest-driver/",
-     "section": "latest",
-     "summary": "Kuwait’s Ministry of Interior announced the arrest of a motorist who was caught driving at a speed exceeding 240 km/h and committing serious traffic violations, including reckless driving and endangering public safety. The General Traffic Department, represented by the Security Monitoring Department, identified the vehicle after monitoring a video showing the motorist driving at an …\n\nThe post From Over 240 km/h to Central Prison – Kuwait Police Crush Car, Arrest Driver appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-04T19:24:00+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "0fb2708b3f42afc5",
-   "score": 2.751,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "A cup of tradition, Kuwait celebrates the heritage of Turkish Coffee",
-     "url": "https://timeskuwait.com/a-cup-of-tradition-kuwait-celebrates-the-heritage-of-turkish-coffee/",
-     "section": "latest",
-     "summary": "The rich aroma, distinctive preparation and centuries-old tradition of Turkish coffee took centre stage in Kuwait as World Turkish Coffee Day was celebrated with a special cultural gathering at the Turkish Ambassador’s Residence. Hosted by Mrs. Hümeyra Oğuz, spouse of H.E. Can Oğuz, Ambassador of the Republic of Türkiye to Kuwait, the event brought together …\n\nThe post A cup of tradition, Kuwait celebrates the heritage of Turkish Coffee appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-04T18:19:37+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Sport",
-   "analysis": {}
-  },
-  {
    "key": "dbc26b677a3a0428",
    "score": 2.659,
    "sources": [
@@ -3740,54 +3585,6 @@
     }
    ],
    "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "cd1c1b35b7017b60",
-   "score": 2.175,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "Kuwait and Thailand explore wider cooperation in trade, investment and strategic sectors",
-     "url": "https://timeskuwait.com/kuwait-and-thailand-explore-wider-cooperation-in-trade-investment-and-strategic-sectors/",
-     "section": "latest",
-     "summary": "By Ricky Laxa Staff Writer Kuwait and Thailand are seeking to expand their longstanding bilateral relationship through enhanced cooperation in trade, investment, healthcare, food security, tourism, education and defence, as both countries look to unlock new opportunities for economic and institutional partnerships. The renewed focus on bilateral relations was highlighted during Thailand’s National Day reception …\n\nThe post Kuwait and Thailand explore wider cooperation in trade, investment and strategic sectors appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-04T11:02:19+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "40dc45bbdc1c6081",
-   "score": 2.164,
-   "sources": [
-    "Times Kuwait"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "timeskuwait",
-     "source_name": "Times Kuwait",
-     "lang": "en",
-     "title": "Contemporary Art Platform celebrates 15 years with landmark ‘Face to Face III’ exhibition",
-     "url": "https://timeskuwait.com/contemporary-art-platform-celebrates-15-years-with-landmark-face-to-face-iii-exhibition/",
-     "section": "latest",
-     "summary": "​Contemporary Art Platform (CAP), Kuwait’s nonprofit contemporary arts organisation, is marking its 15th anniversary with the launch of Face to Face III – From Private Collections, a special exhibition celebrating the role of art collectors in preserving artistic heritage and enriching the country’s cultural landscape. The exhibition will open to the public on Tuesday, December …\n\nThe post Contemporary Art Platform celebrates 15 years with landmark ‘Face to Face III’ exhibition appeared first on Times Kuwait.",
-     "body": "",
-     "published": "2026-12-04T08:57:15+00:00",
-     "tier": 2
-    }
-   ],
-   "category": "Government & Politics",
    "analysis": {}
   },
   {
