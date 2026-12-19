@@ -1,28 +1,28 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T07:21:53.190642+03:00",
+ "generated_at": "2026-12-19T08:35:52.284653+03:00",
  "window_hours": 26,
  "provider": "cerebras",
  "stats": {
-  "total_articles": 125,
-  "outlets_reporting": 5,
-  "total_stories": 94,
-  "major_stories": 4,
+  "total_articles": 123,
+  "outlets_reporting": 6,
+  "total_stories": 92,
+  "major_stories": 5,
   "analysed_stories": 28,
-  "window_start": "2026-12-18T05:21:53.190642+03:00",
-  "window_end": "2026-12-19T07:21:53.190642+03:00",
+  "window_start": "2026-12-18T06:35:52.284653+03:00",
+  "window_end": "2026-12-19T08:35:52.284653+03:00",
   "major_threshold": 3,
   "categories": {
    "Society & Services": 10,
-   "Security & Courts": 5,
-   "Economy & Business": 13,
-   "Government & Politics": 27,
-   "World & Region": 31,
-   "Sport": 7,
+   "Government & Politics": 26,
+   "Security & Courts": 1,
+   "Economy & Business": 9,
+   "World & Region": 37,
+   "Sport": 8,
    "Opinion & Analysis": 1
   },
   "analysis_retries": 7,
-  "analysis_splits": 34,
+  "analysis_splits": 38,
   "analysis_missing": 0,
   "analysis_providers": []
  },
@@ -30,12 +30,12 @@
   "story_of_the_day": "S1",
   "top_themes": [],
   "_source": "extractive",
-  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 4 of them by three or more outlets. The leading story was: «الخلود» ثالث الواصلين إلى الكويت لخوض «السوبر السعودي». This extractive fallback does not infer subtext or verify cross-day trends.",
+  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 5 of them by three or more outlets. The leading story was: «الخلود» ثالث الواصلين إلى الكويت لخوض «السوبر السعودي». This extractive fallback does not infer subtext or verify cross-day trends.",
   "not_being_said_en": "Not assessed: a deterministic fallback cannot infer omissions or intent from story counts alone.",
   "tactical_en": "Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status.",
   "strategic_en": "Historical context from previous editions (context only, not evidence of a current development):\n- 2026-12-18: 28 distinct stories were carried across the Kuwaiti press in this window, 8 of them by three or more outlets. The leading story was: MoH, National Guard review 2027 medical cooperation plan. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior watchlist: Compare future reports against the historical notes and verify any carry-over against current source material. | pattern under way: Historical context from previous editions (context only, not evidence of a current development): - 2026-12-17: 28 distinct stories were carried across the Kuwaiti press in this window, 11 of them by three or more outlets. The leading story was: الكويت تدين الهجوم المسلح في إقليم بلوشستان الباكستاني. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm…\n\nThis deterministic fallback cannot determine whether today's coverage continues, reverses, or extends those patterns.",
   "watchlist_en": "Compare future reports against the historical notes and verify any carry-over against current source material.",
-  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 4 منها ثلاثة مصادر أو أكثر.",
+  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 5 منها ثلاثة مصادر أو أكثر.",
   "not_being_said_ar": "لم يُقيّم هذا الجانب؛ لا يمكن استنتاج ما لم يُذكر أو نية التغطية من عدد الأخبار وحده.",
   "tactical_ar": "تحقق من القرارات والمسؤوليات والمواعيد في تقارير المصادر الحالية؛ لا يستطيع هذا الملخص الاستخراجي تأكيد حالتها.",
   "strategic_ar": "السياق التاريخي وارد في الملاحظة الإنجليزية أعلاه، ولا يثبت وحده استمرار التغطية أو تغيرها اليوم.",
@@ -126,63 +126,68 @@
    "source_id": "timeskuwait",
    "name": "Times Kuwait",
    "tier": 2,
-   "ok": false,
-   "articles": 0,
-   "targets": "0/1",
+   "ok": true,
+   "articles": 10,
+   "targets": "1/1",
    "optional": false,
    "error": ""
   }
  ],
  "errors": [
   "S1 «الخلود» ثالث الواصلين إلى الكويت لخوض «السوبر السعودي»: batch S1: no provider available",
-  "S2 الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي…: batch S2: no provider available",
-  "S3 «الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد…: batch S3: no provider available",
-  "S4 «الكهرباء»: ضعف المياه في 3 مناطق.. غداً: batch S4: no provider available",
-  "S5 سمو الأمير يهنئ أمير قطر بذكرى اليوم الوطني: batch S5: no provider available",
+  "S2 سمو الأمير يهنئ أمير قطر بذكرى اليوم الوطني: batch S2: no provider available",
+  "S3 الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي…: batch S3: no provider available",
+  "S4 «الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد…: batch S4: no provider available",
+  "S5 «الكهرباء»: ضعف المياه في 3 مناطق.. غداً: batch S5: no provider available",
   "S6 وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S7 وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت: batch S7: no provider available",
-  "S8 الذهب يتجه لثاني خسارة أسبوعية: batch S8: no provider available",
-  "S9 «التربية»: استكمال تجهيز لجان امتحانات الفترة الأولى «2026 - 2027»: batch S9: no provider available",
+  "S7 «التربية»: استكمال تجهيز لجان امتحانات الفترة الأولى «2026 - 2027»: batch S7: no provider available",
+  "S8 وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت: batch S8: no provider available",
+  "S9 الذهب يتجه لثاني خسارة أسبوعية: batch S9: no provider available",
   "S10 «الطاقة» السعودية: وقوع حريق في محطة توزيع الأحمال الكهربائية بجازان…: batch S10: no provider available",
-  "S11 «المركزي» الياباني يرفع الفائدة لأعلى مستوى في 31 عاما: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S12 الجلاهمة: جميع التسهيلات لـ «السوبر»: https://api.cerebras.ai/v1/chat/completions: HTTP Error 402: Payment Required",
-  "S13 «الكهرباء والماء»: ننفذ أعمالاً بالشبكة المائية في شارع الاستقلال…: batch S13: no provider available",
-  "S14 نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم: batch S14: no provider available",
-  "S15 الجابر يبحث هاتفياً مع ابن فرحان المستجدات والتطورات الإقليمية: batch S15: no provider available",
-  "S16 «جمعية الأسنان» و«رابطة جراحة اللثة» توعيان رواد «الأفينيوز» بصحة الفم: batch S16: no provider available",
-  "S17 وزير الصحة يتفقد المقر المؤقت لطوارئ الأميري: عدم تأثر رحلة المريض…: batch S17: no provider available",
-  "S18 «الأرصاد الجوية»: طقس بارد ونشاط للرياح مع فرص للصقيع فجر السبت: batch S18: no provider available",
-  "S19 جمعية أطباء الأسنان تنظم حملة توعوية بمشاركة أكثر من 200 طبيب: batch S19: no provider available",
-  "S20 الفنادق الفاخرة في باريس تقدم خصومات مع الاضطرابات الاجتماعية..…: batch S20: no provider available",
-  "S21 في يومها العالمي.. اللغة العربية هوية أمة وحاضنة ثرية متجددة للفكر…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S22 سفيرنا بالدوحة: اليوم الوطني القطري استحضار لمسيرة متواصلة من البناء…: batch S22: no provider available",
-  "S23 \"الأرصاد\" تحذر: صقيع في المناطق الزراعية والصحراوية: batch S23: no provider available",
-  "S24 سفيرنا بنيودلهي: ملتقى الأعمال العربي الهندي منصة لاستكشاف فرص جديدة…: batch S24: no provider available",
-  "S25 قطر تحيي ذكرى يومها الوطني والكويت تشاطرها الاحتفاء بروح الأخوة…: batch S25: no provider available",
-  "S26 أطعمة ومشروبات ترتبط بتسارع الشيخوخة: batch S26: no provider available",
-  "S27 موريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية: batch S27: no provider available",
-  "S28 ترامب يتوقع «أحداثا مفاجئة للغاية» في كوبا خلال عامين: batch S28: no provider available",
+  "S11 الجلاهمة: جميع التسهيلات لـ «السوبر»: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S12 «جمعية الأسنان» و«رابطة جراحة اللثة» توعيان رواد «الأفينيوز» بصحة الفم: batch S12: no provider available",
+  "S13 وزير الصحة يتفقد المقر المؤقت لطوارئ الأميري: عدم تأثر رحلة المريض…: batch S13: no provider available",
+  "S14 «الأرصاد الجوية»: طقس بارد ونشاط للرياح مع فرص للصقيع فجر السبت: batch S14: no provider available",
+  "S15 جمعية أطباء الأسنان تنظم حملة توعوية بمشاركة أكثر من 200 طبيب: batch S15: no provider available",
+  "S16 الفنادق الفاخرة في باريس تقدم خصومات مع الاضطرابات الاجتماعية..…: batch S16: no provider available",
+  "S17 في يومها العالمي.. اللغة العربية هوية أمة وحاضنة ثرية متجددة للفكر…: batch S17: no provider available",
+  "S18 سفيرنا بالدوحة: اليوم الوطني القطري استحضار لمسيرة متواصلة من البناء…: batch S18: no provider available",
+  "S19 \"الأرصاد\" تحذر: صقيع في المناطق الزراعية والصحراوية: batch S19: no provider available",
+  "S20 سفيرنا بنيودلهي: ملتقى الأعمال العربي الهندي منصة لاستكشاف فرص جديدة…: batch S20: no provider available",
+  "S21 قطر تحيي ذكرى يومها الوطني والكويت تشاطرها الاحتفاء بروح الأخوة…: batch S21: no provider available",
+  "S22 أطعمة ومشروبات ترتبط بتسارع الشيخوخة: batch S22: no provider available",
+  "S23 إدارة الطيران الاتحادية توقف الإقلاع من مطار لوس أنجليس بسبب عطل في…: batch S23: no provider available",
+  "S24 نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم: batch S24: no provider available",
+  "S25 القادسية السعودي… يدشن الاستعداد لكأس «السوبر»: batch S25: no provider available",
+  "S26 مدرب الأهلي السعودي بوسيتش: جاهزون للقادسية.. وهدفنا الحفاظ على السوبر: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S27 جولدمان ساكس: تكاليف الشحن ستظل مرتفعة حتى انتهاء الحرب مع إيران: batch S27: no provider available",
+  "S28 \"التحالف\": تعرض محطة توزيع أحمال كهربائية في \"جازان\" لاعتداء من قبل…: batch S28: no provider available",
   "S1 «الخلود» ثالث الواصلين إلى الكويت لخوض «السوبر السعودي»: batch S1: no provider available",
-  "S2 الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي…: batch S2: no provider available",
-  "S3 «الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد…: batch S3: no provider available",
-  "S4 «الكهرباء»: ضعف المياه في 3 مناطق.. غداً: batch S4: no provider available",
-  "S5 سمو الأمير يهنئ أمير قطر بذكرى اليوم الوطني: batch S5: no provider available",
-  "S6 وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S7 وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
-  "S8 الذهب يتجه لثاني خسارة أسبوعية: batch S8: no provider available",
-  "S9 «التربية»: استكمال تجهيز لجان امتحانات الفترة الأولى «2026 - 2027»: batch S9: no provider available",
+  "S2 سمو الأمير يهنئ أمير قطر بذكرى اليوم الوطني: batch S2: no provider available",
+  "S3 الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي…: batch S3: no provider available",
+  "S4 «الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد…: batch S4: no provider available",
+  "S5 «الكهرباء»: ضعف المياه في 3 مناطق.. غداً: batch S5: no provider available",
+  "S6 وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً: batch S6: no provider available",
+  "S7 «التربية»: استكمال تجهيز لجان امتحانات الفترة الأولى «2026 - 2027»: batch S7: no provider available",
+  "S8 وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت: batch S8: no provider available",
+  "S9 الذهب يتجه لثاني خسارة أسبوعية: batch S9: no provider available",
   "S10 «الطاقة» السعودية: وقوع حريق في محطة توزيع الأحمال الكهربائية بجازان…: batch S10: no provider available",
-  "S11 «المركزي» الياباني يرفع الفائدة لأعلى مستوى في 31 عاما: batch S11: no provider available",
-  "S12 الجلاهمة: جميع التسهيلات لـ «السوبر»: batch S12: no provider available",
-  "S13 «الكهرباء والماء»: ننفذ أعمالاً بالشبكة المائية في شارع الاستقلال…: batch S13: no provider available",
-  "S14 نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم: batch S14: no provider available",
-  "S15 الجابر يبحث هاتفياً مع ابن فرحان المستجدات والتطورات الإقليمية: batch S15: no provider available",
+  "S11 الجلاهمة: جميع التسهيلات لـ «السوبر»: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S12 «جمعية الأسنان» و«رابطة جراحة اللثة» توعيان رواد «الأفينيوز» بصحة الفم: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests",
+  "S13 وزير الصحة يتفقد المقر المؤقت لطوارئ الأميري: عدم تأثر رحلة المريض…: batch S13: no provider available",
+  "S14 «الأرصاد الجوية»: طقس بارد ونشاط للرياح مع فرص للصقيع فجر السبت: batch S14: no provider available",
+  "S15 جمعية أطباء الأسنان تنظم حملة توعوية بمشاركة أكثر من 200 طبيب: batch S15: no provider available",
+  "S16 الفنادق الفاخرة في باريس تقدم خصومات مع الاضطرابات الاجتماعية..…: batch S16: no provider available",
+  "S17 في يومها العالمي.. اللغة العربية هوية أمة وحاضنة ثرية متجددة للفكر…: batch S17: no provider available",
+  "S18 سفيرنا بالدوحة: اليوم الوطني القطري استحضار لمسيرة متواصلة من البناء…: batch S18: no provider available",
+  "S19 \"الأرصاد\" تحذر: صقيع في المناطق الزراعية والصحراوية: batch S19: no provider available",
+  "S20 سفيرنا بنيودلهي: ملتقى الأعمال العربي الهندي منصة لاستكشاف فرص جديدة…: batch S20: no provider available",
   "synthesis: synthesis: the analysis budget ran out before the call was made"
  ],
  "stories": [
   {
    "key": "a2ab065810f88bb7",
-   "score": 23.859,
+   "score": 23.184,
    "sources": [
     "الرأي",
     "الأنباء",
@@ -232,7 +237,7 @@
      "lang": "ar",
      "title": "دليل مواقف جمهور «السوبر السعودي»",
      "url": "https://www.alraimedia.com/article/10886328/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%AF%D9%84%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D9%82%D9%81-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
-     "section": "local",
+     "section": "latest",
      "summary": "نشرت وزارة الداخلية اليوم الجمعة دليل مواقف جمهور كأس السوبر السعودي المقام على استاد الشيخ جابر الأحمد الدولي، ويشمل مداخل الاستاد ومواقف الجمهور الإضافية في كلية الدراسات التجاري...",
      "body": "",
      "published": "2026-12-18T14:20:00+03:00",
@@ -246,7 +251,7 @@
      "url": "https://www.alraimedia.com/article/10886327/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF-%D8%AB%D8%A7%D9%84%D8%AB-%D8%A7%D9%84%D9%88%D8%A7%D8%B5%D9%84%D9%8A%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%84%D8%AE%D9%88%D8%B6-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
      "section": "latest",
      "summary": "وصلت إلى الكويت، عصر اليوم، بعثة فريق الخلود السعودي لكرة القدم، استعداداً للمشاركة في بطولة كأس السوبر السعودي، التي تستضيفها البلاد خلال الفترة من 19 إلى 23 ديسمبر الجاري، على اس...",
-     "body": "وصلت إلى الكويت، عصر اليوم، بعثة فريق الخلود السعودي لكرة القدم، استعداداً للمشاركة في بطولة كأس السوبر السعودي، التي تستضيفها البلاد خلال الفترة من 19 إلى 23 ديسمبر الجاري، على استاد جابر الأحمد الدولي.\n\nوكان في استقبال بعثة الفريق لدى وصولها، الأمين العام للاتحاد الكويتي لكرة القدم الدكتور صالح المجروب، والرئيس التنفيذي لمجموعة «الراي» الإعلامية راشد علي العميري، والرئيس التنفيذي لشركة أعيان للإجارة والاستثمار عبدالله محمد الشطي، ونائب مدير البطولة نائب رئيس أول إدارة العمليات في «أعيان» وائل محمد القطامي، إلى جانب ممثلي الاتحاد السعودي لكرة القدم.\n\nجماهير الأهلي «تشعل الأجواء».. في «المباركية» منذ 20 دقيقة مدرب الأهلي السعودي بوسيتش: جاهزون للقادسية.. وهدفنا الحفاظ على السوبر منذ 35 دقيقة\n\nويلتقي الخلود مع النصر في السابعة مساء الأحد المقبل، ضمن منافسات الدور نصف النهائي، في مواجهة يتطلع خلالها الفريقان إلى حجز بطاقة التأهل إلى المباراة النهائية المقررة الأربعاء 23 ديسمبر.\n\nويسجل الخلود ظهوره الأول في تاريخ بطولة كأس السوبر السعودي، متطلعاً إلى استثمار مشاركته في تحقيق حضور لافت والمضي قدماً نحو المنافسة على اللقب، في النسخة التي تستضيفها الكويت للمرة الأولى.",
+     "body": "وصلت إلى الكويت، عصر اليوم، بعثة فريق الخلود السعودي لكرة القدم، استعداداً للمشاركة في بطولة كأس السوبر السعودي، التي تستضيفها البلاد خلال الفترة من 19 إلى 23 ديسمبر الجاري، على استاد جابر الأحمد الدولي.\n\nوكان في استقبال بعثة الفريق لدى وصولها، الأمين العام للاتحاد الكويتي لكرة القدم الدكتور صالح المجروب، والرئيس التنفيذي لمجموعة «الراي» الإعلامية راشد علي العميري، والرئيس التنفيذي لشركة أعيان للإجارة والاستثمار عبدالله محمد الشطي، ونائب مدير البطولة نائب رئيس أول إدارة العمليات في «أعيان» وائل محمد القطامي، إلى جانب ممثلي الاتحاد السعودي لكرة القدم.\n\nجماهير الأهلي «تشعل الأجواء».. في «المباركية» منذ 19 دقيقة مدرب الأهلي السعودي بوسيتش: جاهزون للقادسية.. وهدفنا الحفاظ على السوبر منذ 34 دقيقة\n\nويلتقي الخلود مع النصر في السابعة مساء الأحد المقبل، ضمن منافسات الدور نصف النهائي، في مواجهة يتطلع خلالها الفريقان إلى حجز بطاقة التأهل إلى المباراة النهائية المقررة الأربعاء 23 ديسمبر.\n\nويسجل الخلود ظهوره الأول في تاريخ بطولة كأس السوبر السعودي، متطلعاً إلى استثمار مشاركته في تحقيق حضور لافت والمضي قدماً نحو المنافسة على اللقب، في النسخة التي تستضيفها الكويت للمرة الأولى.",
      "published": "2026-12-18T13:57:00+03:00",
      "tier": 1
     },
@@ -280,7 +285,7 @@
      "lang": "ar",
      "title": "سلمان الصباح يتفقد الاستعدادات الصحية لـ«السوبر السعودي»",
      "url": "https://www.alraimedia.com/article/10886326/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D9%8A%D8%AA%D9%81%D9%82%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%84%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
-     "section": "local",
+     "section": "latest",
      "summary": "تابع وكيل وزارة الصحة الشيخ الدكتور سلمان خليفة الصباح ميدانياً الترتيبات الصحية لبطولة كأس السوبر السعودي التي تستضيفها الكويت، حيث اطّلع على جاهزية المستشفى الميداني الذي أقامه ا...",
      "body": "",
      "published": "2026-12-18T13:17:00+03:00",
@@ -304,7 +309,7 @@
      "lang": "ar",
      "title": "«الداخلية»: مسارات إضافية عبر منفذ النويصيب بمناسبة «السوبر السعودي»",
      "url": "https://www.alraimedia.com/article/10886325/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%85%D9%86%D9%81%D8%B0-%D8%A7%D9%84%D9%86%D9%88%D9%8A%D8%B5%D9%8A%D8%A8-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
-     "section": "local",
+     "section": "latest",
      "summary": "أعلنت وزارة الداخلية، اليوم الجمعة، استحداث مسارات إضافية عبر منفذ النويصيب بمناسبة استضافة دولة الكويت لمنافسات بطولة كأس السوبر السعودي، ليصبح الإجمالي 48 مساراً، بواقع 24 للدخول...",
      "body": "",
      "published": "2026-12-18T12:42:00+03:00",
@@ -335,221 +340,14 @@
    }
   },
   {
-   "key": "96eabff481abb150",
-   "score": 20.859,
-   "sources": [
-    "الرأي",
-    "الجريدة",
-    "الأنباء"
-   ],
-   "outlet_count": 3,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة مركز رعاية ذوي الإعاقة بالصباحية",
-     "url": "https://www.alraimedia.com/article/10886342/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D9%84%D8%A9-%D8%AA%D9%88%D8%AC%D9%87-%D8%A8%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A8%D8%B4%D8%A3%D9%86-%D9%86%D8%B8%D8%A7%D9%81%D8%A9-%D9%85%D8%B1%D9%83%D8%B2-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9",
-     "section": "local",
-     "summary": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة ال...",
-     "body": "",
-     "published": "2026-12-18T20:50:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي الإعاقة» بالصباحية",
-     "url": "https://www.aljarida.com/article/153891",
-     "section": "local",
-     "summary": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة ال...",
-     "body": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة التابع للهيئة...",
-     "published": "2026-12-18T20:07:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "وزيرة الشؤون: إحالة إدارة الخدمات إلى التحقيق للتقصير في نظافة مركز رعاية ذوي الإعاقة بالصباحية",
-     "url": "https://www.alanba.com.kw/1389914",
-     "section": "kuwait",
-     "summary": "",
-     "body": "",
-     "published": "2026-12-18T16:59:17+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي الإعاقة» بالصباحية",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local",
-     "kuwait"
-    ],
-    "_source": "extractive",
-    "summary_en": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة التابع للهيئة...",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الرأي, الجريدة, الأنباء.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة مركز رعاية ذوي الإعاقة بالصباحية; وزيرة الشؤون: إحالة إدارة الخدمات إلى التحقيق للتقصير في نظافة مركز رعاية ذوي الإعاقة بالصباحية",
-    "watch_next_en": "",
-    "summary_ar": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة التابع للهيئة...",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الرأي, الجريدة, الأنباء.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "05464fb8ca6ad446",
-   "score": 20.859,
-   "sources": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية",
-     "url": "https://www.alraimedia.com/article/10886329/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%AA%D8%B9%D9%8A%D8%AF-%D9%81%D8%AA%D8%AD-%D8%B4%D8%A7%D8%B1%D8%B9%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%B9%D9%85%D8%A7%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%B1%D8%AA%D8%A7%D8%AF%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D8%A9",
-     "section": "local",
-     "summary": "أعادت وزارة الأشغال العامة اليوم الجمعة فتح شارع الجزائر وشارع عمان اللذين يخدمان سوق المباركية بعد تنفيذ أعمال صيانة الطرق فيهما تسهيلا على مرتادي السوق.وشملت أعمال الصيانة صيانة...",
-     "body": "",
-     "published": "2026-12-18T15:25:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "«الأشغال»: إعادة فتح شارعي الجزائر وعمان أمام مرتادي سوق المباركية",
-     "url": "https://www.alanba.com.kw/1389896",
-     "section": "kuwait",
-     "summary": "أعادت وزارة الأشغال العامة اليوم فتح شارع الجزائر وشارع عمان اللذين يخدمان سوق المباركية بعد تنفيذ أعمال صيانة الطرق فيهما تسهيلا",
-     "body": "",
-     "published": "2026-12-18T12:16:03+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "«الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد الانتهاء من صيانتهما",
-     "url": "https://www.aljarida.com/article/153883",
-     "section": "local",
-     "summary": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق.وشملت الأعمال صيانة الطبقات الأسفل...",
-     "body": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق.\n\nوشملت الأعمال صيانة الطبقات الأسفلتية، ودهان أحجار الرصيف (الكربستون)، وتجديد العلامات المرورية الأرضية، وصيانة اللوحات المرورية والإرشادية وتركيبها، بما يعزز السلامة المرورية ويحسّن المظهر العام للطرق.",
-     "published": "2026-12-18T14:54:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "«الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد الانتهاء من صيانتهما",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local",
-     "kuwait"
-    ],
-    "_source": "extractive",
-    "summary_en": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق. وشملت الأعمال صيانة الطبقات الأسفلتية، ودهان أحجار الرصيف (الكربستون)، وتجديد العلامات المرورية الأرضية، وصيانة اللوحات المرورية والإرشادية وتركيبها، بما يعزز السلامة المرورية ويحسّن المظهر العام للطرق.",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الرأي, الأنباء, الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية; «الأشغال»: إعادة فتح شارعي الجزائر وعمان أمام مرتادي سوق المباركية",
-    "watch_next_en": "",
-    "summary_ar": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق. وشملت الأعمال صيانة الطبقات الأسفلتية، ودهان أحجار الرصيف (الكربستون)، وتجديد العلامات المرورية الأرضية، وصيانة اللوحات المرورية والإرشادية وتركيبها، بما يعزز السلامة المرورية ويحسّن المظهر العام للطرق.",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الرأي, الأنباء, الجريدة.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "ddd4af0b97e276b6",
-   "score": 19.759,
-   "sources": [
-    "الأنباء",
-    "الرأي",
-    "Arab Times"
-   ],
-   "outlet_count": 3,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "\"الكهرباء\": أعمال في الشبكة المائية يضعف المياه العذبة في 3 مناطق",
-     "url": "https://www.alanba.com.kw/1389924",
-     "section": "kuwait",
-     "summary": "",
-     "body": "",
-     "published": "2026-12-18T20:43:55+00:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«الكهرباء»: ضعف المياه في 3 مناطق.. غداً",
-     "url": "https://www.alraimedia.com/article/10886346/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%B6%D8%B9%D9%81-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%81%D9%8A-3-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%BA%D8%AF%D8%A7",
-     "section": "local",
-     "summary": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات.وأوضحت الوزارة، في بي...",
-     "body": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات.\n\nوأوضحت الوزارة، في بيان، أنه سيترتب على هذه الأعمال ضعف في المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار.\n\nنزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم منذ 28 دقيقة وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت منذ ساعتين",
-     "published": "2026-12-18T23:17:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "arabtimes",
-     "source_name": "Arab Times",
-     "lang": "en",
-     "title": "Water Supply Shortage Expected in Three Kuwait Areas",
-     "url": "https://www.arabtimesonline.com/news/water-supply-shortage-expected-in-three-kuwait-areas/",
-     "section": "latest",
-     "summary": "KUWAIT CITY, Dec 19: The Ministry of Electricity, Water and Renewable Energy has announced a temporary shortage of fresh water in three areas on Saturday due to scheduled maintenan...",
-     "body": "",
-     "published": "2026-12-19T06:17:00+03:00",
-     "tier": 2
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "«الكهرباء»: ضعف المياه في 3 مناطق.. غداً",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "kuwait",
-     "local",
-     "latest"
-    ],
-    "_source": "extractive",
-    "summary_en": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات. وأوضحت الوزارة، في بيان، أنه سيترتب على هذه الأعمال ضعف في المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار. نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم منذ 28 دقيقة وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, Arab Times.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: \"الكهرباء\": أعمال في الشبكة المائية يضعف المياه العذبة في 3 مناطق; Water Supply Shortage Expected in Three Kuwait Areas",
-    "watch_next_en": "",
-    "summary_ar": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات. وأوضحت الوزارة، في بيان، أنه سيترتب على هذه الأعمال ضعف في المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار. نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم منذ 28 دقيقة وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, Arab Times.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
    "key": "6ada3f0e4c0a8bcd",
-   "score": 17.134,
+   "score": 20.009,
    "sources": [
     "الأنباء",
-    "الرأي"
+    "الرأي",
+    "Times Kuwait"
    ],
-   "outlet_count": 2,
+   "outlet_count": 3,
    "articles": [
     {
      "source_id": "alanba",
@@ -617,7 +415,7 @@
      "lang": "ar",
      "title": "سمو ولي العهد يهنئ أمير قطر بذكرى اليوم الوطني",
      "url": "https://www.alraimedia.com/article/10886321/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%85%D9%88-%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%B9%D9%87%D8%AF-%D9%8A%D9%87%D9%86%D8%A6-%D8%A3%D9%85%D9%8A%D8%B1-%D9%82%D8%B7%D8%B1-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
-     "section": "local",
+     "section": "latest",
      "summary": "بعث سمو ولي العهد الشيخ صباح خالد الحمد الصباح ببرقية تهنئة إلى أمير دولة قطر الشقيقة الشيخ تميم بن حمد آل ثاني، ضمنها سموه خالص تهانيه بمناسبة ذكرى اليوم الوطني لبلاده، مبتهلا إلى...",
      "body": "",
      "published": "2026-12-18T09:40:00+03:00",
@@ -629,11 +427,23 @@
      "lang": "ar",
      "title": "سمو الأمير يهنئ أمير قطر بذكرى اليوم الوطني",
      "url": "https://www.alraimedia.com/article/10886320/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%85%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%8A%D9%87%D9%86%D8%A6-%D8%A3%D9%85%D9%8A%D8%B1-%D9%82%D8%B7%D8%B1-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
-     "section": "local",
+     "section": "latest",
      "summary": "بعث سمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح ببرقية تهنئة إلى أخيه أمير دولة قطر الشقيقة الشيخ تميم بن حمد آل ثاني عبر فيها سموه عن خالص تهانيه بمناسبة ذكرى اليوم الوطني لبل...",
      "body": "أشاد برسوخ العلاقات التاريخية وعمق الروابط الأخوية الوثيقة\n\nبعث سمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح ببرقية تهنئة إلى أخيه أمير دولة قطر الشقيقة الشيخ تميم بن حمد آل ثاني عبر فيها سموه عن خالص تهانيه بمناسبة ذكرى اليوم الوطني لبلاده.\n\nوفد من «الفتوى والتشريع» يشارك في اجتماعات لجنة الأمم المتحدة للقانون التجاري الدولي بفيينا منذ 7 ساعات «عيد البحرين»... في قلب الأسرة الخليجية منذ 9 ساعات",
      "published": "2026-12-18T09:32:00+03:00",
      "tier": 1
+    },
+    {
+     "source_id": "timeskuwait",
+     "source_name": "Times Kuwait",
+     "lang": "en",
+     "title": "Saudi Crown Prince receives world’s first purple gold coin",
+     "url": "https://timeskuwait.com/saudi-crown-prince-receives-worlds-first-purple-gold-coin/",
+     "section": "latest",
+     "summary": "Saudi Crown Prince and Prime Minister Mohammed bin Salman on Thursday received the first specimen of what Saudi Arabia describes as the world’s first purple gold coin, ahead of celebrations marking the 300th anniversary of the founding of the first Saudi state. Saudi Central Bank (SAMA) Governor Ayman Al-Sayari presented the commemorative coin, known as …\n\nThe post Saudi Crown Prince receives world’s first purple gold coin appeared first on Times Kuwait.",
+     "body": "",
+     "published": "2026-12-18T18:43:05+00:00",
+     "tier": 2
     }
    ],
    "category": "Government & Politics",
@@ -645,22 +455,231 @@
     "entities": [],
     "tags": [
      "kuwait",
-     "local"
+     "latest"
     ],
     "_source": "extractive",
     "summary_en": "أشاد برسوخ العلاقات التاريخية وعمق الروابط الأخوية الوثيقة بعث سمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح ببرقية تهنئة إلى أخيه أمير دولة قطر الشقيقة الشيخ تميم بن حمد آل ثاني عبر فيها سموه عن خالص تهانيه بمناسبة ذكرى اليوم الوطني لبلاده. وفد من «الفتوى والتشريع» يشارك في اجتماعات لجنة الأمم المتحدة للقانون التجاري الدولي بفيينا منذ 7 ساعات «عيد البحرين»... في قلب الأسرة الخليجية منذ 9 ساعات",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, Times Kuwait.",
     "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: النائب الأول هنأ وزير الداخلية القطري بالعيد الوطني لبلاده: علاقات تاريخية وروابط أخوية متينة بين البلدين الشقيقين; صاحب السمو هنأ أمير قطر بذكرى اليوم الوطني: علاقات تاريخية وروابط أخوية وثيقة بين البلدين; وزير الدفاع هنأ نظيره القطري بالعيد الوطني لبلاده; رئيس الوزراء هنأ أمير قطر بذكرى اليوم الوطني",
     "watch_next_en": "",
     "summary_ar": "أشاد برسوخ العلاقات التاريخية وعمق الروابط الأخوية الوثيقة بعث سمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح ببرقية تهنئة إلى أخيه أمير دولة قطر الشقيقة الشيخ تميم بن حمد آل ثاني عبر فيها سموه عن خالص تهانيه بمناسبة ذكرى اليوم الوطني لبلاده. وفد من «الفتوى والتشريع» يشارك في اجتماعات لجنة الأمم المتحدة للقانون التجاري الدولي بفيينا منذ 7 ساعات «عيد البحرين»... في قلب الأسرة الخليجية منذ 9 ساعات",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, Times Kuwait.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
+   "key": "96eabff481abb150",
+   "score": 19.359,
+   "sources": [
+    "الرأي",
+    "الجريدة",
+    "الأنباء"
+   ],
+   "outlet_count": 3,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة مركز رعاية ذوي الإعاقة بالصباحية",
+     "url": "https://www.alraimedia.com/article/10886342/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D9%84%D8%A9-%D8%AA%D9%88%D8%AC%D9%87-%D8%A8%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%A8%D8%B4%D8%A3%D9%86-%D9%86%D8%B8%D8%A7%D9%81%D8%A9-%D9%85%D8%B1%D9%83%D8%B2-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A8%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9",
+     "section": "latest",
+     "summary": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة ال...",
+     "body": "",
+     "published": "2026-12-18T20:50:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي الإعاقة» بالصباحية",
+     "url": "https://www.aljarida.com/article/153891",
+     "section": "local",
+     "summary": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة ال...",
+     "body": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة التابع للهيئة...",
+     "published": "2026-12-18T20:07:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "وزيرة الشؤون: إحالة إدارة الخدمات إلى التحقيق للتقصير في نظافة مركز رعاية ذوي الإعاقة بالصباحية",
+     "url": "https://www.alanba.com.kw/1389914",
+     "section": "kuwait",
+     "summary": "",
+     "body": "",
+     "published": "2026-12-18T16:59:17+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "Security & Courts",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة «رعاية ذوي الإعاقة» بالصباحية",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "latest",
+     "local",
+     "kuwait"
+    ],
+    "_source": "extractive",
+    "summary_en": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة التابع للهيئة...",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الرأي, الجريدة, الأنباء.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: الحويلة توجه بإحالة إدارة الخدمات إلى التحقيق بشأن نظافة مركز رعاية ذوي الإعاقة بالصباحية; وزيرة الشؤون: إحالة إدارة الخدمات إلى التحقيق للتقصير في نظافة مركز رعاية ذوي الإعاقة بالصباحية",
+    "watch_next_en": "",
+    "summary_ar": "وجهت وزير الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم الجمعة بإحالة إدارة الخدمات إلى التحقيق على خلفية التقصير في أعمال النظافة بمركز رعاية ذوي الإعاقة التابع للهيئة...",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الرأي, الجريدة, الأنباء.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
+   "key": "05464fb8ca6ad446",
+   "score": 19.359,
+   "sources": [
+    "الرأي",
+    "الأنباء",
+    "الجريدة"
+   ],
+   "outlet_count": 3,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية",
+     "url": "https://www.alraimedia.com/article/10886329/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%AA%D8%B9%D9%8A%D8%AF-%D9%81%D8%AA%D8%AD-%D8%B4%D8%A7%D8%B1%D8%B9%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%B9%D9%85%D8%A7%D9%86-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D8%B1%D8%AA%D8%A7%D8%AF%D9%8A-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D8%A9",
+     "section": "latest",
+     "summary": "أعادت وزارة الأشغال العامة اليوم الجمعة فتح شارع الجزائر وشارع عمان اللذين يخدمان سوق المباركية بعد تنفيذ أعمال صيانة الطرق فيهما تسهيلا على مرتادي السوق.وشملت أعمال الصيانة صيانة...",
+     "body": "",
+     "published": "2026-12-18T15:25:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "«الأشغال»: إعادة فتح شارعي الجزائر وعمان أمام مرتادي سوق المباركية",
+     "url": "https://www.alanba.com.kw/1389896",
+     "section": "kuwait",
+     "summary": "أعادت وزارة الأشغال العامة اليوم فتح شارع الجزائر وشارع عمان اللذين يخدمان سوق المباركية بعد تنفيذ أعمال صيانة الطرق فيهما تسهيلا",
+     "body": "",
+     "published": "2026-12-18T12:16:03+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "«الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد الانتهاء من صيانتهما",
+     "url": "https://www.aljarida.com/article/153883",
+     "section": "local",
+     "summary": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق.وشملت الأعمال صيانة الطبقات الأسفل...",
+     "body": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق.\n\nوشملت الأعمال صيانة الطبقات الأسفلتية، ودهان أحجار الرصيف (الكربستون)، وتجديد العلامات المرورية الأرضية، وصيانة اللوحات المرورية والإرشادية وتركيبها، بما يعزز السلامة المرورية ويحسّن المظهر العام للطرق.",
+     "published": "2026-12-18T14:54:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Economy & Business",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "«الأشغال» تُعيد فتح شارعي الجزائر وعُمان أمام مرتادي «المباركية» بعد الانتهاء من صيانتهما",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "latest",
+     "kuwait",
+     "local"
+    ],
+    "_source": "extractive",
+    "summary_en": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق. وشملت الأعمال صيانة الطبقات الأسفلتية، ودهان أحجار الرصيف (الكربستون)، وتجديد العلامات المرورية الأرضية، وصيانة اللوحات المرورية والإرشادية وتركيبها، بما يعزز السلامة المرورية ويحسّن المظهر العام للطرق.",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الرأي, الأنباء, الجريدة.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية; «الأشغال»: إعادة فتح شارعي الجزائر وعمان أمام مرتادي سوق المباركية",
+    "watch_next_en": "",
+    "summary_ar": "أعادت وزارة الأشغال العامة فتح شارع الجزائر وشارع عُمان، اللذين يخدمان سوق المباركية، بعد تنفيذ أعمال صيانة الطرق فيهما، تسهيلاً على مرتادي السوق. وشملت الأعمال صيانة الطبقات الأسفلتية، ودهان أحجار الرصيف (الكربستون)، وتجديد العلامات المرورية الأرضية، وصيانة اللوحات المرورية والإرشادية وتركيبها، بما يعزز السلامة المرورية ويحسّن المظهر العام للطرق.",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الرأي, الأنباء, الجريدة.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
+   "key": "ddd4af0b97e276b6",
+   "score": 18.259,
+   "sources": [
+    "الأنباء",
+    "الرأي",
+    "Arab Times"
+   ],
+   "outlet_count": 3,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "\"الكهرباء\": أعمال في الشبكة المائية يضعف المياه العذبة في 3 مناطق",
+     "url": "https://www.alanba.com.kw/1389924",
+     "section": "kuwait",
+     "summary": "",
+     "body": "",
+     "published": "2026-12-18T20:43:55+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«الكهرباء»: ضعف المياه في 3 مناطق.. غداً",
+     "url": "https://www.alraimedia.com/article/10886346/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D8%B6%D8%B9%D9%81-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%81%D9%8A-3-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%BA%D8%AF%D8%A7",
+     "section": "latest",
+     "summary": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات.وأوضحت الوزارة، في بي...",
+     "body": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات.\n\nوأوضحت الوزارة، في بيان، أنه سيترتب على هذه الأعمال ضعف في المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار.\n\nنزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم منذ 26 دقيقة وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت منذ ساعتين",
+     "published": "2026-12-18T23:17:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "arabtimes",
+     "source_name": "Arab Times",
+     "lang": "en",
+     "title": "Water Supply Shortage Expected in Three Kuwait Areas",
+     "url": "https://www.arabtimesonline.com/news/water-supply-shortage-expected-in-three-kuwait-areas/",
+     "section": "latest",
+     "summary": "KUWAIT CITY, Dec 19: The Ministry of Electricity, Water and Renewable Energy has announced a temporary shortage of fresh water in three areas on Saturday due to scheduled maintenan...",
+     "body": "",
+     "published": "2026-12-19T06:17:00+03:00",
+     "tier": 2
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "«الكهرباء»: ضعف المياه في 3 مناطق.. غداً",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "kuwait",
+     "latest"
+    ],
+    "_source": "extractive",
+    "summary_en": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات. وأوضحت الوزارة، في بيان، أنه سيترتب على هذه الأعمال ضعف في المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار. نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم منذ 26 دقيقة وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, Arab Times.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: \"الكهرباء\": أعمال في الشبكة المائية يضعف المياه العذبة في 3 مناطق; Water Supply Shortage Expected in Three Kuwait Areas",
+    "watch_next_en": "",
+    "summary_ar": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة عن القيام ببعض الأعمال في الشبكة المائية بشارع الاستقلال، غدًا السبت، ابتداءً من الساعة 6:00 صباحًا ولمدة 8 ساعات. وأوضحت الوزارة، في بيان، أنه سيترتب على هذه الأعمال ضعف في المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار. نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم منذ 26 دقيقة وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, Arab Times.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
   },
   {
    "key": "a6ce9b1e95482c6f",
-   "score": 13.759,
+   "score": 12.259,
    "sources": [
     "الأنباء",
     "الرأي"
@@ -685,7 +704,7 @@
      "lang": "ar",
      "title": "وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً",
      "url": "https://www.alraimedia.com/article/10886340/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%88%D9%86%D8%B8%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D8%AB%D8%A7-%D8%A7%D9%84%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%87%D8%A7%D8%AA%D9%81%D9%8A%D8%A7",
-     "section": "local",
+     "section": "latest",
      "summary": "أجرى وزير الخارجية الشيخ جراح الجابر، اليوم الجمعة، اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الأمير فيصل بن فرحان.وقالت وزارة الخارجية إنّه جرى خلال الاتصال بحث آخر ال...",
      "body": "أجرى وزير الخارجية الشيخ جراح الجابر، اليوم الجمعة، اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الأمير فيصل بن فرحان.\n\nوقالت وزارة الخارجية إنّه جرى خلال الاتصال بحث آخر المستجدات والتطورات على الساحة الإقليمية، وذلك في إطار التنسيق والتشاور المستمرين بين البلدين الشقيقين.",
      "published": "2026-12-18T20:40:00+03:00",
@@ -701,7 +720,7 @@
     "entities": [],
     "tags": [
      "kuwait",
-     "local"
+     "latest"
     ],
     "_source": "extractive",
     "summary_en": "أجرى وزير الخارجية الشيخ جراح الجابر، اليوم الجمعة، اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الأمير فيصل بن فرحان. وقالت وزارة الخارجية إنّه جرى خلال الاتصال بحث آخر المستجدات والتطورات على الساحة الإقليمية، وذلك في إطار التنسيق والتشاور المستمرين بين البلدين الشقيقين.",
@@ -710,117 +729,6 @@
     "watch_next_en": "",
     "summary_ar": "أجرى وزير الخارجية الشيخ جراح الجابر، اليوم الجمعة، اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الأمير فيصل بن فرحان. وقالت وزارة الخارجية إنّه جرى خلال الاتصال بحث آخر المستجدات والتطورات على الساحة الإقليمية، وذلك في إطار التنسيق والتشاور المستمرين بين البلدين الشقيقين.",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "e677409536971d10",
-   "score": 13.758,
-   "sources": [
-    "الرأي",
-    "الأنباء"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت",
-     "url": "https://www.alraimedia.com/article/10886341/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%85%D9%82%D8%B1-%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA",
-     "section": "local",
-     "summary": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية ت...",
-     "body": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية تقديم الخدمات الصحية.\n\nوزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً منذ 10 دقائق «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية منذ 5 ساعات\n\nكما التقى الكوادر الطبية والتمريضية العاملة بالقسم، واستمع إلى ملاحظاتهم واحتياجاتهم خلال المرحلة الانتقالية، ووقف على جاهزية المرافق والتجهيزات الطبية، وانسيابية استقبال الحالات وتقديم الرعاية الصحية اللازمة لها.\n\nوأكد العوضي أهمية العناية بكافة التفاصيل التنظيمية والميدانية المصاحبة لعملية الانتقال، ومراعاة احتياجات المراجعين، وتوفير ما يلزم من إرشاد ومساندة لهم.\n\nوأوضحت الوزارة ان هذه المتابعة الميدانية تأتي انطلاقاً من الحرص على ألّا تنعكس أعمال الصيانة أو التغييرات التشغيلية على رحلة المريض أو حصوله على الرعاية الصحية في الوقت المناسب، وترسيخاً لنهج المتابعة المباشرة لجاهزية المرافق الصحية وجودة خدماتها.\n\nوجددت الوزارة التأكيد على استمرار تقديم خدمات الطوارئ بالمستشفى الأميري على مدار الساعة دون انقطاع، مع استمرار قسم طوارئ الأطفال في موقعه الحالي، واستقبال حالات إصابات الأطفال والحوادث في المقر المؤقت لقسم الطوارئ الرئيسي، متمنيةً للجميع موفور الصحة والسلامة.",
-     "published": "2026-12-18T20:46:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "وزير الصحة يتابع ميدانياً الساعات الأولى للعمل بالمقر المؤقت لطوارئ «الأميري»",
-     "url": "https://www.alanba.com.kw/1389908",
-     "section": "kuwait",
-     "summary": "",
-     "body": "",
-     "published": "2026-12-18T16:48:03+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local",
-     "kuwait"
-    ],
-    "_source": "extractive",
-    "summary_en": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية تقديم الخدمات الصحية. وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً منذ 10 دقائق «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية منذ 5 ساعات كما التقى الكوادر الطبية والتمريضية العاملة بالقسم، واستمع إلى…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الأنباء.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: وزير الصحة يتابع ميدانياً الساعات الأولى للعمل بالمقر المؤقت لطوارئ «الأميري»",
-    "watch_next_en": "",
-    "summary_ar": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية تقديم الخدمات الصحية. وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً منذ 10 دقائق «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية منذ 5 ساعات كما التقى الكوادر الطبية والتمريضية العاملة بالقسم، واستمع إلى…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الأنباء.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "8b30ef4a1553cc31",
-   "score": 12.559,
-   "sources": [
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "الذهب يتجه لثاني خسارة أسبوعية وسط توقعات رفع الفائدة الأميركية",
-     "url": "https://www.aljarida.com/article/153887",
-     "section": "economy",
-     "summary": "انخفضت أسعار الذهب اليوم الجمعة وتتجه لتسجيل ثاني خسارة أسبوعية إذ عزز التضخم العنيد والتصريحات المائلة للتشديد النقدي من مجلس الاحتياطي الاتحادي التوقعات ⁠برفع أسعار الفائدة الأمي...",
-     "body": "",
-     "published": "2026-12-18T17:53:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الذهب يتجه لثاني خسارة أسبوعية",
-     "url": "https://www.alraimedia.com/article/10886322/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9",
-     "section": "economy",
-     "summary": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة...",
-     "body": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة الأميركية مرة أخرى.\n\nوهبط الذهب في ‌المعاملات الفورية 0.5 في المئة إلى 3675.76 دولار للأوقية (الأونصة)، في حين نزلت العقود الأميركية الآجلة للذهب تسليم فبراير 1.1 في المئة إلى 3694.10 دولار.\n\nمجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات اختراق العام منذ 4 ساعات سرقات العملات المشفرة تضاعفت إلى 10 مليارات دولار في 2026 منذ 8 ساعات\n\nويتفق مسؤولو البنك المركزي الأميركي بشكل عام على ضرورة كبح التضخم المرتفع.\n\nوقال جون وليامز رئيس بنك الاحتياطي الاتحادي في نيويورك يوم الثلاثاء ​إن خفض التضخم إلى المستوى المستهدف سيستغرق وقتا أطول مما كان متوقعا سابقا.\n\nفي ⁠الوقت نفسه، تراجع عدد الأمريكيين الذين تقدموا بطلبات جديدة للحصول على إعانات البطالة إلى أدنى مستوى في أكثر من 57 عاما الأسبوع الماضي، مما يشير إلى انتعاش في ​أعداد الوظائف غير الزراعية بعد انخفاض مفاجئ في نوفمبر نوفمبر.\n\nووفقا ⁠لأداة «فيد ‌ووتش» التابعة لـ«سي.إم.إي»، فإن ​المتعاملين يتوقعون بنسبة 85 في المئة رفع الفائدة في الولايات المتحدة في يناير.\n\nويترقب المشاركون في السوق الآن بيانات ‌مؤشر نفقات الاستهلاك الشخصي في الولايات المتحدة الأسبوع المقبل للحصول على مزيد من المؤشرات حول مسار ⁠السياسة النقدية للبنك المركزي الأميركي.",
-     "published": "2026-12-18T10:31:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "الذهب يتجه لثاني خسارة أسبوعية",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "economy"
-    ],
-    "_source": "extractive",
-    "summary_en": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة الأميركية مرة أخرى. وهبط الذهب في ‌المعاملات الفورية 0.5 في المئة إلى 3675.76 دولار للأوقية (الأونصة)، في حين نزلت العقود الأميركية الآجلة للذهب تسليم فبراير 1.1 في المئة إلى 3694.10 دولار. مجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الجريدة, الرأي.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: الذهب يتجه لثاني خسارة أسبوعية وسط توقعات رفع الفائدة الأميركية",
-    "watch_next_en": "",
-    "summary_ar": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة الأميركية مرة أخرى. وهبط الذهب في ‌المعاملات الفورية 0.5 في المئة إلى 3675.76 دولار للأوقية (الأونصة)، في حين نزلت العقود الأميركية الآجلة للذهب تسليم فبراير 1.1 في المئة إلى 3694.10 دولار. مجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الجريدة, الرأي.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -882,8 +790,120 @@
    }
   },
   {
+   "key": "e677409536971d10",
+   "score": 12.258,
+   "sources": [
+    "الرأي",
+    "الأنباء"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت",
+     "url": "https://www.alraimedia.com/article/10886341/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D9%85%D9%82%D8%B1-%D8%B7%D9%88%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA",
+     "section": "latest",
+     "summary": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية ت...",
+     "body": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية تقديم الخدمات الصحية.\n\nوزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً منذ 10 دقائق «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية منذ 5 ساعات\n\nكما التقى الكوادر الطبية والتمريضية العاملة بالقسم، واستمع إلى ملاحظاتهم واحتياجاتهم خلال المرحلة الانتقالية، ووقف على جاهزية المرافق والتجهيزات الطبية، وانسيابية استقبال الحالات وتقديم الرعاية الصحية اللازمة لها.\n\nوأكد العوضي أهمية العناية بكافة التفاصيل التنظيمية والميدانية المصاحبة لعملية الانتقال، ومراعاة احتياجات المراجعين، وتوفير ما يلزم من إرشاد ومساندة لهم.\n\nوأوضحت الوزارة ان هذه المتابعة الميدانية تأتي انطلاقاً من الحرص على ألّا تنعكس أعمال الصيانة أو التغييرات التشغيلية على رحلة المريض أو حصوله على الرعاية الصحية في الوقت المناسب، وترسيخاً لنهج المتابعة المباشرة لجاهزية المرافق الصحية وجودة خدماتها.\n\nوجددت الوزارة التأكيد على استمرار تقديم خدمات الطوارئ بالمستشفى الأميري على مدار الساعة دون انقطاع، مع استمرار قسم طوارئ الأطفال في موقعه الحالي، واستقبال حالات إصابات الأطفال والحوادث في المقر المؤقت لقسم الطوارئ الرئيسي، متمنيةً للجميع موفور الصحة والسلامة.",
+     "published": "2026-12-18T20:46:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "وزير الصحة يتابع ميدانياً الساعات الأولى للعمل بالمقر المؤقت لطوارئ «الأميري»",
+     "url": "https://www.alanba.com.kw/1389908",
+     "section": "kuwait",
+     "summary": "",
+     "body": "",
+     "published": "2026-12-18T16:48:03+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "وزير الصحة يتابع انطلاق العمل بمقر طوارئ المستشفى الأميري المؤقت",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "latest",
+     "kuwait"
+    ],
+    "_source": "extractive",
+    "summary_en": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية تقديم الخدمات الصحية. وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً منذ 10 دقائق «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية منذ 5 ساعات كما التقى الكوادر الطبية والتمريضية العاملة بالقسم، واستمع إلى…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الأنباء.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: وزير الصحة يتابع ميدانياً الساعات الأولى للعمل بالمقر المؤقت لطوارئ «الأميري»",
+    "watch_next_en": "",
+    "summary_ar": "تفقد وزير الصحة الدكتور أحمد العوضي، المقر المؤقت لقسم الطوارئ بالمستشفى الأميري، خلال الساعات الأولى من بدء العمل فيه، للوقوف بصورة مباشرة على سير العمل والاطمئنان على انسيابية تقديم الخدمات الصحية. وزير الخارجية ونظيره السعودي بحثا التطورات الإقليمية.. هاتفياً منذ 10 دقائق «الأشغال» تعيد فتح شارعي «الجزائر» و«عمان» أمام مرتادي سوق المباركية منذ 5 ساعات كما التقى الكوادر الطبية والتمريضية العاملة بالقسم، واستمع إلى…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الأنباء.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
+   "key": "8b30ef4a1553cc31",
+   "score": 11.659,
+   "sources": [
+    "الجريدة",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "الذهب يتجه لثاني خسارة أسبوعية وسط توقعات رفع الفائدة الأميركية",
+     "url": "https://www.aljarida.com/article/153887",
+     "section": "economy",
+     "summary": "انخفضت أسعار الذهب اليوم الجمعة وتتجه لتسجيل ثاني خسارة أسبوعية إذ عزز التضخم العنيد والتصريحات المائلة للتشديد النقدي من مجلس الاحتياطي الاتحادي التوقعات ⁠برفع أسعار الفائدة الأمي...",
+     "body": "",
+     "published": "2026-12-18T17:53:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الذهب يتجه لثاني خسارة أسبوعية",
+     "url": "https://www.alraimedia.com/article/10886322/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D8%A9",
+     "section": "latest",
+     "summary": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة...",
+     "body": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة الأميركية مرة أخرى.\n\nوهبط الذهب في ‌المعاملات الفورية 0.5 في المئة إلى 3675.76 دولار للأوقية (الأونصة)، في حين نزلت العقود الأميركية الآجلة للذهب تسليم فبراير 1.1 في المئة إلى 3694.10 دولار.\n\nمجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات اختراق العام منذ 4 ساعات سرقات العملات المشفرة تضاعفت إلى 10 مليارات دولار في 2026 منذ 8 ساعات\n\nويتفق مسؤولو البنك المركزي الأميركي بشكل عام على ضرورة كبح التضخم المرتفع.\n\nوقال جون وليامز رئيس بنك الاحتياطي الاتحادي في نيويورك يوم الثلاثاء ​إن خفض التضخم إلى المستوى المستهدف سيستغرق وقتا أطول مما كان متوقعا سابقا.\n\nفي ⁠الوقت نفسه، تراجع عدد الأمريكيين الذين تقدموا بطلبات جديدة للحصول على إعانات البطالة إلى أدنى مستوى في أكثر من 57 عاما الأسبوع الماضي، مما يشير إلى انتعاش في ​أعداد الوظائف غير الزراعية بعد انخفاض مفاجئ في نوفمبر نوفمبر.\n\nووفقا ⁠لأداة «فيد ‌ووتش» التابعة لـ«سي.إم.إي»، فإن ​المتعاملين يتوقعون بنسبة 85 في المئة رفع الفائدة في الولايات المتحدة في يناير.\n\nويترقب المشاركون في السوق الآن بيانات ‌مؤشر نفقات الاستهلاك الشخصي في الولايات المتحدة الأسبوع المقبل للحصول على مزيد من المؤشرات حول مسار ⁠السياسة النقدية للبنك المركزي الأميركي.",
+     "published": "2026-12-18T10:31:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Economy & Business",
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "الذهب يتجه لثاني خسارة أسبوعية",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "economy",
+     "latest"
+    ],
+    "_source": "extractive",
+    "summary_en": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة الأميركية مرة أخرى. وهبط الذهب في ‌المعاملات الفورية 0.5 في المئة إلى 3675.76 دولار للأوقية (الأونصة)، في حين نزلت العقود الأميركية الآجلة للذهب تسليم فبراير 1.1 في المئة إلى 3694.10 دولار. مجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الجريدة, الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: الذهب يتجه لثاني خسارة أسبوعية وسط توقعات رفع الفائدة الأميركية",
+    "watch_next_en": "",
+    "summary_ar": "​انخفضت أسعار الذهب اليوم الجمعة لتتجه إلى تسجيل ثاني خسارة ⁠أسبوعية، إذ عزز التضخم العنيد والتصريحات المائلة للتشديد ​النقدي من مجلس الاحتياطي الاتحادي التوقعات برفع أسعار الفائدة الأميركية مرة أخرى. وهبط الذهب في ‌المعاملات الفورية 0.5 في المئة إلى 3675.76 دولار للأوقية (الأونصة)، في حين نزلت العقود الأميركية الآجلة للذهب تسليم فبراير 1.1 في المئة إلى 3694.10 دولار. مجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الجريدة, الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
+  },
+  {
    "key": "ee9e20979a57afdd",
-   "score": 11.059,
+   "score": 10.459,
    "sources": [
     "الأنباء",
     "الرأي"
@@ -908,7 +928,7 @@
      "lang": "ar",
      "title": "«الطاقة» السعودية: وقوع حريق في محطة توزيع الأحمال الكهربائية بجازان دون وقوع إصابات",
      "url": "https://www.alraimedia.com/article/10886348/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%82%D9%88%D8%B9-%D8%AD%D8%B1%D9%8A%D9%82-%D9%81%D9%8A-%D9%85%D8%AD%D8%B7%D8%A9-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D8%AC%D8%A7%D8%B2%D8%A7%D9%86-%D8%AF%D9%88%D9%86-%D9%88%D9%82%D9%88%D8%B9-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA",
-     "section": "latest",
+     "section": "world",
      "summary": "أعلنت وزارة الطاقة السعودية اليوم الجمعةوقوع حريق في أحد المحولات بمحطة توزيع الأحمال الكهربائية في (المضايا) بمنطقة جازان نتيجة استهدافها بمقذوف جوي معاد مؤكدة أنه تمت السيطرة علي...",
      "body": "الاستهداف أثّر في الخدمة الكهربائية لدى «عدد محدود جداً» من المشتركين.. وإعادتها إلى جميع المتأثرين\n\nأعلنت وزارة الطاقة السعودية اليوم الجمعةوقوع حريق في أحد المحولات بمحطة توزيع الأحمال الكهربائية في (المضايا) بمنطقة جازان نتيجة استهدافها بمقذوف جوي معاد مؤكدة أنه تمت السيطرة عليه دون وقوع إصابات.وأوضح مصدر مسؤول بالوزارة في بيان أن الاستهداف أدى إلى تأثر الخدمة الكهربائية لعدد محدود جدا من المشتركين في أجزاء متفرقة من المنطقة حيث باشرت فرق الطوارئ والفرق الفنية المختصة أعمالها فور وقوع الحادثة وتمت إعادة الخدمة الكهربائية إلى جميع المشتركين المتأثرين.وأكد المصدر أن الجهات المختصة تواصل أعمال تقييم الأضرار والتحقق من سلامة المنشأة واتخاذ الإجراءات اللازمة لضمان سلامة العاملين واستمرارية العمليات التشغيلية بالتنسيق مع الجهات ذات العلاقة.",
      "published": "2026-12-18T23:45:00+03:00",
@@ -924,7 +944,7 @@
     "entities": [],
     "tags": [
      "gulf",
-     "latest"
+     "world"
     ],
     "_source": "extractive",
     "summary_en": "الاستهداف أثّر في الخدمة الكهربائية لدى «عدد محدود جداً» من المشتركين.. وإعادتها إلى جميع المتأثرين أعلنت وزارة الطاقة السعودية اليوم الجمعةوقوع حريق في أحد المحولات بمحطة توزيع الأحمال الكهربائية في (المضايا) بمنطقة جازان نتيجة استهدافها بمقذوف جوي معاد مؤكدة أنه تمت السيطرة عليه دون وقوع إصابات.وأوضح مصدر مسؤول بالوزارة في بيان أن الاستهداف أدى إلى تأثر الخدمة الكهربائية لعدد محدود جدا من المشتركين في أجزاء متفرقة…",
@@ -933,62 +953,6 @@
     "watch_next_en": "",
     "summary_ar": "الاستهداف أثّر في الخدمة الكهربائية لدى «عدد محدود جداً» من المشتركين.. وإعادتها إلى جميع المتأثرين أعلنت وزارة الطاقة السعودية اليوم الجمعةوقوع حريق في أحد المحولات بمحطة توزيع الأحمال الكهربائية في (المضايا) بمنطقة جازان نتيجة استهدافها بمقذوف جوي معاد مؤكدة أنه تمت السيطرة عليه دون وقوع إصابات.وأوضح مصدر مسؤول بالوزارة في بيان أن الاستهداف أدى إلى تأثر الخدمة الكهربائية لعدد محدود جدا من المشتركين في أجزاء متفرقة…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "fbc39aa7a52239cf",
-   "score": 11.055,
-   "sources": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«المركزي» الياباني يرفع الفائدة لأعلى مستوى في 31 عاما",
-     "url": "https://www.alraimedia.com/article/10886311/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D9%81%D9%8A-31-%D8%B9%D8%A7%D9%85%D8%A7",
-     "section": "latest",
-     "summary": "رفع بنك اليابان المركزي ​أسعار الفائدة اليوم ‌الجمعة إلى أعلى مستوى لها في 31 عاما، في ⁠خطوة كانت متوقعة على ⁠نطاق واسع، بهدف ⁠درء ‌مخاطر تجاوز التضخم لهدفه البالغ اثنين...",
-     "body": "رفع بنك اليابان المركزي ​أسعار الفائدة اليوم ‌الجمعة إلى أعلى مستوى لها في 31 عاما، في ⁠خطوة كانت متوقعة على ⁠نطاق واسع، بهدف ⁠درء ‌مخاطر تجاوز التضخم لهدفه البالغ اثنين بالمئة.\n\nاشتباكات في كوسوفو بين متظاهرين والشرطة بعد احتجاز رئيس وزراء سابق منذ 3 ساعات صندوق النقد يستكمل مراجعتين مع الأردن ويتيح له 288 مليون دولار منذ ساعتين\n\nومن ​المتوقع أن يعقد محافظ بنك ‌اليابان كازوو أويدا ⁠مؤتمرا صحفيا في ⁠الساعة ⁠06:30 ​بتوقيت غرينتش لتوضيح القرار المتعلق بالسياسة النقدية.",
-     "published": "2026-12-18T06:24:00+03:00",
-     "tier": 1
-    },
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "اليابان ترفع الفائدة 25 نقطة لتسجل أعلى مستوى في 31 عاماً",
-     "url": "https://www.aljarida.com/article/153872",
-     "section": "economy",
-     "summary": "رفع بنك اليابان المركزي ⁠أسعار الفائدة اليوم ⁠الجمعة إلى أعلى مستوى ‌لها في ​31 عاما، في ‌خطوة ​كانت متوقعة ‌على نطاق واسع، ‌بهدف درء مخاطر تجاوز التضخم ل...",
-     "body": "",
-     "published": "2026-12-18T06:13:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "«المركزي» الياباني يرفع الفائدة لأعلى مستوى في 31 عاما",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "latest",
-     "economy"
-    ],
-    "_source": "extractive",
-    "summary_en": "رفع بنك اليابان المركزي ​أسعار الفائدة اليوم ‌الجمعة إلى أعلى مستوى لها في 31 عاما، في ⁠خطوة كانت متوقعة على ⁠نطاق واسع، بهدف ⁠درء ‌مخاطر تجاوز التضخم لهدفه البالغ اثنين بالمئة. اشتباكات في كوسوفو بين متظاهرين والشرطة بعد احتجاز رئيس وزراء سابق منذ 3 ساعات صندوق النقد يستكمل مراجعتين مع الأردن ويتيح له 288 مليون دولار منذ ساعتين ومن ​المتوقع أن يعقد محافظ بنك ‌اليابان كازوو أويدا ⁠مؤتمرا صحفيا في ⁠الساعة ⁠06:30…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: اليابان ترفع الفائدة 25 نقطة لتسجل أعلى مستوى في 31 عاماً",
-    "watch_next_en": "",
-    "summary_ar": "رفع بنك اليابان المركزي ​أسعار الفائدة اليوم ‌الجمعة إلى أعلى مستوى لها في 31 عاما، في ⁠خطوة كانت متوقعة على ⁠نطاق واسع، بهدف ⁠درء ‌مخاطر تجاوز التضخم لهدفه البالغ اثنين بالمئة. اشتباكات في كوسوفو بين متظاهرين والشرطة بعد احتجاز رئيس وزراء سابق منذ 3 ساعات صندوق النقد يستكمل مراجعتين مع الأردن ويتيح له 288 مليون دولار منذ ساعتين ومن ​المتوقع أن يعقد محافظ بنك ‌اليابان كازوو أويدا ⁠مؤتمرا صحفيا في ⁠الساعة ⁠06:30…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -1045,132 +1009,6 @@
     "watch_next_en": "",
     "summary_ar": "حضر البروفة النهائية للمباراة الافتتاحية وأكد توفير الإمكانيات لإنجاحه أكد وزير الدولة لشؤون الشباب والرياضة الدكتور طارق الجلاهمة حرص دولة الكويت على توفير جميع الإمكانات والتجهيزات اللازمة لإنجاح استضافة بطولة كأس السوبر السعودي لكرة القدم التي تنطلق غدا السبت بما يعكس مكانتها وقدرتها على تنظيم واستضافة البطولات الرياضية الكبرى. جاء ذلك في تصريح صحفي للوزير الجلاهمة عقب زيارته اليوم الجمعة مكان تدريبات فريقي…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "9aef39e70e41690e",
-   "score": 7.259,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "«الكهرباء والماء»: ننفذ أعمالاً بالشبكة المائية في شارع الاستقلال غداً من الساعة 6 صباحاً ولمدة 8 ساعات",
-     "url": "https://www.aljarida.com/article/153896",
-     "section": "local",
-     "summary": "أعلنت وزارة الكهرباء والماء والطاقة المتجددة اليوم عن القيام ببعض الأعمال في الشبكة المائية في شارع الاستقلال يوم غدٍ السبت من الساعة 6 صباحاً ولمدة 8 ساعات مما سيترتب عليه ضعف الم...",
-     "body": "• سيترتب عليه ضعف المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار\n\nأعلنت وزارة الكهرباء والماء والطاقة المتجددة اليوم عن القيام ببعض الأعمال في الشبكة المائية في شارع الاستقلال يوم غدٍ السبت من الساعة 6 صباحاً ولمدة 8 ساعات مما سيترتب عليه ضعف المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار.\n\nودعت الوزراة العملاء في حال حدوث انقطاع للمياه أثناء فترة الأعمال إلى الاتصال بمركز الاتصال الموحد 152",
-     "published": "2026-12-18T23:34:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "«الكهرباء والماء»: ننفذ أعمالاً بالشبكة المائية في شارع الاستقلال غداً من الساعة 6 صباحاً ولمدة 8 ساعات",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "• سيترتب عليه ضعف المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار أعلنت وزارة الكهرباء والماء والطاقة المتجددة اليوم عن القيام ببعض الأعمال في الشبكة المائية في شارع الاستقلال يوم غدٍ السبت من الساعة 6 صباحاً ولمدة 8 ساعات مما سيترتب عليه ضعف المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار. ودعت الوزراة العملاء في حال حدوث انقطاع للمياه أثناء فترة الأعمال إلى الاتصال بمركز الاتصال الموحد 152",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
-    "watch_next_en": "",
-    "summary_ar": "• سيترتب عليه ضعف المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار أعلنت وزارة الكهرباء والماء والطاقة المتجددة اليوم عن القيام ببعض الأعمال في الشبكة المائية في شارع الاستقلال يوم غدٍ السبت من الساعة 6 صباحاً ولمدة 8 ساعات مما سيترتب عليه ضعف المياه العذبة في مناطق الدعية والدعية الساحلي وبنيد القار. ودعت الوزراة العملاء في حال حدوث انقطاع للمياه أثناء فترة الأعمال إلى الاتصال بمركز الاتصال الموحد 152",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "a6d644037c884959",
-   "score": 7.259,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم",
-     "url": "https://www.alraimedia.com/article/10886345/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%86%D8%B2%D8%A7%D9%84-%D9%81%D9%8A%D9%88%D8%B1%D9%8A-%D9%88%D8%AC%D9%88%D8%B4%D9%88%D8%A7-%D9%8A%D8%AD%D9%82%D9%82-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-120-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%B8%D9%87%D9%88%D8%B1-%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
-     "section": "local",
-     "summary": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلا...",
-     "body": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلان الرسمي عن المواجهة في 24 سبتمبر الماضي وحتى ليلة النزال في 12 ديسمبر الجاري، في نجاح إعلامي يعكس حجم الاهتمام العالمي بالمواجهة التي انتظرتها جماهير الملاكمة لأكثر من عقد من الزمن.وحظي النزال، باهتمام جماهيري وإعلامي واسع على المستوى العالمي، إذ حقق أكثر من 72.5 مليار ظهور إعلامي خلال الفترة الممتدة من الإعلان الرسمي عنه وحتى بداية أسبوع النزال، فيما تجاوزت حصيلة أسبوع النزال وحده 24.2 مليار ظهور إعلامي، وسجّلت ليلة النزال وحدها أكثر من 23.6 مليار ظهور إعلامي.\n\nوتجسد هذه الأرقام القيمة الجماهيرية والإعلامية التي تحملها المواجهات الكبرى في عالم الملاكمة، وأهمية تحقيق تطلعات الجماهير في صناعة أحداث رياضية تحظى باهتمام عالمي، خصوصًا أن المواجهة جمعت اثنين من أبرز أبطال الوزن الثقيل في جيلهما، بعد سنوات من المحاولات التي لم تُكلّل بالنجاح لجمعهما في حلبة واحدة.",
-     "published": "2026-12-18T22:59:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلان الرسمي عن المواجهة في 24 سبتمبر الماضي وحتى ليلة النزال في 12 ديسمبر الجاري، في نجاح إعلامي يعكس حجم الاهتمام العالمي بالمواجهة التي انتظرتها جماهير الملاكمة لأكثر من عقد من الزمن.وحظي النزال، باهتمام جماهيري وإعلامي واسع على المستوى…",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
-    "watch_next_en": "",
-    "summary_ar": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلان الرسمي عن المواجهة في 24 سبتمبر الماضي وحتى ليلة النزال في 12 ديسمبر الجاري، في نجاح إعلامي يعكس حجم الاهتمام العالمي بالمواجهة التي انتظرتها جماهير الملاكمة لأكثر من عقد من الزمن.وحظي النزال، باهتمام جماهيري وإعلامي واسع على المستوى…",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
-    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
-    "watch_next_ar": ""
-   }
-  },
-  {
-   "key": "661413c8d34d60cd",
-   "score": 7.257,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "الجابر يبحث هاتفياً مع ابن فرحان المستجدات والتطورات الإقليمية",
-     "url": "https://www.aljarida.com/article/153895",
-     "section": "local",
-     "summary": "أجرى وزير الخارجية الشيخ جراح جابر الأحمد الصباح اليوم الجمعة اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الشقيقة صاحب السمو الأمير فيصل بن فرحان بن عبدالله آل سعود.‏...",
-     "body": "أجرى وزير الخارجية الشيخ جراح جابر الأحمد الصباح اليوم الجمعة اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الشقيقة صاحب السمو الأمير فيصل بن فرحان بن عبدالله آل سعود.\n\n‏وقالت وزارة الخارجية في بيان صحفي إنه جرى خلال الاتصال بحث آخر المستجدات والتطورات على الساحة الإقليمية وذلك في إطار التنسيق والتشاور المستمرين بين البلدين الشقيقين.",
-     "published": "2026-12-18T21:41:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {
-    "headline_en": "",
-    "headline_ar": "الجابر يبحث هاتفياً مع ابن فرحان المستجدات والتطورات الإقليمية",
-    "confidence": "low",
-    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
-    "entities": [],
-    "tags": [
-     "local"
-    ],
-    "_source": "extractive",
-    "summary_en": "أجرى وزير الخارجية الشيخ جراح جابر الأحمد الصباح اليوم الجمعة اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الشقيقة صاحب السمو الأمير فيصل بن فرحان بن عبدالله آل سعود. ‏وقالت وزارة الخارجية في بيان صحفي إنه جرى خلال الاتصال بحث آخر المستجدات والتطورات على الساحة الإقليمية وذلك في إطار التنسيق والتشاور المستمرين بين البلدين الشقيقين.",
-    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
-    "watch_next_en": "",
-    "summary_ar": "أجرى وزير الخارجية الشيخ جراح جابر الأحمد الصباح اليوم الجمعة اتصالاً هاتفياً بوزير خارجية المملكة العربية السعودية الشقيقة صاحب السمو الأمير فيصل بن فرحان بن عبدالله آل سعود. ‏وقالت وزارة الخارجية في بيان صحفي إنه جرى خلال الاتصال بحث آخر المستجدات والتطورات على الساحة الإقليمية وذلك في إطار التنسيق والتشاور المستمرين بين البلدين الشقيقين.",
-    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
@@ -1638,8 +1476,8 @@
    }
   },
   {
-   "key": "3b0afcf9d4eb2ab3",
-   "score": 5.959,
+   "key": "f67baab37798d898",
+   "score": 5.952,
    "sources": [
     "الرأي"
    ],
@@ -1649,19 +1487,19 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "موريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية",
-     "url": "https://www.alraimedia.com/article/10886357/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%88%D8%B1%D9%8A%D8%B4%D9%8A%D9%88%D8%B3-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AE%D8%B7%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%B2%D8%B1-%D8%AA%D8%B6%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9",
+     "title": "إدارة الطيران الاتحادية توقف الإقلاع من مطار لوس أنجليس بسبب عطل في الرادار",
+     "url": "https://www.alraimedia.com/article/10886360/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%A5%D9%82%D9%84%D8%A7%D8%B9-%D9%85%D9%86-%D9%85%D8%B7%D8%A7%D8%B1-%D9%84%D9%88%D8%B3-%D8%A3%D9%86%D8%AC%D9%84%D9%8A%D8%B3-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B9%D8%B7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%AF%D8%A7%D8%B1",
      "section": "world",
-     "summary": "قالت حكومة موريشيوس الجمعة إنها اتفقت مع بريطانيا على «خريطة طريق ذات صدقية» تمهد لاستعادتها أرخبيل تشاغوس الذي يضم قاعدة عسكرية أميركية بريطانية استراتيجية. وفي مايو 2025 وقعت لند...",
-     "body": "قالت حكومة موريشيوس الجمعة إنها اتفقت مع بريطانيا على «خريطة طريق ذات صدقية» تمهد لاستعادتها أرخبيل تشاغوس الذي يضم قاعدة عسكرية أميركية بريطانية استراتيجية.\n\nوقال رئيس وزراء موريشيوس نافين رامغولام أمام الجمعية الوطنية، عقب زيارة أجراها وفد بريطاني لبلاده الأربعاء والخميس، «يمكنني أن أؤكد أن لدى موريشيوس الآن خريطة طريق (...) ذات صدقية للتوصل إلى حل مقبول خلال الشهرين المقبلين».\n\nوأوضح أن حكومته ستدرس في مرحلة أولى ما طرح خلال محادثات اليومين الماضيين في الأرخبيل الواقع في المحيط الهندي من «حلول ربما تحظى بالقبول»، ثم تبلغ موقفها للسلطات البريطانية التي ستلتقي الجانب الأميركي في «منتصف يناير».\n\nوأضاف رامغولام «من المتوقع أن يتوجه وفد من موريشيوس إلى لندن بدعوة من المملكة المتحدة في أواخر يناير أو مطلع فبراير 2027، لوضع اللمسات الأخيرة على ما نأمل أن يتيح تذليل كل العقبات المتبقية والتوصل إلى حل مقبول لجميع الأطراف المعنية».\n\nوأكد متحدث باسم «داونينغ ستريت» في وقت متأخر الجمعة، أن رئيس الوزراء آندي بورنم التقى برامغولام، بهدف «التوصل إلى حل دبلوماسي يحمي التشغيل طويل الأمد للقاعدة في دييغو غارسيا».\n\nوأضاف أن «الطرفين اتفقا على العمل معا لتحقيق مزيد من التقدم بحلول نهاية العام»، مشيرا إلى أن مكتب بورنم «لن يقدم تصريحات متواصلة بشأن هذه العملية».",
-     "published": "2026-12-19T04:10:00+03:00",
+     "summary": "أعلنت إدارة الطيران الاتحادية ⁠الأميركية ⁠أمس ⁠الجمعة ‌أنها أوقفت إقلاع ‌الطائرات من ​مطار لوس انجليس ⁠الدولي ​بولاية كاليفورنيا ⁠بسبب ‌انقطاع ​جزئي ‌في ⁠خدمة ا...",
+     "body": "أعلنت إدارة الطيران الاتحادية ⁠الأميركية ⁠أمس ⁠الجمعة ‌أنها أوقفت إقلاع ‌الطائرات من ​مطار لوس انجليس ⁠الدولي ​بولاية كاليفورنيا ⁠بسبب ‌انقطاع ​جزئي ‌في ⁠خدمة الرادار.\n\nموريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية منذ ساعتين آيزنكوت: إسرائيل لن تنسحب من غزة في المستقبل المنظور منذ 3 ساعات",
+     "published": "2026-12-19T06:01:00+03:00",
      "tier": 1
     }
    ],
    "category": "World & Region",
    "analysis": {
     "headline_en": "",
-    "headline_ar": "موريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية",
+    "headline_ar": "إدارة الطيران الاتحادية توقف الإقلاع من مطار لوس أنجليس بسبب عطل في الرادار",
     "confidence": "low",
     "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
     "entities": [],
@@ -1669,18 +1507,18 @@
      "world"
     ],
     "_source": "extractive",
-    "summary_en": "قالت حكومة موريشيوس الجمعة إنها اتفقت مع بريطانيا على «خريطة طريق ذات صدقية» تمهد لاستعادتها أرخبيل تشاغوس الذي يضم قاعدة عسكرية أميركية بريطانية استراتيجية. وقال رئيس وزراء موريشيوس نافين رامغولام أمام الجمعية الوطنية، عقب زيارة أجراها وفد بريطاني لبلاده الأربعاء والخميس، «يمكنني أن أؤكد أن لدى موريشيوس الآن خريطة طريق (...) ذات صدقية للتوصل إلى حل مقبول خلال الشهرين المقبلين». وأوضح أن حكومته ستدرس في مرحلة أولى…",
+    "summary_en": "أعلنت إدارة الطيران الاتحادية ⁠الأميركية ⁠أمس ⁠الجمعة ‌أنها أوقفت إقلاع ‌الطائرات من ​مطار لوس انجليس ⁠الدولي ​بولاية كاليفورنيا ⁠بسبب ‌انقطاع ​جزئي ‌في ⁠خدمة الرادار. موريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية منذ ساعتين آيزنكوت: إسرائيل لن تنسحب من غزة في المستقبل المنظور منذ 3 ساعات",
     "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
     "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
     "watch_next_en": "",
-    "summary_ar": "قالت حكومة موريشيوس الجمعة إنها اتفقت مع بريطانيا على «خريطة طريق ذات صدقية» تمهد لاستعادتها أرخبيل تشاغوس الذي يضم قاعدة عسكرية أميركية بريطانية استراتيجية. وقال رئيس وزراء موريشيوس نافين رامغولام أمام الجمعية الوطنية، عقب زيارة أجراها وفد بريطاني لبلاده الأربعاء والخميس، «يمكنني أن أؤكد أن لدى موريشيوس الآن خريطة طريق (...) ذات صدقية للتوصل إلى حل مقبول خلال الشهرين المقبلين». وأوضح أن حكومته ستدرس في مرحلة أولى…",
+    "summary_ar": "أعلنت إدارة الطيران الاتحادية ⁠الأميركية ⁠أمس ⁠الجمعة ‌أنها أوقفت إقلاع ‌الطائرات من ​مطار لوس انجليس ⁠الدولي ​بولاية كاليفورنيا ⁠بسبب ‌انقطاع ​جزئي ‌في ⁠خدمة الرادار. موريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية منذ ساعتين آيزنكوت: إسرائيل لن تنسحب من غزة في المستقبل المنظور منذ 3 ساعات",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
   },
   {
-   "key": "a9d00fe327f9d794",
+   "key": "a6d644037c884959",
    "score": 5.759,
    "sources": [
     "الرأي"
@@ -1691,19 +1529,19 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "ترامب يتوقع «أحداثا مفاجئة للغاية» في كوبا خلال عامين",
-     "url": "https://www.alraimedia.com/article/10886355/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB%D8%A7-%D9%85%D9%81%D8%A7%D8%AC%D8%A6%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D8%A7%D9%85%D9%8A%D9%86",
+     "title": "نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم",
+     "url": "https://www.alraimedia.com/article/10886345/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%86%D8%B2%D8%A7%D9%84-%D9%81%D9%8A%D9%88%D8%B1%D9%8A-%D9%88%D8%AC%D9%88%D8%B4%D9%88%D8%A7-%D9%8A%D8%AD%D9%82%D9%82-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-120-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%B8%D9%87%D9%88%D8%B1-%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85",
      "section": "latest",
-     "summary": "قال الرئيس الأميركي دونالد ترامب الجمعة، إن «شيئا مفاجئا وإيجابيا للغاية» سيحدث في كوبا خلال العامين المقبلين، في ظل تزايد التكهنات حول احتمال قيام الولايات المتحدة بعمل عسكري في ا...",
-     "body": "قال الرئيس الأميركي دونالد ترامب الجمعة، إن «شيئا مفاجئا وإيجابيا للغاية» سيحدث في كوبا خلال العامين المقبلين، في ظل تزايد التكهنات حول احتمال قيام الولايات المتحدة بعمل عسكري في الجزيرة.\n\nسفير بنما لدى الأمم المتحدة: أعضاء مجلس ⁠الأمن قرروا تعيين أمين عام موقت منذ 57 دقيقة واشنطن تدرج شركة «ميغاسبيد إندونيسيا» في قائمة الكيانات الخاضعة لقيود التصدير منذ ساعة\n\nوأضاف «لا أريد أن استمر في الحديث عن الإطاحة بنظام أو أي أحد آخر في الوقت الراهن، لكن هناك أنظمة ستسقط. لن يكون أمامها خيار سوى السقوط».\n\nوتابع «سترون النتائج بدلا من مجرد الكلام».",
-     "published": "2026-12-19T02:46:00+03:00",
+     "summary": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلا...",
+     "body": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلان الرسمي عن المواجهة في 24 سبتمبر الماضي وحتى ليلة النزال في 12 ديسمبر الجاري، في نجاح إعلامي يعكس حجم الاهتمام العالمي بالمواجهة التي انتظرتها جماهير الملاكمة لأكثر من عقد من الزمن.وحظي النزال، باهتمام جماهيري وإعلامي واسع على المستوى العالمي، إذ حقق أكثر من 72.5 مليار ظهور إعلامي خلال الفترة الممتدة من الإعلان الرسمي عنه وحتى بداية أسبوع النزال، فيما تجاوزت حصيلة أسبوع النزال وحده 24.2 مليار ظهور إعلامي، وسجّلت ليلة النزال وحدها أكثر من 23.6 مليار ظهور إعلامي.\n\nوتجسد هذه الأرقام القيمة الجماهيرية والإعلامية التي تحملها المواجهات الكبرى في عالم الملاكمة، وأهمية تحقيق تطلعات الجماهير في صناعة أحداث رياضية تحظى باهتمام عالمي، خصوصًا أن المواجهة جمعت اثنين من أبرز أبطال الوزن الثقيل في جيلهما، بعد سنوات من المحاولات التي لم تُكلّل بالنجاح لجمعهما في حلبة واحدة.",
+     "published": "2026-12-18T22:59:00+03:00",
      "tier": 1
     }
    ],
-   "category": "World & Region",
+   "category": "Government & Politics",
    "analysis": {
     "headline_en": "",
-    "headline_ar": "ترامب يتوقع «أحداثا مفاجئة للغاية» في كوبا خلال عامين",
+    "headline_ar": "نزال فيوري وجوشوا يحقق أكثر من 120 مليار ظهور إعلامي حول العالم",
     "confidence": "low",
     "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
     "entities": [],
@@ -1711,231 +1549,15 @@
      "latest"
     ],
     "_source": "extractive",
-    "summary_en": "قال الرئيس الأميركي دونالد ترامب الجمعة، إن «شيئا مفاجئا وإيجابيا للغاية» سيحدث في كوبا خلال العامين المقبلين، في ظل تزايد التكهنات حول احتمال قيام الولايات المتحدة بعمل عسكري في الجزيرة. سفير بنما لدى الأمم المتحدة: أعضاء مجلس ⁠الأمن قرروا تعيين أمين عام موقت منذ 57 دقيقة واشنطن تدرج شركة «ميغاسبيد إندونيسيا» في قائمة الكيانات الخاضعة لقيود التصدير منذ ساعة وأضاف «لا أريد أن استمر في الحديث عن الإطاحة بنظام أو أي…",
+    "summary_en": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلان الرسمي عن المواجهة في 24 سبتمبر الماضي وحتى ليلة النزال في 12 ديسمبر الجاري، في نجاح إعلامي يعكس حجم الاهتمام العالمي بالمواجهة التي انتظرتها جماهير الملاكمة لأكثر من عقد من الزمن.وحظي النزال، باهتمام جماهيري وإعلامي واسع على المستوى…",
     "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
     "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
     "watch_next_en": "",
-    "summary_ar": "قال الرئيس الأميركي دونالد ترامب الجمعة، إن «شيئا مفاجئا وإيجابيا للغاية» سيحدث في كوبا خلال العامين المقبلين، في ظل تزايد التكهنات حول احتمال قيام الولايات المتحدة بعمل عسكري في الجزيرة. سفير بنما لدى الأمم المتحدة: أعضاء مجلس ⁠الأمن قرروا تعيين أمين عام موقت منذ 57 دقيقة واشنطن تدرج شركة «ميغاسبيد إندونيسيا» في قائمة الكيانات الخاضعة لقيود التصدير منذ ساعة وأضاف «لا أريد أن استمر في الحديث عن الإطاحة بنظام أو أي…",
+    "summary_ar": "حقق نزال الملاكمة الذي جمع البريطانيين تايسون فيوري وأنتوني جوشوا، وأقيم ضمن نزالات «The Ring»، أكثر من 120.3 مليار ظهور إعلامي حول العالم، وفقًا لتقديرات الرصد الإعلامي منذ الإعلان الرسمي عن المواجهة في 24 سبتمبر الماضي وحتى ليلة النزال في 12 ديسمبر الجاري، في نجاح إعلامي يعكس حجم الاهتمام العالمي بالمواجهة التي انتظرتها جماهير الملاكمة لأكثر من عقد من الزمن.وحظي النزال، باهتمام جماهيري وإعلامي واسع على المستوى…",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
     "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
     "watch_next_ar": ""
    }
-  },
-  {
-   "key": "21ae59ff31e0f901",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الرئيس الإماراتي يوجه بتقديم مساعدات إغاثية عاجلة لقطاع غزة",
-     "url": "https://www.alraimedia.com/article/10886352/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A5%D8%BA%D8%A7%D8%AB%D9%8A%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
-     "section": "latest",
-     "summary": "وجه رئيس دولة الإمارات العربية المتحدة الشيخ محمد بن زايد آل نهيان الجمعة بتقديم مساعدات إغاثية عاجلة بقيمة 37 مليون درهم (نحو 10 ملايين دولار) للشعب الفلسطيني في قطاع غزة من أجل ا...",
-     "body": "",
-     "published": "2026-12-19T02:05:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "ad16c3080a0e4f5f",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "واشنطن تدرج شركة «ميغاسبيد إندونيسيا» في قائمة الكيانات الخاضعة لقيود التصدير",
-     "url": "https://www.alraimedia.com/article/10886353/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AF%D8%B1%D8%AC-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%8A%D8%BA%D8%A7%D8%B3%D8%A8%D9%8A%D8%AF-%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B6%D8%B9%D8%A9-%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1",
-     "section": "latest",
-     "summary": "أدرجت وزارة التجارة الأميركية الجمعة، عشرات الكيانات حول العالم في قائمتها السوداء، ومن بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية والمتورطة في قضية ش...",
-     "body": "",
-     "published": "2026-12-19T01:40:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "d4029897b2748810",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الرئيس اللبناني يرحب بقرار مجلس الأمن تمديد بعض مهمات «يونيفيل» حتى نهاية العام المقبل",
-     "url": "https://www.alraimedia.com/article/10886349/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D8%B1%D8%AD%D8%A8-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A8%D8%B9%D8%B6-%D9%85%D9%87%D9%85%D8%A7%D8%AA-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%AD%D8%AA%D9%89-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
-     "section": "latest",
-     "summary": "رحب الرئيس اللبناني جوزاف عون،الجمعة، بقرار مجلس الأمن الدولي القاضي بإتاحة المجال أمام قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) مواصلة بعض مهامها خلال فترة انسحابها نهاية العا...",
-     "body": "",
-     "published": "2026-12-19T00:35:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "89467830dd6d4236",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "ليل المباركية...سوبر",
-     "url": "https://www.alraimedia.com/article/10886344/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D8%A9%D8%B3%D9%88%D8%A8%D8%B1",
-     "section": "latest",
-     "summary": "غصت أسواق المباركية بجماهير نادي القادسية السعودي التي وصلت وهي تردد الأهازيج وترفع اعلام النادي، في مشهد أضاء ليل المباركية وشوارعها التي طربت مع أمواج القادسية وأشعلت ليلة السوبر...",
-     "body": "",
-     "published": "2026-12-18T22:21:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "4d85509edf8d6a0d",
-   "score": 5.759,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "روسيا: رصدنا تصاعداً في الأنشطة العسكرية لـ «ناتو» قرب حدودنا",
-     "url": "https://www.alraimedia.com/article/10886343/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B1%D8%B5%D8%AF%D9%86%D8%A7-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%84-%D9%86%D8%A7%D8%AA%D9%88-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF%D9%86%D8%A7",
-     "section": "latest",
-     "summary": "قال رئيس هيئة الأركان العامة للقوات المسلحة الروسية فاليري غيراسيموف اليوم الجمعة إن روسيا ترصد تصاعدا في الأنشطة العسكرية لحلف شمال الأطلسي (ناتو) قرب حدودها.وأوضح غيراسيموف في تص...",
-     "body": "",
-     "published": "2026-12-18T21:46:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "6617bdb306d197bd",
-   "score": 5.758,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "آيزنكوت: إسرائيل لن تنسحب من غزة في المستقبل المنظور",
-     "url": "https://www.alraimedia.com/article/10886356/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D9%86-%D8%AA%D9%86%D8%B3%D8%AD%D8%A8-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D8%B1",
-     "section": "latest",
-     "summary": "شدد رئيس حكومة الاحتلال الإسرائيلي غادي آيزنكوت الجمعة على أنه لن يسحب قواته من غزة في المستقبل القريب، معتبرا أن إسرائيل لم تحقق بعد أهدافها المعلنة في القطاع. وتوعد آيزنكوت، وهو...",
-     "body": "",
-     "published": "2026-12-19T02:44:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "08b9bc1f9b70c692",
-   "score": 5.758,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "بريطانيا في طريقها لتسجيل عدد سنوي قياسي من الهجمات السيبرانية",
-     "url": "https://www.alraimedia.com/article/10886350/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87%D8%A7-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B9%D8%AF%D8%AF-%D8%B3%D9%86%D9%88%D9%8A-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
-     "section": "latest",
-     "summary": "تتجه بريطانيا لتسجيل عدد قياسي من الهجمات السيبرانية التي تنطوي على بيانات شخصية في عام 2026، وفق ما ذكرت هيئة الرقابة على البيانات الجمعة، فيما تواجه الشركات حول العالم تصاعدا في...",
-     "body": "",
-     "published": "2026-12-19T00:53:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "331055e5d2d2fc73",
-   "score": 5.757,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "سفير بنما لدى الأمم المتحدة: أعضاء مجلس ⁠الأمن قرروا تعيين أمين عام موقت",
-     "url": "https://www.alraimedia.com/article/10886354/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%81%D9%8A%D8%B1-%D8%A8%D9%86%D9%85%D8%A7-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%82%D8%B1%D8%B1%D9%88%D8%A7-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D9%85%D9%88%D9%82%D8%AA",
-     "section": "latest",
-     "summary": "قال سفير بنما لدى الأمم المتحدة إلوي ألفارو دي ألبا إن أعضاء مجلس ⁠الأمن فشلوا ​في التوصل إلى اتفاق بشأن من سيتم انتخابه أمينا عاما ‌جديدا للأمم المتحدة، وقرروا تعيين أمين عام...",
-     "body": "",
-     "published": "2026-12-19T02:32:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "606959aecb25572c",
-   "score": 5.757,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "ترامب يهدد بسحب القوات الأميركية من كوريا الجنوبية إن لم تدفع سيول المزيد",
-     "url": "https://www.alraimedia.com/article/10886351/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D9%86-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%A5%D9%86-%D9%84%D9%85-%D8%AA%D8%AF%D9%81%D8%B9-%D8%B3%D9%8A%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF",
-     "section": "latest",
-     "summary": "هدد ⁠الرئيس الأميركي دونالد ترامب الجمعة، ​بسحب القوات الأميركية من كوريا الجنوبية ‌ما لم تدفع سيول تكاليف أكبر مقابل وجودها، وتعمل على القضاء على فائضها التجاري مع الولايات ا...",
-     "body": "",
-     "published": "2026-12-19T01:33:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
   },
   {
    "key": "05f8a6f56eaea253",
@@ -1953,7 +1575,7 @@
      "url": "https://www.alraimedia.com/article/10886335/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%8A%D8%AF%D8%B4%D9%86-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF-%D9%84%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1",
      "section": "latest",
      "summary": "دشّن فريق القادسية السعودي استعداداته لمواجهة نظيره الأهلي، في الدور نصف النهائي من بطولة كأس السوبر السعودي، المقرر إقامتها غداً السبت على استاد جابر الدولي. وكان الفريق قد وصل إل...",
-     "body": "",
+     "body": "دشّن فريق القادسية السعودي استعداداته لمواجهة نظيره الأهلي، في الدور نصف النهائي من بطولة كأس السوبر السعودي، المقرر إقامتها غداً السبت على استاد جابر الدولي.\n\nوتحظى البطولة، التي تستضيفها الكويت خلال الفترة من 17 إلى 23 الجاري، بزخم إعلامي لافت وحضور جماهيري كبير مع بدء توافد مشجعي الأندية المتنافسة إلى البلاد لمؤازرة فرقها في هذا الحدث الرياضي الكبير.\n\nوأعرب حارس مرمى فريق القادسية السعودي أحمد الكسار عن سعادته بالتواجد في الكويت، مشيداً بحفاوة الاستقبال وكرم الضيافة ومؤكدا «نحن في الكويت بين اهلنا واخواننا وشكرا للكويت على حسن الضيافة».\n\nوقال الكسار إن مواجهة الأهلي في نصف نهائي كأس السوبر السعودي تمثل تحدياً أمام فريق كبير لديه قوة هجوميةمؤكدا أن وصول الفريق إلى البطولة للمرة الثانية على التوالي جاء ثمرة عمل جماعي وتضافر جهود الإدارة واللاعبين والأجهزة الإدارية والطبية.\n\nوقال أن الفريق لم يحالفه التوفيق في النسخة الماضية لكنه يأمل أن تكون المشاركة الحالية في الكويت مختلفة، وأن ينجح القادسية في الوصول إلى النهائي والتتويج بالبطولة.\n\nوعن احتمالية التدوير بين البطولات، أوضح الكسار أن المدرب يتعامل مع جميع المسابقات بالقدر نفسه من الأهمية، ويعد الفريق لكل مباراة بصورة مستقلة، مؤكداً جاهزيته للمشاركة متى وقع عليه الاختيار، واستعداده الدائم لخدمة الفريق.\n\nوحول مواجهة القوة الهجومية للأهلي، قال إن المنافس يمتلك إمكانات هجومية كبيرة، باعتباره أحد الأندية البارزة في الدوري السعودي، إلا أن التحضيرات الفنية التي وضعها المدرب خلال الأسبوع الجاري ستساعد الفريق على التعامل مع خطورته والظهور بالصورة المطلوبة.\n\nمن جانبه، قال مهاجم الفريق عبدالله السالم إن التحضيرات للمواجهة تسير بصورة جيدة، موضحاً أن المباراة لا تختلف في استعداداتها عن بقية المباريات في الدوري السعودي سوى انها تقام في دولة الكويت.وبين السالم أن القادسية يسير وفق مشروع رياضي طموح، نجح خلال فترة وجيزة في تحقيق خطوات مهمة، من بينها بلوغ نهائي كأس الملك في الموسم الماضي.\n\nوأضاف أن الفريق يتطلع إلى تحقيق بطولة تسعد جماهير النادي ومسؤوليه، مبيناً أن التركيز ينصب حالياً على كأس السوبر، باعتبارها بطولة تتطلب الفوز في مباراتين للوصول إلى اللقب، على أن يتم التفكير في بقية الاستحقاقات لاحقاً.\n\nوأشار إلى أن طموح الفريق لا يقتصر على جماهير القادسية فحسب، بل يتطلع إلى مساندة الجماهير الكويتية والعربية ومختلف الأندية، معرباً عن أمله في حضور جماهيري كبير ومساندة الفريق خلال مشواره في البطولة.",
      "published": "2026-12-18T17:47:00+03:00",
      "tier": 1
     },
@@ -1971,7 +1593,25 @@
     }
    ],
    "category": "Sport",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "القادسية السعودي… يدشن الاستعداد لكأس «السوبر»",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "latest"
+    ],
+    "_source": "extractive",
+    "summary_en": "دشّن فريق القادسية السعودي استعداداته لمواجهة نظيره الأهلي، في الدور نصف النهائي من بطولة كأس السوبر السعودي، المقرر إقامتها غداً السبت على استاد جابر الدولي. وتحظى البطولة، التي تستضيفها الكويت خلال الفترة من 17 إلى 23 الجاري، بزخم إعلامي لافت وحضور جماهيري كبير مع بدء توافد مشجعي الأندية المتنافسة إلى البلاد لمؤازرة فرقها في هذا الحدث الرياضي الكبير. وأعرب حارس مرمى فريق القادسية السعودي أحمد الكسار عن سعادته…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: لاعب القادسية السعودي محمد أبو الشامات: نستحق السوبر.. وهذا هو الوقت المناسب",
+    "watch_next_en": "",
+    "summary_ar": "دشّن فريق القادسية السعودي استعداداته لمواجهة نظيره الأهلي، في الدور نصف النهائي من بطولة كأس السوبر السعودي، المقرر إقامتها غداً السبت على استاد جابر الدولي. وتحظى البطولة، التي تستضيفها الكويت خلال الفترة من 17 إلى 23 الجاري، بزخم إعلامي لافت وحضور جماهيري كبير مع بدء توافد مشجعي الأندية المتنافسة إلى البلاد لمؤازرة فرقها في هذا الحدث الرياضي الكبير. وأعرب حارس مرمى فريق القادسية السعودي أحمد الكسار عن سعادته…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "65a63317f5a0e882",
@@ -1989,7 +1629,7 @@
      "url": "https://www.alraimedia.com/article/10886332/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A8%D9%88%D8%B3%D9%8A%D8%AA%D8%B4-%D8%AC%D8%A7%D9%87%D8%B2%D9%88%D9%86-%D9%84%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D9%88%D9%87%D8%AF%D9%81%D9%86%D8%A7-%D8%A7%D9%84%D8%AD%D9%81%D8%A7%D8%B8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1",
      "section": "latest",
      "summary": "أكد مدرب الأهلي السعودي مارينو بوسيتش جاهزية فريقه لمواجهة القادسية، ضمن منافسات بطولة كأس السوبر السعودي، مشدداً على أهمية المباراة وصعوبتها، باعتبارها مواجهة إقصائية لا تقبل التع...",
-     "body": "",
+     "body": "أكد مدرب الأهلي السعودي مارينو بوسيتش جاهزية فريقه لمواجهة القادسية، ضمن منافسات بطولة كأس السوبر السعودي، مشدداً على أهمية المباراة وصعوبتها، باعتبارها مواجهة إقصائية لا تقبل التعويض.\n\nوقال بوسيتش، خلال المؤتمر الصحفي للبطولة: «مباريات السوبر دائماً ما تكون مميزة، ومباريات خروج المغلوب صعبة، وندرك جيداً قوة القادسية، ونعرف الكثير عنه، ونسعى للدفاع عن لقبنا».\n\nجماهير الأهلي «تشعل الأجواء».. في «المباركية» منذ 19 دقيقة لاعب القادسية السعودي محمد أبو الشامات: نستحق السوبر.. وهذا هو الوقت المناسب منذ 54 دقيقة\n\nوتطرق مدرب الأهلي إلى حصول فريقه على ركلات الجزاء، قائلاً: «نحن نضغط بقوة ونهاجم بلا هوادة، ولذلك نحصل على ركلات الجزاء، وجميع ركلات الجزاء التي حصلنا عليها صحيحة بنسبة 100في المئة ».\n\nوشدد بوسيتش على جاهزية لاعبيه للمواجهة، موضحاً: «نحن جاهزون لمباراة الغد، واعتدنا اللعب تحت الضغط، ونستعد لكل مباراة بشكل جيد، سواء بدنياً أو ذهنياً، ونعمل كعائلة واحدة».\n\nواختتم تصريحاته بالتأكيد على احترامه لجميع الآراء، مشيراً إلى التزام اللاعبين بتنفيذ التعليمات، والدعم الكبير الذي تحظى به المجموعة من الجماهير، وعدم التأثر بالضغوط.\n\nمن جانبه، أكد مدافع الأهلي السعودي ديميرال أهمية المواجهة أمام القادسية، مشدداً على أن هدف الفريق هو تحقيق الفوز ومواصلة مشواره في بطولة كأس السوبر السعودي.",
      "published": "2026-12-18T16:25:00+03:00",
      "tier": 1
     },
@@ -2007,7 +1647,25 @@
     }
    ],
    "category": "Sport",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "مدرب الأهلي السعودي بوسيتش: جاهزون للقادسية.. وهدفنا الحفاظ على السوبر",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "latest"
+    ],
+    "_source": "extractive",
+    "summary_en": "أكد مدرب الأهلي السعودي مارينو بوسيتش جاهزية فريقه لمواجهة القادسية، ضمن منافسات بطولة كأس السوبر السعودي، مشدداً على أهمية المباراة وصعوبتها، باعتبارها مواجهة إقصائية لا تقبل التعويض. وقال بوسيتش، خلال المؤتمر الصحفي للبطولة: «مباريات السوبر دائماً ما تكون مميزة، ومباريات خروج المغلوب صعبة، وندرك جيداً قوة القادسية، ونعرف الكثير عنه، ونسعى للدفاع عن لقبنا». جماهير الأهلي «تشعل الأجواء»..",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: مدرب القادسية السعودي بريندان رودجرز: جاهزون للأهلي وهدفنا نهائي السوبر",
+    "watch_next_en": "",
+    "summary_ar": "أكد مدرب الأهلي السعودي مارينو بوسيتش جاهزية فريقه لمواجهة القادسية، ضمن منافسات بطولة كأس السوبر السعودي، مشدداً على أهمية المباراة وصعوبتها، باعتبارها مواجهة إقصائية لا تقبل التعويض. وقال بوسيتش، خلال المؤتمر الصحفي للبطولة: «مباريات السوبر دائماً ما تكون مميزة، ومباريات خروج المغلوب صعبة، وندرك جيداً قوة القادسية، ونعرف الكثير عنه، ونسعى للدفاع عن لقبنا». جماهير الأهلي «تشعل الأجواء»..",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "ecf0dbb3026a951b",
@@ -2025,61 +1683,31 @@
      "url": "https://www.aljarida.com/article/153873",
      "section": "economy",
      "summary": "قالت مؤسسة جولدمان ساكس اليوم الجمعة إن تكاليف الشحن ستظل مرتفعة على الأرجح لحين انتهاء حرب الشرق الأوسط، وأشارت ⁠في هذا الصدد لعمليات التحميل من ناقلة لأخرى والحصار ⁠المفروض على أ...",
-     "body": "",
+     "body": "قالت مؤسسة جولدمان ساكس اليوم الجمعة إن تكاليف الشحن ستظل مرتفعة على الأرجح لحين انتهاء حرب الشرق الأوسط، وأشارت ⁠في هذا الصدد لعمليات التحميل من ناقلة لأخرى والحصار ⁠المفروض على أسطول ناقلات النفط الإيرانية والمخاطر المستمرة التي تواجه السفن التي تعبر مضيق ‌هرمز.\n\nوتوقعت المؤسسة أن تنخفض تكلفة شحن النفط الخام من ساحل الخليج الأميركي إلى أوروبا خلال عام ​2027، لكنها ستظل أعلى من متوسطها التاريخي، ‌لا سيما في النصف الأول من العام.\n\nوتوقعت أن تتقلص أسعار الشحن تدريجيا في عام 2027 مع تكيف أسطول الناقلات العالمي مع الاضطرابات في الشرق الأوسط ودخول سفن جديدة الخدمة.\n\nو أظهرت بيانات أولية ⁠لتتبع الناقلات أن صادرات النفط من الخليج بلغت في نوفمبر أكثر من 80 بالمئة من ⁠مستويات ما ‌قبل الحرب، بانخفاض طفيف عن أكتوبر.\n\nو تراجعت ​أسعار النفط في ‌التعاملات المبكرة ​اليوم ⁠الجمعة، لكنها ​تتجه نحو تحقيق مكاسب أسبوعية ‌بخمسة في المئة مع تفاقم المخاوف بشأن الإمدادات بعد أن ضربت إيران ما لا يقل عن ثماني ناقلات في أنحاء الشرق الأوسط أمس الخميس، فيما مثّل أكبر عدد من الهجمات ​في يوم واحد منذ اندلاع الحرب في فبراير.",
      "published": "2026-12-18T06:58:00+03:00",
      "tier": 1
     }
    ],
    "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "cb87ed459236c374",
-   "score": 5.459,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "مجلة «ساينس» تتوج الذكاء الاصطناعي في الرياضيات اختراق العام",
-     "url": "https://www.alraimedia.com/article/10886314/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/%D9%85%D8%AC%D9%84%D8%A9-%D8%B3%D8%A7%D9%8A%D9%86%D8%B3-%D8%AA%D8%AA%D9%88%D8%AC-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
-     "section": "economy",
-     "summary": "اختارت مجلة «ساينس» العلمية الخميس الأثر التحويلي للذكاء الاصطناعي على الرياضيات ليكون الاختراق الأبرز عام 2026، مؤكدة أن الذكاء الاصطناعي بلغ تخوم البحث الرياضي. وقالت المجلة «رغم...",
-     "body": "",
-     "published": "2026-12-18T05:41:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "4d340ef1651cbb13",
-   "score": 5.457,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "سعر برميل النفط الكويتي يرتفع إلى 74.15 دولار",
-     "url": "https://www.alraimedia.com/article/10886324/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D8%B3%D8%B9%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-7415-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
-     "section": "economy",
-     "summary": "ارتفع سعر برميل النفط الكويتي 3.60 دولار ليبلغ 74.15 دولار للبرميل في تداولات أمس الخميس، مقابل 70.55 دولار في تداولات أول من أمس، وفقاً للسعر المعلن من مؤسسة البترول الكويتية....",
-     "body": "",
-     "published": "2026-12-18T12:14:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "جولدمان ساكس: تكاليف الشحن ستظل مرتفعة حتى انتهاء الحرب مع إيران",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "economy"
+    ],
+    "_source": "extractive",
+    "summary_en": "قالت مؤسسة جولدمان ساكس اليوم الجمعة إن تكاليف الشحن ستظل مرتفعة على الأرجح لحين انتهاء حرب الشرق الأوسط، وأشارت ⁠في هذا الصدد لعمليات التحميل من ناقلة لأخرى والحصار ⁠المفروض على أسطول ناقلات النفط الإيرانية والمخاطر المستمرة التي تواجه السفن التي تعبر مضيق ‌هرمز. وتوقعت المؤسسة أن تنخفض تكلفة شحن النفط الخام من ساحل الخليج الأميركي إلى أوروبا خلال عام ​2027، لكنها ستظل أعلى من متوسطها التاريخي، ‌لا سيما في النصف…",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
+    "watch_next_en": "",
+    "summary_ar": "قالت مؤسسة جولدمان ساكس اليوم الجمعة إن تكاليف الشحن ستظل مرتفعة على الأرجح لحين انتهاء حرب الشرق الأوسط، وأشارت ⁠في هذا الصدد لعمليات التحميل من ناقلة لأخرى والحصار ⁠المفروض على أسطول ناقلات النفط الإيرانية والمخاطر المستمرة التي تواجه السفن التي تعبر مضيق ‌هرمز. وتوقعت المؤسسة أن تنخفض تكلفة شحن النفط الخام من ساحل الخليج الأميركي إلى أوروبا خلال عام ​2027، لكنها ستظل أعلى من متوسطها التاريخي، ‌لا سيما في النصف…",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "42c91f9012333b66",
@@ -2097,13 +1725,31 @@
      "url": "https://www.alanba.com.kw/1389919",
      "section": "gulf",
      "summary": "",
-     "body": "",
+     "body": "أعلن المتحدث الرسمي باسم التحالف \"تحالف دعم الشرعية في اليمن\" اللواء الركن تركي المالكي عبر حسابه الرسمي على منصة (إكس)، تعرض محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان بالمملكة العربية السعودية لاعتداء من قبل الميليشيات الحوثية الإرهابية.",
      "published": "2026-12-18T21:11:21+00:00",
      "tier": 1
     }
    ],
    "category": "World & Region",
-   "analysis": {}
+   "analysis": {
+    "headline_en": "",
+    "headline_ar": "\"التحالف\": تعرض محطة توزيع أحمال كهربائية في \"جازان\" لاعتداء من قبل الميليشيات الحوثية الإرهابية",
+    "confidence": "low",
+    "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
+    "entities": [],
+    "tags": [
+     "gulf"
+    ],
+    "_source": "extractive",
+    "summary_en": "أعلن المتحدث الرسمي باسم التحالف \"تحالف دعم الشرعية في اليمن\" اللواء الركن تركي المالكي عبر حسابه الرسمي على منصة (إكس)، تعرض محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان بالمملكة العربية السعودية لاعتداء من قبل الميليشيات الحوثية الإرهابية.",
+    "why_it_matters_en": "Analysed without an AI provider. This story was carried by 1 outlet(s): الأنباء.",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. ",
+    "watch_next_en": "",
+    "summary_ar": "أعلن المتحدث الرسمي باسم التحالف \"تحالف دعم الشرعية في اليمن\" اللواء الركن تركي المالكي عبر حسابه الرسمي على منصة (إكس)، تعرض محطة توزيع الأحمال الكهربائية في المضايا بمنطقة جازان بالمملكة العربية السعودية لاعتداء من قبل الميليشيات الحوثية الإرهابية.",
+    "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الأنباء.",
+    "between_the_lines_ar": "غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.",
+    "watch_next_ar": ""
+   }
   },
   {
    "key": "9c9fdd6b933623e7",
@@ -2123,6 +1769,150 @@
      "summary": "",
      "body": "",
      "published": "2026-12-18T21:06:53+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "6221b7de4dee259c",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "إدانة جندي أميركي بالاحتيال الالكتروني لمراهنته على الإطاحة بمادورو في عملية شارك في تنفيذها",
+     "url": "https://www.alraimedia.com/article/10886358/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D8%AC%D9%86%D8%AF%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%86%D8%AA%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D9%85%D8%A7%D8%AF%D9%88%D8%B1%D9%88-%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%87%D8%A7",
+     "section": "world",
+     "summary": "دانت هيئة محلفين الجمعة، جنديا في الجيش الأميركي بتهمة الاحتيال الالكتروني بعد كسبه 400 ألف دولار من المراهنة على الإطاحة بالرئيس الفنزويلي نيكولاس مادورو في عملية عسكرية كان هو أح...",
+     "body": "",
+     "published": "2026-12-19T04:32:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "3b0afcf9d4eb2ab3",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "موريشيوس تكشف عن خطة لاستعادة جزر تضم قاعدة عسكرية أميركية بريطانية",
+     "url": "https://www.alraimedia.com/article/10886357/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%88%D8%B1%D9%8A%D8%B4%D9%8A%D9%88%D8%B3-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AE%D8%B7%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D8%B2%D8%B1-%D8%AA%D8%B6%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9",
+     "section": "world",
+     "summary": "قالت حكومة موريشيوس الجمعة إنها اتفقت مع بريطانيا على «خريطة طريق ذات صدقية» تمهد لاستعادتها أرخبيل تشاغوس الذي يضم قاعدة عسكرية أميركية بريطانية استراتيجية. وفي مايو 2025 وقعت لند...",
+     "body": "",
+     "published": "2026-12-19T04:10:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "a9d00fe327f9d794",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "ترامب يتوقع «أحداثا مفاجئة للغاية» في كوبا خلال عامين",
+     "url": "https://www.alraimedia.com/article/10886355/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB%D8%A7-%D9%85%D9%81%D8%A7%D8%AC%D8%A6%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D8%A7%D9%85%D9%8A%D9%86",
+     "section": "world",
+     "summary": "قال الرئيس الأميركي دونالد ترامب الجمعة، إن «شيئا مفاجئا وإيجابيا للغاية» سيحدث في كوبا خلال العامين المقبلين، في ظل تزايد التكهنات حول احتمال قيام الولايات المتحدة بعمل عسكري في ا...",
+     "body": "",
+     "published": "2026-12-19T02:46:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "21ae59ff31e0f901",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الرئيس الإماراتي يوجه بتقديم مساعدات إغاثية عاجلة لقطاع غزة",
+     "url": "https://www.alraimedia.com/article/10886352/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%8A%D9%88%D8%AC%D9%87-%D8%A8%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA-%D8%A5%D8%BA%D8%A7%D8%AB%D9%8A%D8%A9-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9",
+     "section": "world",
+     "summary": "وجه رئيس دولة الإمارات العربية المتحدة الشيخ محمد بن زايد آل نهيان الجمعة بتقديم مساعدات إغاثية عاجلة بقيمة 37 مليون درهم (نحو 10 ملايين دولار) للشعب الفلسطيني في قطاع غزة من أجل ا...",
+     "body": "",
+     "published": "2026-12-19T02:05:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "ad16c3080a0e4f5f",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "واشنطن تدرج شركة «ميغاسبيد إندونيسيا» في قائمة الكيانات الخاضعة لقيود التصدير",
+     "url": "https://www.alraimedia.com/article/10886353/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AF%D8%B1%D8%AC-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%8A%D8%BA%D8%A7%D8%B3%D8%A8%D9%8A%D8%AF-%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B6%D8%B9%D8%A9-%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1",
+     "section": "world",
+     "summary": "أدرجت وزارة التجارة الأميركية الجمعة، عشرات الكيانات حول العالم في قائمتها السوداء، ومن بينها الفرع الإندونيسي لشركة «ميغاسبيد» التي تقدم خدمات الحوسبة السحابية والمتورطة في قضية ش...",
+     "body": "",
+     "published": "2026-12-19T01:40:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "d4029897b2748810",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الرئيس اللبناني يرحب بقرار مجلس الأمن تمديد بعض مهمات «يونيفيل» حتى نهاية العام المقبل",
+     "url": "https://www.alraimedia.com/article/10886349/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D8%B1%D8%AD%D8%A8-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A8%D8%B9%D8%B6-%D9%85%D9%87%D9%85%D8%A7%D8%AA-%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%AD%D8%AA%D9%89-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
+     "section": "world",
+     "summary": "رحب الرئيس اللبناني جوزاف عون،الجمعة، بقرار مجلس الأمن الدولي القاضي بإتاحة المجال أمام قوة الأمم المتحدة المؤقتة في لبنان (يونيفيل) مواصلة بعض مهامها خلال فترة انسحابها نهاية العا...",
+     "body": "",
+     "published": "2026-12-19T00:35:00+03:00",
      "tier": 1
     }
    ],
@@ -2175,6 +1965,30 @@
     }
    ],
    "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "89467830dd6d4236",
+   "score": 5.159,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "ليل المباركية...سوبر",
+     "url": "https://www.alraimedia.com/article/10886344/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D8%A9%D8%B3%D9%88%D8%A8%D8%B1",
+     "section": "latest",
+     "summary": "غصت أسواق المباركية بجماهير نادي القادسية السعودي التي وصلت وهي تردد الأهازيج وترفع اعلام النادي، في مشهد أضاء ليل المباركية وشوارعها التي طربت مع أمواج القادسية وأشعلت ليلة السوبر...",
+     "body": "",
+     "published": "2026-12-18T22:21:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -2250,79 +2064,7 @@
    "analysis": {}
   },
   {
-   "key": "75863603102b0b76",
-   "score": 5.159,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "India mine blast toll rises to 42 as fears grow for missing workers",
-     "url": "https://kuwaittimes.com/article/55775/world/india-mine-blast-toll-rises-to-42-as-fears-grow-for-missing-workers/",
-     "section": "latest",
-     "summary": "ASANSOL, India: The death toll from a coal mine explosion in India rose to 42 on Friday, authorities said, as rescuers battled toxic gas and heat in their search for more miners tr...",
-     "body": "",
-     "published": "2026-12-18T13:41:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "e5f978f282422448",
-   "score": 5.159,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "England all out for 372 against South Africa in first Test",
-     "url": "https://kuwaittimes.com/article/55774/sports/cricket/england-all-out-for-372-against-south-africa-in-first-test/",
-     "section": "latest",
-     "summary": "JOHANNESBURG: England were bowled out for 372 in their first innings on the second morning of the first Test against South Africa at the Wanderers Stadium on Friday.Number 10 batsm...",
-     "body": "",
-     "published": "2026-12-18T13:31:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "d25f93fae24ded50",
-   "score": 5.158,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "إيران منعت فقط 5% من السفن من عبور «هرمز»",
-     "url": "https://www.aljarida.com/article/153892",
-     "section": "world",
-     "summary": "قالت وكالة عمليات التجارة البحرية البريطانية اليوم الجمعة، إن السفن في مضيق هرمز ما زالت تتعرض لهجمات في ظل الصراع الدائر بين الولايات المتحدة وإيران، مشيرة إلى تسجيل 12 حادثًا في...",
-     "body": "",
-     "published": "2026-12-18T21:39:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "4f0dd88749fd4915",
+   "key": "6617bdb306d197bd",
    "score": 5.158,
    "sources": [
     "الرأي"
@@ -2333,12 +2075,84 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "الرياض تستضيف حفل إعلان الفائزين بجائزة تجربة العميل السعودية في نسختها الرابعة غدًا السبت",
-     "url": "https://www.alraimedia.com/article/10886336/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AD%D9%81%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D8%B3%D8%AE%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
-     "section": "latest",
-     "summary": "تستضيف العاصمة الرياض غدًا السبت، حفل تكريم الفائزين بالنسخة الرابعة من جائزة تجربة العميل السعودية، برعاية استراتيجية من الهيئة العامة للترفيه (GEA)، وذلك في فندق جي دبليو ماريوت...",
+     "title": "آيزنكوت: إسرائيل لن تنسحب من غزة في المستقبل المنظور",
+     "url": "https://www.alraimedia.com/article/10886356/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D9%86-%D8%AA%D9%86%D8%B3%D8%AD%D8%A8-%D9%85%D9%86-%D8%BA%D8%B2%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%88%D8%B1",
+     "section": "world",
+     "summary": "شدد رئيس حكومة الاحتلال الإسرائيلي غادي آيزنكوت الجمعة على أنه لن يسحب قواته من غزة في المستقبل القريب، معتبرا أن إسرائيل لم تحقق بعد أهدافها المعلنة في القطاع. وتوعد آيزنكوت، وهو...",
      "body": "",
-     "published": "2026-12-18T18:43:00+03:00",
+     "published": "2026-12-19T02:44:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "08b9bc1f9b70c692",
+   "score": 5.158,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "بريطانيا في طريقها لتسجيل عدد سنوي قياسي من الهجمات السيبرانية",
+     "url": "https://www.alraimedia.com/article/10886350/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D9%81%D9%8A-%D8%B7%D8%B1%D9%8A%D9%82%D9%87%D8%A7-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B9%D8%AF%D8%AF-%D8%B3%D9%86%D9%88%D9%8A-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9",
+     "section": "world",
+     "summary": "تتجه بريطانيا لتسجيل عدد قياسي من الهجمات السيبرانية التي تنطوي على بيانات شخصية في عام 2026، وفق ما ذكرت هيئة الرقابة على البيانات الجمعة، فيما تواجه الشركات حول العالم تصاعدا في...",
+     "body": "",
+     "published": "2026-12-19T00:53:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "331055e5d2d2fc73",
+   "score": 5.157,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "سفير بنما لدى الأمم المتحدة: أعضاء مجلس ⁠الأمن قرروا تعيين أمين عام موقت",
+     "url": "https://www.alraimedia.com/article/10886354/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%81%D9%8A%D8%B1-%D8%A8%D9%86%D9%85%D8%A7-%D9%84%D8%AF%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%82%D8%B1%D8%B1%D9%88%D8%A7-%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D8%A3%D9%85%D9%8A%D9%86-%D8%B9%D8%A7%D9%85-%D9%85%D9%88%D9%82%D8%AA",
+     "section": "world",
+     "summary": "قال سفير بنما لدى الأمم المتحدة إلوي ألفارو دي ألبا إن أعضاء مجلس ⁠الأمن فشلوا ​في التوصل إلى اتفاق بشأن من سيتم انتخابه أمينا عاما ‌جديدا للأمم المتحدة، وقرروا تعيين أمين عام...",
+     "body": "",
+     "published": "2026-12-19T02:32:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "606959aecb25572c",
+   "score": 5.157,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "ترامب يهدد بسحب القوات الأميركية من كوريا الجنوبية إن لم تدفع سيول المزيد",
+     "url": "https://www.alraimedia.com/article/10886351/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%87%D8%AF%D8%AF-%D8%A8%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%85%D9%86-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%A5%D9%86-%D9%84%D9%85-%D8%AA%D8%AF%D9%81%D8%B9-%D8%B3%D9%8A%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF",
+     "section": "world",
+     "summary": "هدد ⁠الرئيس الأميركي دونالد ترامب الجمعة، ​بسحب القوات الأميركية من كوريا الجنوبية ‌ما لم تدفع سيول تكاليف أكبر مقابل وجودها، وتعمل على القضاء على فائضها التجاري مع الولايات ا...",
+     "body": "",
+     "published": "2026-12-19T01:33:00+03:00",
      "tier": 1
     }
    ],
@@ -2454,6 +2268,30 @@
    "analysis": {}
   },
   {
+   "key": "4d85509edf8d6a0d",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "روسيا: رصدنا تصاعداً في الأنشطة العسكرية لـ «ناتو» قرب حدودنا",
+     "url": "https://www.alraimedia.com/article/10886343/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B1%D8%B5%D8%AF%D9%86%D8%A7-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%84-%D9%86%D8%A7%D8%AA%D9%88-%D9%82%D8%B1%D8%A8-%D8%AD%D8%AF%D9%88%D8%AF%D9%86%D8%A7",
+     "section": "world",
+     "summary": "قال رئيس هيئة الأركان العامة للقوات المسلحة الروسية فاليري غيراسيموف اليوم الجمعة إن روسيا ترصد تصاعدا في الأنشطة العسكرية لحلف شمال الأطلسي (ناتو) قرب حدودها.وأوضح غيراسيموف في تص...",
+     "body": "",
+     "published": "2026-12-18T21:46:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "2b2657ecd47809ca",
    "score": 4.559,
    "sources": [
@@ -2475,6 +2313,54 @@
     }
    ],
    "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "75863603102b0b76",
+   "score": 4.559,
+   "sources": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "India mine blast toll rises to 42 as fears grow for missing workers",
+     "url": "https://kuwaittimes.com/article/55775/world/india-mine-blast-toll-rises-to-42-as-fears-grow-for-missing-workers/",
+     "section": "latest",
+     "summary": "ASANSOL, India: The death toll from a coal mine explosion in India rose to 42 on Friday, authorities said, as rescuers battled toxic gas and heat in their search for more miners tr...",
+     "body": "",
+     "published": "2026-12-18T13:41:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "e5f978f282422448",
+   "score": 4.559,
+   "sources": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "England all out for 372 against South Africa in first Test",
+     "url": "https://kuwaittimes.com/article/55774/sports/cricket/england-all-out-for-372-against-south-africa-in-first-test/",
+     "section": "latest",
+     "summary": "JOHANNESBURG: England were bowled out for 372 in their first innings on the second morning of the first Test against South Africa at the Wanderers Stadium on Friday.Number 10 batsm...",
+     "body": "",
+     "published": "2026-12-18T13:31:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -2766,8 +2652,32 @@
    "analysis": {}
   },
   {
-   "key": "08a93fd712844378",
-   "score": 4.559,
+   "key": "d25f93fae24ded50",
+   "score": 4.558,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "إيران منعت فقط 5% من السفن من عبور «هرمز»",
+     "url": "https://www.aljarida.com/article/153892",
+     "section": "world",
+     "summary": "قالت وكالة عمليات التجارة البحرية البريطانية اليوم الجمعة، إن السفن في مضيق هرمز ما زالت تتعرض لهجمات في ظل الصراع الدائر بين الولايات المتحدة وإيران، مشيرة إلى تسجيل 12 حادثًا في...",
+     "body": "",
+     "published": "2026-12-18T21:39:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "4f0dd88749fd4915",
+   "score": 4.558,
    "sources": [
     "الرأي"
    ],
@@ -2777,132 +2687,12 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "مجلس الأمن يمدد ولاية قوة «أوندوف» بالجولان لمدة 6 أشهر",
-     "url": "https://www.alraimedia.com/article/10886318/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D9%85%D8%AF%D8%AF-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%82%D9%88%D8%A9-%D8%A3%D9%88%D9%86%D8%AF%D9%88%D9%81-%D8%A8%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A7%D9%86-%D9%84%D9%85%D8%AF%D8%A9-6-%D8%A3%D8%B4%D9%87%D8%B1",
-     "section": "latest",
-     "summary": "اعتمد مجلس الأمن الدولي بالإجماع قرارا يقضي بتمديد ولاية قوة الأمم المتحدة لمراقبة فض الاشتباك في الجولان (أوندوف) لمدة ستة أشهر، وذلك بعد يوم من مقتل وإصابة عدد من أفراد قوة حفظ ا...",
+     "title": "الرياض تستضيف حفل إعلان الفائزين بجائزة تجربة العميل السعودية في نسختها الرابعة غدًا السبت",
+     "url": "https://www.alraimedia.com/article/10886336/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AA%D8%B3%D8%AA%D8%B6%D9%8A%D9%81-%D8%AD%D9%81%D9%84-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%B2%D9%8A%D9%86-%D8%A8%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D9%8A-%D9%86%D8%B3%D8%AE%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D8%BA%D8%AF%D8%A7-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
+     "section": "last-page",
+     "summary": "تستضيف العاصمة الرياض غدًا السبت، حفل تكريم الفائزين بالنسخة الرابعة من جائزة تجربة العميل السعودية، برعاية استراتيجية من الهيئة العامة للترفيه (GEA)، وذلك في فندق جي دبليو ماريوت...",
      "body": "",
-     "published": "2026-12-18T06:50:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "0fda852cc410b850",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«العدل» الأميركية: السجن 8 سنوات و4 أشهر لروسي على خلفية هجمات إلكترونية استهدفت قطاع الطاقة",
-     "url": "https://www.alraimedia.com/article/10886316/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-8-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%884-%D8%A3%D8%B4%D9%87%D8%B1-%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9",
-     "section": "latest",
-     "summary": "أعلنت وزارة العدل الأميركية الحكم بالسجن لمدة ثماني سنوات وأربعة أشهر على مواطن روسي أدين بالتآمر مع مجموعة قرصنة إلكترونية مدعومة من الحكومة الروسية لتنفيذ هجمات استهدفت منشآت الن...",
-     "body": "",
-     "published": "2026-12-18T06:50:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Security & Courts",
-   "analysis": {}
-  },
-  {
-   "key": "1132e85c8c73b345",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Eight arrested for turning Kabd livestock pen into counterfeit workshop; Capital campaign yields 1,473 actions",
-     "url": "https://kuwaittimes.com/article/55758/kuwait/eight-arrested-for-turning-kabd-livestock-pen-into-counterfeit-workshop-capital-campaign-yields-1473-actions/",
-     "section": "latest",
-     "summary": "KUWAIT: The General Department of Criminal Investigations, represented by the Capital Governorate Investigations Department's Shamiya office, arrested eight Bangladeshi nationals f...",
-     "body": "",
-     "published": "2026-12-18T06:22:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "cbaf79185eba1b69",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Cold weekend ahead as Kuwait temperatures drop to 6°C",
-     "url": "https://kuwaittimes.com/article/55757/kuwait/cold-weekend-ahead-as-kuwait-temperatures-drop-to-6c/",
-     "section": "latest",
-     "summary": "KUWAIT: Kuwait will see cold to rather cold weather on Friday with some scattered clouds, the Meteorological Department said.Winds will be variable, turning northwesterly at 8-40 k...",
-     "body": "",
-     "published": "2026-12-18T06:17:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "8a8513c35fda01a8",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "قناة بنما تحقق إيرادات قياسية بلغت 3,73 مليارات دولار",
-     "url": "https://www.alraimedia.com/article/10886313/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%82%D9%86%D8%A7%D8%A9-%D8%A8%D9%86%D9%85%D8%A7-%D8%AA%D8%AD%D9%82%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D9%82%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A8%D9%84%D8%BA%D8%AA-373-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
-     "section": "latest",
-     "summary": "حققت قناة بنما إيرادات قياسية خلال العام الماضي، وفق ما أفادت الحكومة أمس، رغم القيود المفروضة على حركة السفن نتيجة الجفاف الناجم عن ظاهرة «إل نينيو» المناخية. وقالت الحكومة الخميس...",
-     "body": "",
-     "published": "2026-12-18T05:42:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
-   "key": "f1dc92c280b169cd",
-   "score": 4.559,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "باشينيان: أرمينيا وتركيا تتفقان على خارطة طريق لإعادة فتح الحدود",
-     "url": "https://www.alraimedia.com/article/10886315/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D8%A7%D8%B4%D9%8A%D9%86%D9%8A%D8%A7%D9%86-%D8%A3%D8%B1%D9%85%D9%8A%D9%86%D9%8A%D8%A7-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%AA%D9%81%D9%82%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D8%AE%D8%A7%D8%B1%D8%B7%D8%A9-%D8%B7%D8%B1%D9%8A%D9%82-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF",
-     "section": "latest",
-     "summary": "أكد رئيس الوزراء الأرميني نيكول باشينيان أن بلاده توصلت إلى اتفاق بشأن خارطة طريق لإعادة فتح حدودها المغلقة منذ فترة طويلة مع تركيا، حسبما أفادت وسائل إعلام محلية. وقال باشينيان خل...",
-     "body": "",
-     "published": "2026-12-18T05:41:00+03:00",
+     "published": "2026-12-18T18:43:00+03:00",
      "tier": 1
     }
    ],
@@ -2982,7 +2772,7 @@
    "analysis": {}
   },
   {
-   "key": "2d2dd31c4316fc7f",
+   "key": "4d340ef1651cbb13",
    "score": 4.557,
    "sources": [
     "الرأي"
@@ -2993,16 +2783,16 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "كشف بيانات 4950 عميلاً بعد اختراق مزود شركة خدمات مالية في أستراليا",
-     "url": "https://www.alraimedia.com/article/10886317/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%83%D8%B4%D9%81-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-4950-%D8%B9%D9%85%D9%8A%D9%84%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%85%D8%B2%D9%88%D8%AF-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7",
+     "title": "سعر برميل النفط الكويتي يرتفع إلى 74.15 دولار",
+     "url": "https://www.alraimedia.com/article/10886324/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D8%B3%D8%B9%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B1%D8%AA%D9%81%D8%B9-%D8%A5%D9%84%D9%89-7415-%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
      "section": "latest",
-     "summary": "​قالت شركة الخدمات المالية الأسترالية (إيه.إم.بي) ⁠اليوم الجمعة إن حادثا أمنيا ​إلكترونيا يتعلق بمزود تكنولوجيا خارجي يدعم عمليات ‌الرهن العقاري التابعة لها أسفر عن «وصول غير...",
+     "summary": "ارتفع سعر برميل النفط الكويتي 3.60 دولار ليبلغ 74.15 دولار للبرميل في تداولات أمس الخميس، مقابل 70.55 دولار في تداولات أول من أمس، وفقاً للسعر المعلن من مؤسسة البترول الكويتية....",
      "body": "",
-     "published": "2026-12-18T08:07:00+03:00",
+     "published": "2026-12-18T12:14:00+03:00",
      "tier": 1
     }
    ],
-   "category": "Government & Politics",
+   "category": "Economy & Business",
    "analysis": {}
   },
   {
@@ -3023,30 +2813,6 @@
      "summary": "بعث حضرة صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح حفظه الله ورعاه ببرقية تهنئة إلى أمير دولة قطر الشيخ تميم بن حمد آل ثاني عبر فيها سموه حفظه الله عن خالص ت...",
      "body": "",
      "published": "2026-12-18T12:11:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "b7a199699fc5ad1e",
-   "score": 4.542,
-   "sources": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
-     "lang": "ar",
-     "title": "بانكسي يكشف سرّ جدارية المنطاد المبتسم في ويلز",
-     "url": "https://www.alanba.com.kw/1389892",
-     "section": "world",
-     "summary": "تحول جدار متجر صغير للهواتف في مدينة نيوبورت الويلزية إلى مقصد لمحبي فن الشارع بعدما أكد الفنان البريطاني الغامض بانكسي أن الجدارية",
-     "body": "",
-     "published": "2026-12-18T10:56:02+00:00",
      "tier": 1
     }
    ],
@@ -3222,23 +2988,71 @@
    "analysis": {}
   },
   {
-   "key": "3afe9fa4720c3f40",
-   "score": 3.957,
+   "key": "08a93fd712844378",
+   "score": 3.959,
    "sources": [
-    "الجريدة"
+    "الرأي"
    ],
    "outlet_count": 1,
    "articles": [
     {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
+     "source_id": "alrai",
+     "source_name": "الرأي",
      "lang": "ar",
-     "title": "إسرائيل: أعمال عنف واعتقال 10 أشخاص خلال احتجاجات ضد الحكومة الجديدة",
-     "url": "https://www.aljarida.com/article/153871",
+     "title": "مجلس الأمن يمدد ولاية قوة «أوندوف» بالجولان لمدة 6 أشهر",
+     "url": "https://www.alraimedia.com/article/10886318/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D9%85%D8%AF%D8%AF-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%82%D9%88%D8%A9-%D8%A3%D9%88%D9%86%D8%AF%D9%88%D9%81-%D8%A8%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A7%D9%86-%D9%84%D9%85%D8%AF%D8%A9-6-%D8%A3%D8%B4%D9%87%D8%B1",
      "section": "world",
-     "summary": "أفادت وسائل إعلام إسرائيلية، يوم الخميس، بأن الاحتجاجات المناهضة للحكومة الجديدة برئاسة جادي آيزنكوت انزلقت مجدداً نحو العنف، ما أسفر عن اعتقال ما لا يقل عن 10 متظاهرين في من...",
+     "summary": "اعتمد مجلس الأمن الدولي بالإجماع قرارا يقضي بتمديد ولاية قوة الأمم المتحدة لمراقبة فض الاشتباك في الجولان (أوندوف) لمدة ستة أشهر، وذلك بعد يوم من مقتل وإصابة عدد من أفراد قوة حفظ ا...",
      "body": "",
-     "published": "2026-12-18T05:35:00+03:00",
+     "published": "2026-12-18T06:50:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "0fda852cc410b850",
+   "score": 3.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«العدل» الأميركية: السجن 8 سنوات و4 أشهر لروسي على خلفية هجمات إلكترونية استهدفت قطاع الطاقة",
+     "url": "https://www.alraimedia.com/article/10886316/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%86-8-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%884-%D8%A3%D8%B4%D9%87%D8%B1-%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D8%B9%D9%84%D9%89-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9",
+     "section": "world",
+     "summary": "أعلنت وزارة العدل الأميركية الحكم بالسجن لمدة ثماني سنوات وأربعة أشهر على مواطن روسي أدين بالتآمر مع مجموعة قرصنة إلكترونية مدعومة من الحكومة الروسية لتنفيذ هجمات استهدفت منشآت الن...",
+     "body": "",
+     "published": "2026-12-18T06:50:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "2d2dd31c4316fc7f",
+   "score": 3.957,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "كشف بيانات 4950 عميلاً بعد اختراق مزود شركة خدمات مالية في أستراليا",
+     "url": "https://www.alraimedia.com/article/10886317/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%83%D8%B4%D9%81-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-4950-%D8%B9%D9%85%D9%8A%D9%84%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%85%D8%B2%D9%88%D8%AF-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7",
+     "section": "world",
+     "summary": "​قالت شركة الخدمات المالية الأسترالية (إيه.إم.بي) ⁠اليوم الجمعة إن حادثا أمنيا ​إلكترونيا يتعلق بمزود تكنولوجيا خارجي يدعم عمليات ‌الرهن العقاري التابعة لها أسفر عن «وصول غير...",
+     "body": "",
+     "published": "2026-12-18T08:07:00+03:00",
      "tier": 1
     }
    ],
@@ -3294,6 +3108,54 @@
    "analysis": {}
   },
   {
+   "key": "b7a199699fc5ad1e",
+   "score": 3.942,
+   "sources": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "بانكسي يكشف سرّ جدارية المنطاد المبتسم في ويلز",
+     "url": "https://www.alanba.com.kw/1389892",
+     "section": "world",
+     "summary": "تحول جدار متجر صغير للهواتف في مدينة نيوبورت الويلزية إلى مقصد لمحبي فن الشارع بعدما أكد الفنان البريطاني الغامض بانكسي أن الجدارية",
+     "body": "",
+     "published": "2026-12-18T10:56:02+00:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "c20d77efb839940f",
+   "score": 3.363,
+   "sources": [
+    "Times Kuwait"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "timeskuwait",
+     "source_name": "Times Kuwait",
+     "lang": "en",
+     "title": "Temperatures expected to drop to 2°C as Kuwait braces for colder weather",
+     "url": "https://timeskuwait.com/temperatures-expected-to-drop-to-2c-as-kuwait-braces-for-colder-weather/",
+     "section": "latest",
+     "summary": "Kuwait is expected to experience cold weather, with temperatures dropping further from Saturday dawn, accompanied by active winds and chances of frost formation in some desert and agricultural areas, the Kuwait Meteorological Department announced on Friday. Speaking to Kuwait News Agency (KUNA), Acting Director of the Meteorological Department Dherar Al-Ali said weather maps and numerical …\n\nThe post Temperatures expected to drop to 2°C as Kuwait braces for colder weather appeared first on Times Kuwait.",
+     "body": "",
+     "published": "2026-12-18T20:28:18+00:00",
+     "tier": 2
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {}
+  },
+  {
    "key": "bbb4b5656bc027b8",
    "score": 3.355,
    "sources": [
@@ -3339,6 +3201,102 @@
     }
    ],
    "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "6330dea8a85b2ed8",
+   "score": 2.163,
+   "sources": [
+    "Times Kuwait"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "timeskuwait",
+     "source_name": "Times Kuwait",
+     "lang": "en",
+     "title": "Beware of WAMD transfer scams: Never forward mistakenly received funds to another account",
+     "url": "https://timeskuwait.com/beware-of-wamd-transfer-scams-never-forward-mistakenly-received-funds-to-another-account/",
+     "section": "latest",
+     "summary": "The Central Bank of Kuwait (CBK) has warned the public against fraudulent money transfers through the WAMD instant payment service, urging users to remain vigilant against suspicious transactions. The bank cautioned that fraudsters may transfer money to unsuspecting individuals, claim it was sent by mistake and subsequently request that the amount be transferred to another …\n\nThe post Beware of WAMD transfer scams: Never forward mistakenly received funds to another account appeared first on Times Kuwait.",
+     "body": "",
+     "published": "2026-12-18T08:47:15+00:00",
+     "tier": 2
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "0af182ff0e52b747",
+   "score": 2.157,
+   "sources": [
+    "Times Kuwait"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "timeskuwait",
+     "source_name": "Times Kuwait",
+     "lang": "en",
+     "title": "No Plates, Hidden Chassis Number and a Failed Escape; Car Crushed, Driver Jailed",
+     "url": "https://timeskuwait.com/no-plates-hidden-chassis-number-and-a-failed-escape-car-crushed-driver-jailed/",
+     "section": "latest",
+     "summary": "Kuwait’s Ministry of Interior announced the arrest of a motorist for reckless and dangerous driving on Wafra Road, as part of ongoing efforts to enhance road safety and apprehend traffic law violators. The General Traffic Department, represented by the Highways Department, apprehended the driver after a security patrol spotted him engaging in reckless driving. When …\n\nThe post No Plates, Hidden Chassis Number and a Failed Escape; Car Crushed, Driver Jailed appeared first on Times Kuwait.",
+     "body": "",
+     "published": "2026-12-18T08:09:40+00:00",
+     "tier": 2
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "24f1748a22f27a69",
+   "score": 2.153,
+   "sources": [
+    "Times Kuwait"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "timeskuwait",
+     "source_name": "Times Kuwait",
+     "lang": "en",
+     "title": "Kuwait and Morocco sign MoU to regulate private sector employment",
+     "url": "https://timeskuwait.com/kuwait-and-morocco-sign-mou-to-regulate-private-sector-employment/",
+     "section": "latest",
+     "summary": "Kuwait and Morocco have signed a memorandum of understanding (MoU) to regulate the employment of workers in the private sector, marking a further step towards strengthening bilateral cooperation in labour and manpower affairs. The agreement was signed during the 10th session of the Kuwaiti-Moroccan Joint Higher Committee, held in Rabat on Tuesday and Wednesday, the …\n\nThe post Kuwait and Morocco sign MoU to regulate private sector employment appeared first on Times Kuwait.",
+     "body": "",
+     "published": "2026-12-18T07:33:32+00:00",
+     "tier": 2
+    }
+   ],
+   "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "215a3ec0ed9e8fc8",
+   "score": 2.151,
+   "sources": [
+    "Times Kuwait"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "timeskuwait",
+     "source_name": "Times Kuwait",
+     "lang": "en",
+     "title": "Kuwait opens additional lanes at Nuwaiseeb border crossing for Saudi Super Cup",
+     "url": "https://timeskuwait.com/kuwait-opens-additional-lanes-at-nuwaiseeb-border-crossing-for-saudi-super-cup/",
+     "section": "latest",
+     "summary": "Kuwait’s Ministry of Interior (MoI) announced the opening of additional lanes at the Nuwaiseeb border crossing in connection with the Saudi Super Cup, aimed at facilitating cross-border travel and ensuring the smooth flow of traffic. The ministry said the total number of operational lanes has been increased to 48, with 24 designated for entry and …\n\nThe post Kuwait opens additional lanes at Nuwaiseeb border crossing for Saudi Super Cup appeared first on Times Kuwait.",
+     "body": "",
+     "published": "2026-12-18T10:21:18+00:00",
+     "tier": 2
+    }
+   ],
+   "category": "Sport",
    "analysis": {}
   }
  ]
