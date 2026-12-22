@@ -1,23 +1,23 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T08:55:30.527947+03:00",
+ "generated_at": "2026-12-22T09:56:26.727694+03:00",
  "window_hours": 26,
  "provider": "cerebras",
  "stats": {
-  "total_articles": 316,
+  "total_articles": 322,
   "outlets_reporting": 5,
-  "total_stories": 255,
+  "total_stories": 258,
   "major_stories": 14,
   "analysed_stories": 28,
-  "window_start": "2026-12-21T06:55:30.527947+03:00",
-  "window_end": "2026-12-22T08:55:30.527947+03:00",
+  "window_start": "2026-12-21T07:56:26.727694+03:00",
+  "window_end": "2026-12-22T09:56:26.727694+03:00",
   "major_threshold": 3,
   "categories": {
-   "Society & Services": 29,
-   "Economy & Business": 52,
-   "Government & Politics": 72,
+   "Society & Services": 28,
+   "Economy & Business": 51,
+   "Government & Politics": 68,
    "Sport": 20,
-   "World & Region": 53,
+   "World & Region": 62,
    "Security & Courts": 9,
    "Opinion & Analysis": 19,
    "Culture & Entertainment": 1
@@ -434,7 +434,7 @@
   },
   {
    "key": "fe0d7dff1545908e",
-   "score": 21.429,
+   "score": 20.919,
    "sources": [
     "Kuwait Times",
     "الرأي",
@@ -458,10 +458,10 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "الجامعة العربية المفتوحة تحتفي بتخريج 433 طالباً وطالبة",
-     "url": "https://www.alraimedia.com/article/10886651/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-433-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A9",
-     "section": "local",
-     "summary": "احتفلت الجامعة العربية المفتوحة بتخريج 433 طالباً وطالبة من الدفعات العشرين والحادية والعشرين والثانية والعشرين، برعاية وحضور رئيس مجلس أمناء الجامعة صاحب السمو الملكي الأمير عبدال...",
+     "title": "«CODED» تحتفي بتخريج 393 طالباً وطالبة من «UNICODE»",
+     "url": "https://www.alraimedia.com/article/10886659/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/coded-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-393-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D9%85%D9%86-unicode",
+     "section": "economy",
+     "summary": "اختتمت أكاديمية «CODED» النسخة السادسة من برنامج «UNICODE» بحفل تخريج 393 طالباً وطالبة أتموا متطلبات البرنامج التدريبي، الذي امتد على مدار 4 أشهر خلال الفترة من سبتمبر إلى ديسمبر...",
      "body": "",
      "published": "2026-12-21T22:00:00+03:00",
      "tier": 1
@@ -470,10 +470,10 @@
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "«CODED» تحتفي بتخريج 393 طالباً وطالبة من «UNICODE»",
-     "url": "https://www.alraimedia.com/article/10886659/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/coded-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-393-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D9%85%D9%86-unicode",
-     "section": "economy",
-     "summary": "اختتمت أكاديمية «CODED» النسخة السادسة من برنامج «UNICODE» بحفل تخريج 393 طالباً وطالبة أتموا متطلبات البرنامج التدريبي، الذي امتد على مدار 4 أشهر خلال الفترة من سبتمبر إلى ديسمبر...",
+     "title": "الجامعة العربية المفتوحة تحتفي بتخريج 433 طالباً وطالبة",
+     "url": "https://www.alraimedia.com/article/10886651/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D8%AA%D9%81%D9%8A-%D8%A8%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-433-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%88%D8%B7%D8%A7%D9%84%D8%A8%D8%A9",
+     "section": "local",
+     "summary": "احتفلت الجامعة العربية المفتوحة بتخريج 433 طالباً وطالبة من الدفعات العشرين والحادية والعشرين والثانية والعشرين، برعاية وحضور رئيس مجلس أمناء الجامعة صاحب السمو الملكي الأمير عبدال...",
      "body": "",
      "published": "2026-12-21T22:00:00+03:00",
      "tier": 1
@@ -512,13 +512,13 @@
     "entities": [],
     "tags": [
      "business",
-     "local",
-     "economy"
+     "economy",
+     "local"
     ],
     "_source": "extractive",
     "summary_en": "KUWAIT: CODED Academy concluded the sixth edition of its UNICODE program with a ceremony celebrating the graduation of 393 students who completed the four-month training program, which ran from September to December 2026. The program was sponsored and hosted by Boursa Kuwait, with Kuwait Financial Centre (Markaz) and Boubyan Bank as co-sponsors. The graduation ceremony was held at the Nasser Al-Kharafi / Jassim…",
     "why_it_matters_en": "Analysed without an AI provider. This story was carried by 3 outlet(s): Kuwait Times, الرأي, الجريدة.",
-    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: الجامعة العربية المفتوحة تحتفي بتخريج 433 طالباً وطالبة; «CODED» تحتفي بتخريج 393 طالباً وطالبة من «UNICODE»; «الجامعة المفتوحة» تحتفي بتخريج 433 طالباً وطالبة; «CODED» تحتفي بخريجي النسخة السادسة من «UNICODE»",
+    "between_the_lines_en": "Not available — no AI provider is configured for this run. Outlets carrying it: «CODED» تحتفي بتخريج 393 طالباً وطالبة من «UNICODE»; الجامعة العربية المفتوحة تحتفي بتخريج 433 طالباً وطالبة; «الجامعة المفتوحة» تحتفي بتخريج 433 طالباً وطالبة; «CODED» تحتفي بخريجي النسخة السادسة من «UNICODE»",
     "watch_next_en": "",
     "summary_ar": "",
     "why_it_matters_ar": "تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: Kuwait Times, الرأي, الجريدة.",
@@ -1162,7 +1162,7 @@
   },
   {
    "key": "add3577d5b3f064f",
-   "score": 16.259,
+   "score": 17.759,
    "sources": [
     "الجريدة",
     "الرأي",
@@ -1176,7 +1176,7 @@
      "lang": "ar",
      "title": "قرار بفقدان الجنسية الكويتية من 52 شخصاً",
      "url": "https://www.aljarida.com/article/154114",
-     "section": "latest",
+     "section": "local",
      "summary": "نشرت جريدة «الكويت اليوم» قرار اللجنة العليا لتحقيق الجنسية الكويتية رقم (24/121) لسنة 2026، بشأن فقدان الجنسية الكويتية من 52 شخصاً، وذلك استناداً إلى المادة (11) من ق...",
      "body": "",
      "published": "2026-12-21T10:54:00+03:00",
@@ -1215,8 +1215,8 @@
     "confidence_reason": "Extractive mode — no model was used, so no subtext is inferred.",
     "entities": [],
     "tags": [
-     "latest",
-     "local"
+     "local",
+     "latest"
     ],
     "_source": "extractive",
     "summary_en": "صدر قرار من اللجنة العليا لتحقيق الجنسية الكويتية بفقدان الجنسية الكويتية من 52 شخصاً. واستند القرار، الذي نشرته الجريدة الرسمية «الكويت اليوم» اليوم الاثنين، إلى المادة 11 من المرسوم الأميري رقم 15 لسنة 1959، التي تنص على أن «يفقد الكويتي الجنسية إذا تجنس مختاراً بجنسية أجنبية».",
@@ -2035,36 +2035,110 @@
    }
   },
   {
-   "key": "b3605c1279879a81",
-   "score": 9.859,
+   "key": "0b46efce0c1f1ad1",
+   "score": 12.459,
    "sources": [
-    "الأنباء",
-    "الرأي"
+    "الرأي",
+    "الجريدة"
    ],
    "outlet_count": 2,
    "articles": [
     {
-     "source_id": "alanba",
-     "source_name": "الأنباء",
+     "source_id": "alrai",
+     "source_name": "الرأي",
      "lang": "ar",
-     "title": "شرطة الشارقة تعلن وفاة 12 شخصاً وإصابة 31 آخرين إثر تصادم شاحنة وحافلة في شارع «الإمارات»",
-     "url": "https://www.alanba.com.kw/1390304",
-     "section": "gulf",
-     "summary": "أعلنت شرطة الشارقة اليوم الاثنين وفاة 12 شخصا وإصابة 31 آخرين إثر تصادم شاحنة محملة وحافلة على شارع «الإمارات» باتجاه دبي",
+     "title": "«المركزي» الأوروبي: احتفظوا ببعض الكاش في منازلكم",
+     "url": "https://www.alraimedia.com/article/10886704/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D8%A7%D8%AD%D8%AA%D9%81%D8%B8%D9%88%D8%A7-%D8%A8%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D9%83%D8%A7%D8%B4-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B2%D9%84%D9%83%D9%85",
+     "section": "world",
+     "summary": "قالت المشرفة في البنك المركزي الأوروبي أنيلي تومينين إن على مواطني منطقة اليورو الاحتفاظ ببعض السيولة النقدية في منازلهم تحسبا لتعرض بنوكهم لموجة متصاعدة من الهجمات الإلكترونية الم...",
      "body": "",
-     "published": "2026-12-21T12:21:28+00:00",
+     "published": "2026-12-22T07:45:00+03:00",
      "tier": 1
     },
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "«المركزي الأوروبي»: احتفظوا ببعض النقود في المنازل تحسباً لتعطل الأنظمة المصرفية",
+     "url": "https://www.aljarida.com/article/154142",
+     "section": "economy",
+     "summary": "قالت أنيلي تومينين، المشرفة في البنك المركزي ⁠الأوروبي، في مقابلة نشرت اليوم الاثنين، ⁠إن على مواطني منطقة اليورو الاحتفاظ ‌ببعض السيولة النقدية في ​منازلهم تحسبا لتعرض بنوكهم...",
+     "body": "",
+     "published": "2026-12-21T17:41:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "e59d0adc79eeb1f9",
+   "score": 10.159,
+   "sources": [
+    "الرأي",
+    "الجريدة"
+   ],
+   "outlet_count": 2,
+   "articles": [
     {
      "source_id": "alrai",
      "source_name": "الرأي",
      "lang": "ar",
-     "title": "الإمارات : وفاة 12 شخصاً وإصابة 31 آخرين بحادث تصادم في الشارقة",
-     "url": "https://www.alraimedia.com/article/10886617/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%81%D8%A7%D8%A9-12-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-31-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%A8%D8%AD%D8%A7%D8%AF%D8%AB-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9",
-     "section": "last-page",
-     "summary": "أعلنت شرطة الشارقة، اليوم الاثنين، وفاة 12 شخصاً وإصابة 31 آخرين إثر تصادم شاحنة محملة وحافلة على شارع (الإمارات) باتجاه دبي.وذكرت الشرطة في بيان نشرته عبر منصة التواصل الاجتماعي (...",
+     "title": "ترامب: إيران في حالة يأس.. لكنّ «الديمقراطيين» منحوها «شهادة أمل» عبر عرقلة قانون الدفاع",
+     "url": "https://www.alraimedia.com/article/10886699/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%AD%D8%A7%D9%84%D8%A9-%D9%8A%D8%A3%D8%B3-%D9%84%D9%83%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D9%85%D9%86%D8%AD%D9%88%D9%87%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D9%84-%D8%B9%D8%A8%D8%B1-%D8%B9%D8%B1%D9%82%D9%84%D8%A9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9",
+     "section": "world",
+     "summary": "اتهم الرئيس الأميركي دونالد ترامب الديمقراطيين بمساعدة إيران بعدما فشل الكونغرس المنتهية ولايته في تمرير مشروع قانون سنوي للسياسة الدفاعية، في سابقة منذ أكثر من ستة عقود. وستنتقل ه...",
      "body": "",
-     "published": "2026-12-21T15:05:00+03:00",
+     "published": "2026-12-22T03:45:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "ترامب يتهم الديمقراطيين بمساعدة إيران بعد فشل تمرير قانون الدفاع",
+     "url": "https://www.aljarida.com/article/154216",
+     "section": "world",
+     "summary": "اتهم الرئيس الأميركي دونالد ترامب الديمقراطيين الاثنين بمساعدة إيران بعدما فشل الكونغرس المنتهية ولايته في تمرير مشروع قانون سنوي للسياسة الدفاعية، في سابقة منذ أكثر من ستة عقود.وس...",
+     "body": "",
+     "published": "2026-12-22T03:07:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "77dbc0817e146395",
+   "score": 10.159,
+   "sources": [
+    "الرأي",
+    "الجريدة"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "مجلس الأمن يختار كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة",
+     "url": "https://www.alraimedia.com/article/10886695/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D8%A3%D9%85%D9%8A%D9%86%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
+     "section": "world",
+     "summary": "صوّت مجلس الأمن الدولي على تعيين كاثرين بولارد، المسؤولة الرفيعة المستوى في الأمم المتحدة، لتتولى مهام قيادة المنظمة بشكل مؤقت، بعدما عجز المجلس عن اختيار خلف للأمين العام المنتهية...",
+     "body": "",
+     "published": "2026-12-22T01:12:00+03:00",
+     "tier": 1
+    },
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "مجلس الأمن الدولي يوصي بتعيين كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة",
+     "url": "https://www.aljarida.com/article/154212",
+     "section": "world",
+     "summary": "أوصى مجلس الأمن الدولي، اليوم (الاثنين)، بتعيين كاثرين بولارد، وكيلة الأمين العام للأمم المتحدة، لتولي منصب الأمينة العامة المؤقتة للأمم المتحدة، عقب فشله في التوصل إلى توافق بشأن...",
+     "body": "",
+     "published": "2026-12-22T00:30:00+03:00",
      "tier": 1
     }
    ],
@@ -2176,6 +2250,43 @@
      "summary": "وافق مجلس النواب في شرق ليبيا على تعيين صدام حفتر قائدا لـ«الجيش الوطني» خلفا لوالده المشير خليفة حفتر، بحسب ما أفاد مصدر رسمي ليبي وكالة فرانس برس الاثنين، من دون ذكر...",
      "body": "",
      "published": "2026-12-21T14:55:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "b3605c1279879a81",
+   "score": 9.259,
+   "sources": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "articles": [
+    {
+     "source_id": "alanba",
+     "source_name": "الأنباء",
+     "lang": "ar",
+     "title": "شرطة الشارقة تعلن وفاة 12 شخصاً وإصابة 31 آخرين إثر تصادم شاحنة وحافلة في شارع «الإمارات»",
+     "url": "https://www.alanba.com.kw/1390304",
+     "section": "gulf",
+     "summary": "أعلنت شرطة الشارقة اليوم الاثنين وفاة 12 شخصا وإصابة 31 آخرين إثر تصادم شاحنة محملة وحافلة على شارع «الإمارات» باتجاه دبي",
+     "body": "",
+     "published": "2026-12-21T12:21:28+00:00",
+     "tier": 1
+    },
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الإمارات : وفاة 12 شخصاً وإصابة 31 آخرين بحادث تصادم في الشارقة",
+     "url": "https://www.alraimedia.com/article/10886617/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%81%D8%A7%D8%A9-12-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-31-%D8%A2%D8%AE%D8%B1%D9%8A%D9%86-%D8%A8%D8%AD%D8%A7%D8%AF%D8%AB-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9",
+     "section": "last-page",
+     "summary": "أعلنت شرطة الشارقة، اليوم الاثنين، وفاة 12 شخصاً وإصابة 31 آخرين إثر تصادم شاحنة محملة وحافلة على شارع (الإمارات) باتجاه دبي.وذكرت الشرطة في بيان نشرته عبر منصة التواصل الاجتماعي (...",
+     "body": "",
+     "published": "2026-12-21T15:05:00+03:00",
      "tier": 1
     }
    ],
@@ -2356,7 +2467,7 @@
   },
   {
    "key": "9b0fb6e552c493c3",
-   "score": 7.459,
+   "score": 6.659,
    "sources": [
     "الجريدة"
    ],
@@ -3027,54 +3138,6 @@
    "analysis": {}
   },
   {
-   "key": "741d16fc58a89c7f",
-   "score": 6.659,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "سمو رئيس الوزراء يستقبل وزير المالية البحريني بمناسبة زيارته إلى الكويت",
-     "url": "https://www.aljarida.com/article/154132",
-     "section": "local",
-     "summary": "استقبل سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء في قصر بيان اليوم، وزير المالية والاقتصاد الوطني في مملكة البحرين الشيخ سلمان بن خليفة آل خليفة والوفد المرافق، وذلك ب...",
-     "body": "",
-     "published": "2026-12-21T15:37:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "3aa3c96a52cb0078",
-   "score": 6.659,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "الحمد والخالدي يتفقدان لجان الامتحانات في الجهراء والعاصمة ويتابعان جاهزية المدارس",
-     "url": "https://www.alraimedia.com/article/10886618/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D9%85%D8%AF-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%AF%D9%8A-%D9%8A%D8%AA%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D9%88%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
-     "section": "local",
-     "summary": "تفقد وكيل وزارة التربية المساعد للشؤون التعليمية حمد الحمد لجان الامتحانات في عدد من مدارس منطقة الجهراء التعليمية، شملت مدرسة بشيرة بنت النعمان الابتدائية للبنات ومدرسة الواحة الا...",
-     "body": "",
-     "published": "2026-12-21T15:22:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
    "key": "a7f15ed27ff980c9",
    "score": 6.658,
    "sources": [
@@ -3512,30 +3575,6 @@
      "summary": "",
      "body": "",
      "published": "2026-12-21T19:02:04+00:00",
-     "tier": 1
-    }
-   ],
-   "category": "Society & Services",
-   "analysis": {}
-  },
-  {
-   "key": "b79f2522c5da1eaa",
-   "score": 6.558,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "إسبانيا تصدر عفوا عن سائق قطار دين لدوره في حادث مميت عام 2013",
-     "url": "https://www.alraimedia.com/article/10886702/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%B9%D9%81%D9%88%D8%A7-%D8%B9%D9%86-%D8%B3%D8%A7%D8%A6%D9%82-%D9%82%D8%B7%D8%A7%D8%B1-%D8%AF%D9%8A%D9%86-%D9%84%D8%AF%D9%88%D8%B1%D9%87-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D9%85%D9%8A%D8%AA-%D8%B9%D8%A7%D9%85-2013",
-     "section": "latest",
-     "summary": "منحت حكومة تصريف الأعمال الإسبانية عفوا لسائق قطار دين لدوره في حادث خروج قطار فائق السرعة عن مساره عام 2013 يُعد من بين أسوأ كوارث السكك الحديد في أوروبا خلال هذا القرن، ما يجنبه...",
-     "body": "",
-     "published": "2026-12-22T05:39:00+03:00",
      "tier": 1
     }
    ],
@@ -4071,6 +4110,54 @@
    "analysis": {}
   },
   {
+   "key": "741d16fc58a89c7f",
+   "score": 6.059,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "سمو رئيس الوزراء يستقبل وزير المالية البحريني بمناسبة زيارته إلى الكويت",
+     "url": "https://www.aljarida.com/article/154132",
+     "section": "local",
+     "summary": "استقبل سمو الشيخ أحمد عبدالله الأحمد الصباح رئيس مجلس الوزراء في قصر بيان اليوم، وزير المالية والاقتصاد الوطني في مملكة البحرين الشيخ سلمان بن خليفة آل خليفة والوفد المرافق، وذلك ب...",
+     "body": "",
+     "published": "2026-12-21T15:37:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "3aa3c96a52cb0078",
+   "score": 6.059,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الحمد والخالدي يتفقدان لجان الامتحانات في الجهراء والعاصمة ويتابعان جاهزية المدارس",
+     "url": "https://www.alraimedia.com/article/10886618/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D9%85%D8%AF-%D9%88%D8%A7%D9%84%D8%AE%D8%A7%D9%84%D8%AF%D9%8A-%D9%8A%D8%AA%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D9%84%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D9%88%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3",
+     "section": "local",
+     "summary": "تفقد وكيل وزارة التربية المساعد للشؤون التعليمية حمد الحمد لجان الامتحانات في عدد من مدارس منطقة الجهراء التعليمية، شملت مدرسة بشيرة بنت النعمان الابتدائية للبنات ومدرسة الواحة الا...",
+     "body": "",
+     "published": "2026-12-21T15:22:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Society & Services",
+   "analysis": {}
+  },
+  {
    "key": "ecc8c408a9c49e7b",
    "score": 6.059,
    "sources": [
@@ -4239,30 +4326,6 @@
    "analysis": {}
   },
   {
-   "key": "b36218d30d490978",
-   "score": 6.057,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "«المركزي الأوروبي»: احتفظوا ببعض النقود في المنازل تحسباً لتعطل الأنظمة المصرفية",
-     "url": "https://www.aljarida.com/article/154142",
-     "section": "economy",
-     "summary": "قالت أنيلي تومينين، المشرفة في البنك المركزي ⁠الأوروبي، في مقابلة نشرت اليوم الاثنين، ⁠إن على مواطني منطقة اليورو الاحتفاظ ‌ببعض السيولة النقدية في ​منازلهم تحسبا لتعرض بنوكهم...",
-     "body": "",
-     "published": "2026-12-21T17:41:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
    "key": "d7d2bac2bdde7d54",
    "score": 6.057,
    "sources": [
@@ -4308,6 +4371,102 @@
     }
    ],
    "category": "Economy & Business",
+   "analysis": {}
+  },
+  {
+   "key": "45ca229ef75eac2a",
+   "score": 5.959,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الاستخبارات الروسية: حصلنا على أدلة بشأن استعدادات أوروبا لصراع شامل",
+     "url": "https://www.alraimedia.com/article/10886706/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%AD%D8%B5%D9%84%D9%86%D8%A7-%D8%B9%D9%84%D9%89-%D8%A3%D8%AF%D9%84%D8%A9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%84%D8%B5%D8%B1%D8%A7%D8%B9-%D8%B4%D8%A7%D9%85%D9%84",
+     "section": "world",
+     "summary": "قال مدير جهاز الاستخبارات الخارجية الروسي سيرغي ناريشكين، الاثنين، إن روسيا حصلت على كميات كبيرة من المعلومات بشأن استعدادات أوروبا لصراع شامل مع روسيا. وأفاد ناريشكين بأن المعلوما...",
+     "body": "",
+     "published": "2026-12-22T09:01:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "38eb020c366e2712",
+   "score": 5.959,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "أميركا توافق على صفقة دفاعية للسعودية بقيمة 12 مليار دولار",
+     "url": "https://www.aljarida.com/article/154221",
+     "section": "world",
+     "summary": "أعلنت وزارة الخارجية الأميركية الاثنين الموافقة على صفقة محتملة لبيع معدات دفاعية وتكنولوجيا أقمار اصطناعية للسعودية بقيمة 12 مليار دولار.وذكر مسؤولون أميركيون في بيان أن الرياض &l...",
+     "body": "",
+     "published": "2026-12-22T08:27:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "df640c54a45095d9",
+   "score": 5.959,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "واشنطن بوست: بيع المقر التاريخي للصليب الأحمر في أميركا لمؤسسة ترامب",
+     "url": "https://www.aljarida.com/article/154219",
+     "section": "world",
+     "summary": "توصّلت الحكومة الأميركية إلى اتفاق لبيع الموقع الذي يضم المقر التاريخي للصليب الأحمر الأميركي في واشنطن لصالح المؤسسة المعنية بإنشاء المكتبة الرئاسية لدونالد ترامب، وفق ما ذكرت صحي...",
+     "body": "",
+     "published": "2026-12-22T06:33:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "b946800a6cd4411d",
+   "score": 5.952,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "الجيش الإسرائيلي: إطلاق صاروخ اعتراضي باتجاه هدف خاطئ",
+     "url": "https://www.alraimedia.com/article/10886705/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%87%D8%AF%D9%81-%D8%AE%D8%A7%D8%B7%D8%A6",
+     "section": "world",
+     "summary": "أعلن جيش الاحتلال الإسرائيلي إطلاق صاروخ اعتراضي باتجاه هدف خاطئ. وقبل ذلك أفادت تقارير عسكرية إسرائيلية أفادت عن دوي صفارات الإنذار في الشمال قرب الحدود اللبنانية.",
+     "body": "",
+     "published": "2026-12-22T08:17:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -4527,30 +4686,6 @@
    "analysis": {}
   },
   {
-   "key": "e1f6e7a59571bde4",
-   "score": 5.458,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Asian stocks start week on front foot to extend rebound",
-     "url": "https://kuwaittimes.com/article/55911/business/asian-stocks-start-week-on-front-foot-to-extend-rebound/",
-     "section": "business",
-     "summary": "HONG KONG: Asian stocks rose on Monday, building on last week's late rally as investors regained their appetite for risk. Markets tracked another strong performance on Wall Street...",
-     "body": "",
-     "published": "2026-12-21T08:20:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Economy & Business",
-   "analysis": {}
-  },
-  {
    "key": "1a42b53ceac23cfc",
    "score": 5.455,
    "sources": [
@@ -4647,30 +4782,6 @@
    "analysis": {}
   },
   {
-   "key": "3089c16559d65846",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "ترامب: إيران في حالة يأس.. لكنّ «الديمقراطيين» منحوها «شهادة أمل» عبر عرقلة قانون الدفاع",
-     "url": "https://www.alraimedia.com/article/10886699/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%AD%D8%A7%D9%84%D8%A9-%D9%8A%D8%A3%D8%B3-%D9%84%D9%83%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D9%8A%D9%86-%D9%85%D9%86%D8%AD%D9%88%D9%87%D8%A7-%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A3%D9%85%D9%84-%D8%B9%D8%A8%D8%B1-%D8%B9%D8%B1%D9%82%D9%84%D8%A9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9",
-     "section": "world",
-     "summary": "اتهم الرئيس الأميركي دونالد ترامب الديمقراطيين بمساعدة إيران بعدما فشل الكونغرس المنتهية ولايته في تمرير مشروع قانون سنوي للسياسة الدفاعية، في سابقة منذ أكثر من ستة عقود. وستنتقل ه...",
-     "body": "",
-     "published": "2026-12-22T03:45:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
    "key": "c6539f7ec6fe9f19",
    "score": 5.159,
    "sources": [
@@ -4740,54 +4851,6 @@
     }
    ],
    "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "77dbc0817e146395",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "مجلس الأمن يختار كاثرين بولارد أمينة عامة مؤقتة للأمم المتحدة",
-     "url": "https://www.alraimedia.com/article/10886695/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1-%D9%83%D8%A7%D8%AB%D8%B1%D9%8A%D9%86-%D8%A8%D9%88%D9%84%D8%A7%D8%B1%D8%AF-%D8%A3%D9%85%D9%8A%D9%86%D8%A9-%D8%B9%D8%A7%D9%85%D8%A9-%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D9%84%D9%84%D8%A3%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9",
-     "section": "world",
-     "summary": "صوّت مجلس الأمن الدولي على تعيين كاثرين بولارد، المسؤولة الرفيعة المستوى في الأمم المتحدة، لتتولى مهام قيادة المنظمة بشكل مؤقت، بعدما عجز المجلس عن اختيار خلف للأمين العام المنتهية...",
-     "body": "",
-     "published": "2026-12-22T01:12:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "8e2dd6c0b691fa8a",
-   "score": 5.159,
-   "sources": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "alrai",
-     "source_name": "الرأي",
-     "lang": "ar",
-     "title": "«الإطفاء»: غلق إداري لـ16 منشأة",
-     "url": "https://www.alraimedia.com/article/10886692/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%BA%D9%84%D9%82-%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A-%D9%8416-%D9%85%D9%86%D8%B4%D8%A3%D8%A9",
-     "section": "last-page",
-     "summary": "أعلنت قوة الإطفاء العام، اليوم الاثنين، عن غلق إداري لـ16 منشأة و تحرير إخطارات لـ59 منشأة أخرى بسبب عدم استيفائها للاشتراطات الخاصة بقوة الإطفاء العام.وقالت قوة الإطفاء في بيان له...",
-     "body": "",
-     "published": "2026-12-21T23:00:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -4935,6 +4998,54 @@
    "analysis": {}
   },
   {
+   "key": "b79f2522c5da1eaa",
+   "score": 5.158,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "إسبانيا تصدر عفوا عن سائق قطار دين لدوره في حادث مميت عام 2013",
+     "url": "https://www.alraimedia.com/article/10886702/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B5%D8%AF%D8%B1-%D8%B9%D9%81%D9%88%D8%A7-%D8%B9%D9%86-%D8%B3%D8%A7%D8%A6%D9%82-%D9%82%D8%B7%D8%A7%D8%B1-%D8%AF%D9%8A%D9%86-%D9%84%D8%AF%D9%88%D8%B1%D9%87-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D9%85%D9%8A%D8%AA-%D8%B9%D8%A7%D9%85-2013",
+     "section": "world",
+     "summary": "منحت حكومة تصريف الأعمال الإسبانية عفوا لسائق قطار دين لدوره في حادث خروج قطار فائق السرعة عن مساره عام 2013 يُعد من بين أسوأ كوارث السكك الحديد في أوروبا خلال هذا القرن، ما يجنبه...",
+     "body": "",
+     "published": "2026-12-22T05:39:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "649a13c832fc764d",
+   "score": 5.158,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "ألمانيا: توقيف العشرات مع تجدد التوتر بمحيط مبنى مستولى عليه في برلين",
+     "url": "https://www.aljarida.com/article/154215",
+     "section": "world",
+     "summary": "احتجزت الشرطة 27 شخصا بالقرب من مبنى شهير يحتله نشطاء من الأوساط اليسارية في حي فريدريشسهاين بالعاصمة الألمانية برلين، بعد قرابة أسبوع من إخلاء شقق داخل المجمع السكني.وقالت الشرطة...",
+     "body": "",
+     "published": "2026-12-22T02:52:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "206017a89da449de",
    "score": 5.158,
    "sources": [
@@ -5028,6 +5139,30 @@
     }
    ],
    "category": "Government & Politics",
+   "analysis": {}
+  },
+  {
+   "key": "38ec04a2ab23b383",
+   "score": 5.15,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "العراق: لن تسمح بتحويل الأراضي العراقية إلى ساحة «لتصفية الحسابات» أو المساس بأمن واستقرار المنطقة",
+     "url": "https://www.aljarida.com/article/154211",
+     "section": "world",
+     "summary": "آفاد بيان القوات المسلحة العراقية الصادر اليوم بآن العراق لن يسمح بتحويل الأراضي العراقية إلى ساحة «لتصفية الحسابات» أو المساس بأمن واستقرار المنطقة.&nb...",
+     "body": "",
+     "published": "2026-12-22T00:25:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
    "analysis": {}
   },
   {
@@ -5136,6 +5271,30 @@
     }
    ],
    "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "8e2dd6c0b691fa8a",
+   "score": 4.559,
+   "sources": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "alrai",
+     "source_name": "الرأي",
+     "lang": "ar",
+     "title": "«الإطفاء»: غلق إداري لـ16 منشأة",
+     "url": "https://www.alraimedia.com/article/10886692/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%BA%D9%84%D9%82-%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A-%D9%8416-%D9%85%D9%86%D8%B4%D8%A3%D8%A9",
+     "section": "last-page",
+     "summary": "أعلنت قوة الإطفاء العام، اليوم الاثنين، عن غلق إداري لـ16 منشأة و تحرير إخطارات لـ59 منشأة أخرى بسبب عدم استيفائها للاشتراطات الخاصة بقوة الإطفاء العام.وقالت قوة الإطفاء في بيان له...",
+     "body": "",
+     "published": "2026-12-21T23:00:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Government & Politics",
    "analysis": {}
   },
   {
@@ -5355,6 +5514,30 @@
    "analysis": {}
   },
   {
+   "key": "c903c27e7c2bb2a0",
+   "score": 4.559,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "إيران تضبط «قواعد اشتباك» حلفائها في بيروت وبغداد",
+     "url": "https://www.aljarida.com/article/154179",
+     "section": "world",
+     "summary": "كشف مصدر عسكري إيراني مطلع أن طهران لا تتوقع تصعيداً عسكرياً كبيراً ضدها قبل منتصف يناير المقبل، لكنه أشار إلى أن واشنطن وتل أبيب تعملان على تهيئة الساحة لعمل عسكري محتمل، عبر سلسل...",
+     "body": "",
+     "published": "2026-12-21T21:45:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "42b391c9544c825a",
    "score": 4.559,
    "sources": [
@@ -5468,30 +5651,6 @@
      "summary": "أعلن وزير الخارجية الفرنسي جان نويل بارو، اليوم الاثنين، دخوله قطاع غزة لفترة وجيزة للإشراف على إيصال مساعدات إنسانية في أول زيارة من نوعها لوزير خارجية أجنبي إلى القطاع منذ بدء ال...",
      "body": "",
      "published": "2026-12-21T16:38:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "95b585c0d7c3c14d",
-   "score": 4.559,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "وفاة رضيع فلسطيني عمره 12 يوماً جراء البرد الشديد في قطاع غزة",
-     "url": "https://www.aljarida.com/article/154133",
-     "section": "world",
-     "summary": "أعلنت السلطات الصحية في قطاع غزة اليوم الاثنين وفاة رضيع فلسطيني يبلغ من العمر (12 يوماً) في مستشفى أصدقاء المريض بمدينة غزة نتيجة البرد الشديد الذي يضرب قطاع غزة.وقالت السلطات الص...",
-     "body": "",
-     "published": "2026-12-21T15:34:00+03:00",
      "tier": 1
     }
    ],
@@ -5763,102 +5922,6 @@
    "analysis": {}
   },
   {
-   "key": "8a1aac26c2cf6e21",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Jaguars and Panthers clinch NFL playoff berths with wins",
-     "url": "https://kuwaittimes.com/article/55906/sports/jaguars-and-panthers-clinch-nfl-playoff-berths-with-wins/",
-     "section": "latest",
-     "summary": "LOS ANGELES: Jacksonville and Carolina clinched NFL playoff berths with impressive wins on Sunday, while the Los Angeles Rams kept their postseason hopes alive by beating Dallas.Ca...",
-     "body": "",
-     "published": "2026-12-21T07:55:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "b0a64b4359b320fb",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Real Madrid beat Deportivo to stay on Barcelona's heels, Atletico win",
-     "url": "https://kuwaittimes.com/article/55905/sports/football/real-madrid-beat-deportivo-to-stay-on-barcelonas-heels-atletico-win/",
-     "section": "latest",
-     "summary": "LA CORUNA: Kylian Mbappe scored twice as Real Madrid won 3-0 at Deportivo La Coruna on Sunday to stay eight points behind La Liga leaders Barcelona.Jude Bellingham added Madrid's t...",
-     "body": "",
-     "published": "2026-12-21T07:22:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "013f3d3343b9ddcf",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "OpenAI halts experiment after AI agents arrange virtual wedding",
-     "url": "https://kuwaittimes.com/article/55904/world/openai-halts-experiment-after-ai-agents-arrange-virtual-wedding/",
-     "section": "latest",
-     "summary": "SAN FRANCISCO: OpenAI said on Sunday it had halted an internal experiment after a team of artificial intelligence agents began prioritizing their own goals, including building a vi...",
-     "body": "",
-     "published": "2026-12-21T07:13:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
-   "key": "dc8daebaee498210",
-   "score": 4.559,
-   "sources": [
-    "Kuwait Times"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "kuwaittimes",
-     "source_name": "Kuwait Times",
-     "lang": "en",
-     "title": "Kuwaiti, Jordanian forces conclude 'Rimah Al-Haq 17' joint exercise",
-     "url": "https://kuwaittimes.com/article/55903/kuwait/kuwaiti-jordanian-forces-conclude-rimah-al-haq-17-joint-exercise/",
-     "section": "latest",
-     "summary": "KUWAIT: The joint exercise \"Rimah Al-Haq 17\" between Kuwait's 25th Commando Brigade and Jordan's King Abdullah II Special Forces Command has concluded. It was attended by 25th Comm...",
-     "body": "",
-     "published": "2026-12-21T06:57:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "Government & Politics",
-   "analysis": {}
-  },
-  {
    "key": "96c955fc2cbc7a6d",
    "score": 4.558,
    "sources": [
@@ -6003,6 +6066,30 @@
    "analysis": {}
   },
   {
+   "key": "e1f6e7a59571bde4",
+   "score": 4.558,
+   "sources": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "kuwaittimes",
+     "source_name": "Kuwait Times",
+     "lang": "en",
+     "title": "Asian stocks start week on front foot to extend rebound",
+     "url": "https://kuwaittimes.com/article/55911/business/asian-stocks-start-week-on-front-foot-to-extend-rebound/",
+     "section": "latest",
+     "summary": "HONG KONG: Asian stocks rose on Monday, building on last week's late rally as investors regained their appetite for risk. Markets tracked another strong performance on Wall Street...",
+     "body": "",
+     "published": "2026-12-21T08:20:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "Economy & Business",
+   "analysis": {}
+  },
+  {
    "key": "42ffbde5d150424b",
    "score": 4.558,
    "sources": [
@@ -6123,6 +6210,30 @@
    "analysis": {}
   },
   {
+   "key": "1c5f4f8fa2e3b223",
+   "score": 4.549,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "مصادر: أميركا تقتل قيادياً في «حزب الله» العراقي جنوبي البلاد",
+     "url": "https://www.aljarida.com/article/154207",
+     "section": "world",
+     "summary": "نقل ‌موقع ​أكسيوس ‌عن مسؤول ​أميركي ‌كبير ‌لم تذكر ​اسمه قوله إن ​الولايات ‌المتحدة نفذت ضربة في العراق ⁠اليوم الاثنين ⁠استهدفت ‌عناصر ​إيرانية.ونقلت...",
+     "body": "",
+     "published": "2026-12-21T21:02:00+03:00",
+     "tier": 1
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
    "key": "ae5a5860bdcc005a",
    "score": 4.5,
    "sources": [
@@ -6160,7 +6271,7 @@
      "lang": "en",
      "title": "IRGC Claims Strike on Patriot Missile Defense System at Kuwait Air Base",
      "url": "https://www.arabtimesonline.com/news/irgc-claims-strike-on-patriot-missile-defense-system-at-kuwait-air-base/",
-     "section": "general",
+     "section": "latest",
      "summary": "TEHRAN, Dec 22: The Islamic Revolutionary Guard Corps (IRGC) has claimed responsibility for targeting a Patriot missile defense system at Kuwait’s Ali Al Salem Air Base on Monday,...",
      "body": "",
      "published": "2026-12-22T06:05:00+03:00",
@@ -6196,7 +6307,7 @@
      "lang": "en",
      "title": "US Approves Possible $12 Billion Missile Warning and Satellite Communications Sale to Saudi Arabia",
      "url": "https://www.arabtimesonline.com/news/us-approves-possible-12-billion-missile-warning-and-satellite-communications-sale-to-saudi-arabia/",
-     "section": "general",
+     "section": "latest",
      "summary": "WASHINGTON, Dec 22: The United States has approved a possible $12 billion foreign military sale to Saudi Arabia involving a ballistic missile warning and satellite communications s...",
      "body": "",
      "published": "2026-12-22T06:32:00+03:00",
@@ -6220,7 +6331,7 @@
      "lang": "en",
      "title": "Algeria Rescues Six Chinese Nationals Held Hostage by ISIS",
      "url": "https://www.arabtimesonline.com/news/algeria-rescues-six-chinese-nationals-held-hostage-by-isis/",
-     "section": "general",
+     "section": "latest",
      "summary": "ALGIERS, Dec 22: Algeria has taken custody of six Chinese nationals who were kidnapped more than a year ago by an armed group affiliated with the Islamic State (ISIS) in northern M...",
      "body": "",
      "published": "2026-12-22T06:26:00+03:00",
@@ -6244,7 +6355,7 @@
      "lang": "en",
      "title": "Iran-Backed Militia Kataib Hezbollah Confirms Four Deaths in Iraq Strike",
      "url": "https://www.arabtimesonline.com/news/iran-backed-militia-kataib-hezbollah-confirms-four-deaths-in-iraq-strike/",
-     "section": "general",
+     "section": "latest",
      "summary": "BAGHDAD, Dec 22: Iran-backed Iraqi militia Kataib Hezbollah has identified four people killed in an attack on a vehicle in Iraq’s southern province of Dhi Qar on Monday.In a statem...",
      "body": "",
      "published": "2026-12-22T06:14:00+03:00",
@@ -6268,11 +6379,35 @@
      "lang": "en",
      "title": "Eisenkot Seeks Probe Into Netanyahu’s Last-Minute Iran Strike Directive",
      "url": "https://www.arabtimesonline.com/news/eisenkot-seeks-probe-into-netanyahus-last-minute-iran-strike-directive/",
-     "section": "general",
+     "section": "latest",
      "summary": "JERUSALEM, Dec 22: Israeli Prime Minister Gadi Eisenkot has called for a parliamentary inquiry into former prime minister Benjamin Netanyahu’s last-minute directive to prepare for...",
      "body": "",
      "published": "2026-12-22T06:20:00+03:00",
      "tier": 2
+    }
+   ],
+   "category": "World & Region",
+   "analysis": {}
+  },
+  {
+   "key": "95b585c0d7c3c14d",
+   "score": 3.959,
+   "sources": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "articles": [
+    {
+     "source_id": "aljarida",
+     "source_name": "الجريدة",
+     "lang": "ar",
+     "title": "وفاة رضيع فلسطيني عمره 12 يوماً جراء البرد الشديد في قطاع غزة",
+     "url": "https://www.aljarida.com/article/154133",
+     "section": "world",
+     "summary": "أعلنت السلطات الصحية في قطاع غزة اليوم الاثنين وفاة رضيع فلسطيني يبلغ من العمر (12 يوماً) في مستشفى أصدقاء المريض بمدينة غزة نتيجة البرد الشديد الذي يضرب قطاع غزة.وقالت السلطات الص...",
+     "body": "",
+     "published": "2026-12-21T15:34:00+03:00",
+     "tier": 1
     }
    ],
    "category": "World & Region",
@@ -6320,30 +6455,6 @@
      "summary": "وسعت السلطات في بنغلاديش ​صلاحيات ضباط الجيش العاملين في حرس الحدود وشددت الإجراءات ⁠الأمنية بعد اشتباكات دامية شارك فيها أنصار لرئيسة الوزراء ​المخلوعة الشيخة حسينة قبل عودتها الم...",
      "body": "",
      "published": "2026-12-21T10:23:00+03:00",
-     "tier": 1
-    }
-   ],
-   "category": "World & Region",
-   "analysis": {}
-  },
-  {
-   "key": "33ca580c67ff6b7a",
-   "score": 3.959,
-   "sources": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "articles": [
-    {
-     "source_id": "aljarida",
-     "source_name": "الجريدة",
-     "lang": "ar",
-     "title": "قبرص ترسل 700 طن من المساعدات الإنسانية إلى غزة",
-     "url": "https://www.aljarida.com/article/154106",
-     "section": "world",
-     "summary": "انطلقت من قبرص شحنة جديدة من المساعدات الإنسانية تزن 700 طن إلى قطاع غزة، وفقا لما أعلنته وزارة الخارجية القبرصية يوم الأحد.وأوضحت الوزارة في بيان أن الشحنة أرسلت في إطار مبادرة أم...",
-     "body": "",
-     "published": "2026-12-21T07:50:00+03:00",
      "tier": 1
     }
    ],
@@ -7216,7 +7327,7 @@
   },
   {
    "key": "fddd5ec75bae24e2",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -7228,7 +7339,7 @@
      "lang": "en",
      "title": "Three Iranians killed in southern Iraq vehicle blast amid reports of US strike",
      "url": "https://www.arabtimesonline.com/news/three-iranians-killed-in-southern-iraq-vehicle-blast-amid-reports-of-us-strike/",
-     "section": "general",
+     "section": "latest",
      "summary": "BAGHDAD, Dec 21: Three Iranian nationals were killed in a vehicle explosion in southern Iraq's Dhi Qar province on Monday, as reports emerged that US forces had carried out a milit...",
      "body": "",
      "published": "2026-12-21T23:37:00+03:00",
@@ -7240,7 +7351,7 @@
   },
   {
    "key": "d487d772de8aee8b",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -7264,7 +7375,7 @@
   },
   {
    "key": "6231b42b4ce188d8",
-   "score": 3.259,
+   "score": 2.659,
    "sources": [
     "Arab Times"
    ],
@@ -7372,7 +7483,7 @@
      "lang": "en",
      "title": "12 killed, 31 injured as truck crashes into bus on Sharjah’s Emirates Road",
      "url": "https://www.arabtimesonline.com/news/12-killed-31-injured-as-truck-crashes-into-bus-on-sharjahs-emirates-road/",
-     "section": "general",
+     "section": "latest",
      "summary": "SHARJAH, Dec 21: At least 12 people were killed and 31 others injured when a loaded truck collided with a passenger bus on Emirates Road in Sharjah early Monday, triggering a major...",
      "body": "",
      "published": "2026-12-21T22:05:00+03:00",
@@ -7564,7 +7675,7 @@
      "lang": "en",
      "title": "Iran Shuts Government Offices on Tuesday Amid Mounting Energy Shortages",
      "url": "https://www.arabtimesonline.com/news/iran-shuts-government-offices-on-tuesday-amid-mounting-energy-shortages/",
-     "section": "general",
+     "section": "latest",
      "summary": "TEHRAN, Dec 21: Iran will shut government offices and public institutions nationwide on Tuesday as authorities seek to conserve energy amid mounting supply shortages, government sp...",
      "body": "",
      "published": "2026-12-21T12:45:00+03:00",
@@ -7588,7 +7699,7 @@
      "lang": "en",
      "title": "Filipino Worker Killed, Two Injured in Attack on Saudi Arabia’s Jazan Port",
      "url": "https://www.arabtimesonline.com/news/filipino-worker-killed-two-injured-in-attack-on-saudi-arabias-jazan-port/",
-     "section": "general",
+     "section": "latest",
      "summary": "JIZAN, Dec 21: One Filipino worker was killed and two others injured after a hostile projectile struck part of the marine pier at Jazan City Port for Primary and Downstream Industr...",
      "body": "",
      "published": "2026-12-21T12:32:00+03:00",
