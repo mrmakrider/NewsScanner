@@ -1,7 +1,7 @@
 # 🇰🇼 Kuwait Morning Brief
 ### Friday, 25 December 2026 · الجمعة 25 ديسمبر 2026
 
-> Generated **09:44 Kuwait time** · window: last 26h · **299 articles** from **5 outlets** → **246 stories** (11 major)
+> Generated **10:15 Kuwait time** · window: last 26h · **293 articles** from **5 outlets** → **239 stories** (11 major)
 
 ## ✍️ Editor's note
 
@@ -38,14 +38,14 @@ This deterministic fallback cannot determine whether today's coverage continues,
 
 ## 📊 Today at a glance
 
-- **246** distinct stories, **11** carried by 3+ outlets
-- **Busiest outlets:** الرأي (90), الجريدة (87), الأنباء (66), Arab Times (34), Kuwait Times (22)
-- **Government & Politics:** 87
-- **Economy & Business:** 28
-- **Security & Courts:** 21
+- **239** distinct stories, **11** carried by 3+ outlets
+- **Busiest outlets:** الرأي (88), الجريدة (86), الأنباء (66), Arab Times (34), Kuwait Times (19)
+- **Government & Politics:** 80
+- **Economy & Business:** 35
+- **Security & Courts:** 19
 - **Society & Services:** 17
 - **Sport:** 18
-- **World & Region:** 51
+- **World & Region:** 46
 - **Culture & Entertainment:** 1
 - **Opinion & Analysis:** 23
 
@@ -89,7 +89,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 2. 🔥 «التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين دراسيين
 
-`Society & Services` · **3 outlets** · الأنباء, الرأي, الجريدة · 12h ago
+`Society & Services` · **3 outlets** · الأنباء, الرأي, الجريدة · 13h ago
 
 **Summary.** في إطار الجهود المشتركة بين وزارة التربية والحرس الوطني لتعزيز الوعي الوطني والفكري والسلوكي لدى الطلبة، وترسيخ قيم المواطنة والانتماء والمسؤولية، كشفت وزارة التربية عن حصاد المبادرة التوعوية والتثقيفية «جيل وطن: جيل واعٍ وجاهز ومسؤول»، التي نفذتها بالتعاون مع الرئاسة العامة للحرس الوطني على مدى عامين دراسيين متتاليين، وأسفرت عن استقطاب نحو 18 ألف مشاركة طلابية في برامج متنوعة جمعت بين التوعية والتثقيف والتدريب…
 
@@ -146,7 +146,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 4. 🔥 ختام «دروع النشامى/4» بمشاركة الحرس الأميري والحرس الملكي الأردني
 
-`Government & Politics` · **3 outlets** · الأنباء, الجريدة, الرأي · 12h ago
+`Government & Politics` · **3 outlets** · الأنباء, الجريدة, الرأي · 13h ago
 
 **Summary.** بحضور آمر الحرس الأميري العميد الركن عيسى القصاب، وقائد الحرس الملكي الخاص العميد الركن خلدون الخليفات، اختُتمت فعاليات تمرين (دروع النشامى / 4) بمشاركة الحرس الأميري الكويتي والحرس الملكي الأردني الخاص، والذي أُقيم في المملكة الأردنية الهاشمية الشقيقة خلال الفترة من 10 ولغاية 24 ديسمبر 2026. وقال الجيش الكويتي في بيان صحافي إن التمرين يأتي ضمن إطار برامج التدريبات والتمارين العسكرية المشتركة بين البلدين الشقيقين،…
 
@@ -174,7 +174,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 5. 🔥 «الجهاز المركزي» و«الجمارك» يبحثان آليات تسريع المعاملات وتذليل أي صعوبات فنية أو إدارية
 
-`Security & Courts` · **3 outlets** · الأنباء, الجريدة, الرأي · 12h ago
+`Security & Courts` · **3 outlets** · الأنباء, الجريدة, الرأي · 13h ago
 
 **Summary.** عقد الأمين العام في الجهاز المركزي لمعالجة أوضاع المقيمين بصورة غير قانونية العميد حقوقي الدكتور شريف الكندري اجتماعا تنسيقيا، في قصر نايف، صباح اليوم الخميس، مع نائب الرئيس للشؤون الإدارية والمالية والفنية في الإدارة العامة للجمارك فاطمة القلاف. وذكر (الجهاز المركزي) في بيان صحافي أنه شارك في الاجتماع عدد من الأمناء المساعدين ومديري الإدارات والمسؤولين من الجانبين لبحث أوجه التنسيق القائم والاطلاع على المستجدات…
 
@@ -202,7 +202,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 6. 🔥 الكويت تدين الاعتداء الإيراني على ناقلة غاز قطرية: تهديد خطير لأمن الملاحة واستقرار إمدادات الطاقة
 
-`Government & Politics` · **3 outlets** · الأنباء, الجريدة, الرأي · 12h ago
+`Government & Politics` · **3 outlets** · الأنباء, الجريدة, الرأي · 13h ago
 
 **Summary.** أعربت الكويت عن إدانتها واستنكارها الشديدين للاعتداء الإيراني الآثم الذي استهدف ناقلة الغاز الطبيعي المسال «الشمال» المملوكة ملكية مشتركة لشركة قطر لنقل الغاز المحدودة «ناقلات»، أثناء إبحارها في الخليج العربي. وأكدت وزارة الخارجية أن هذا الاعتداء يشكل انتهاكاً صارخاً لقواعد القانون الدولي وميثاق الأمم المتحدة، وتهديداً خطيراً لأمن الملاحة البحرية وحرية التجارة الدولية واستقرار إمدادات الطاقة العالمية.
 
@@ -230,7 +230,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 7. 🔥 «التطبيقي» يعتمد قبول 2454 طالبًا وطالبة للفصل الثاني 2026–2027
 
-`Government & Politics` · **3 outlets** · الرأي, الأنباء, الجريدة · 13h ago
+`Government & Politics` · **3 outlets** · الرأي, الأنباء, الجريدة · 14h ago
 
 **Summary.** اعتمد المدير العام للهيئة العامة للتعليم التطبيقي والتدريب د. حسن محمد الفجام نتائج القبول في كليات ومعاهد الهيئة ودوراتها التدريبية الخاصة لخطة الشواغر (الفصل الثاني) من العام الدراسي والتدريبي 2026–2027 لحملة شهادة الثانوية العامة. وأوضح عميد القبول والتسجيل د.
 
@@ -258,7 +258,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 8. 🔥 مستشفى الصدري ينجح في إجراء أول عمليتين لاستئصال المريء بالروبوت الجراحي بتقنية «ماكيون»
 
-`Society & Services` · **3 outlets** · الأنباء, الجريدة, الرأي · 15h ago
+`Society & Services` · **3 outlets** · الأنباء, الجريدة, الرأي · 16h ago
 
 **Summary.** نجح قسم جراحة الصدر في مستشفى الصدري في إجراء أول عمليتين لاستئصال المريء باستخدام الروبوت الجراحي بتقنية «ماكيون». وأُجريت العمليتان لمواطنين مصابين بسرطان المريء، أحدهما في العقد السادس من العمر، والآخر في العقد الثامن، وقد تكللتا بالنجاح، مع تعافي المريضين واستكمال الرعاية الطبية اللازمة عقب الجراحة، ومغادرتهما المستشفى بصحة وسلامة. الكويت تدين وتستنكر بشدة التفجير الذي وقع في إقليم خيبر بختونخوا شمال غرب باكستان…
 
@@ -286,7 +286,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 9. 🔥 «الجزيرة» تطلق «تخفيضات السنة الجديدة»
 
-`Economy & Business` · **3 outlets** · الأنباء, الجريدة, الرأي · 12h ago
+`Economy & Business` · **3 outlets** · الأنباء, الجريدة, الرأي · 13h ago
 
 **Summary.** أعلنت طيران الجزيرة، شركة الطيران منخفضة التكلفة الرائدة في الكويت، عن إطلاق حملتها «تخفيضات السنة الجديدة»، وهي أكبر عروضها لعام 2026 التي تقدم خصومات تصل إلى 30 % على جميع المقاعد على رحلاتها إلى كل الوجهات ضمن شبكتها. وتشمل هذه العروض 5 ملايين مقعد، ما يتيح للمسافرين فرصة التخطيط المبكر لرحلاتهم لعام 2027 والاستفادة من أسعار تنافسية. وسواء كان السفر لقضاء عطلة عائلية أو إجازة قصيرة خلال عطلة نهاية الأسبوع أو…
 
@@ -373,7 +373,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 12. الدفاعات الجوية الكويتية تتصدى لهجمات طائرات مسيرة معادية
 
-`Government & Politics` · **2 outlets** · الأنباء, الرأي · 12h ago
+`Government & Politics` · **2 outlets** · الأنباء, الرأي · 13h ago
 
 **Summary.** أعلنت رئاسة الأركان العامة للجيش اليوم الخميس أن الدفاعات الجوية الكويتية تتصدى حاليا لهجمات طائرات مسيرة معادية. وقالت رئاسة الأركان في بيان صحفي إن أصوات الانفجارات إن سمعت فهي نتيجة اعتراض منظومات الدفاع الجوي للهجمات المعادية داعية الجميع إلى التقيد بتعليمات الأمن والسلامة الصادرة عن الجهات المختصة.
 
@@ -401,7 +401,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 13. الحويلة: تسريع وتيرة التحول الرقمي وتعزيز الربط الإلكتروني بـ«الإعاقة»
 
-`Government & Politics` · **2 outlets** · الأنباء, الجريدة · 12h ago
+`Government & Politics` · **2 outlets** · الأنباء, الجريدة · 13h ago
 
 **Summary.** أجرت وزيرة الشؤون الاجتماعية وشؤون الأسرة والطفولة د. أمثال الحويلة زيارة تفقدية إلى الهيئة العامة لشؤون ذوي الإعاقة، بحضور مديرة الهيئة د. دلال العثمان وعدد من المسؤولين، للاطلاع على سير العمل ومستوى الخدمات المقدمة للأشخاص ذوي الإعاقة.
 
@@ -429,7 +429,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 14. الصندوق الكويتي يمول مستشفى الفلاح في عُمان
 
-`Economy & Business` · **2 outlets** · الجريدة, الأنباء · 12h ago
+`Economy & Business` · **2 outlets** · الجريدة, الأنباء · 13h ago
 
 **Summary.** وقّع الصندوق الكويتي للتنمية، اليوم، في العاصمة العُمانية مسقط، اتفاقية قرض مع حكومة سلطنة عُمان، يقدم الصندوق بموجبها قرضاً بقيمة 31.25 مليون دينار، للإسهام في تمويل مشروع إنشاء مستشفى الفلاح في محافظة جنوب الشرقية. ووقّع الاتفاقية عن حكومة السلطنة وزير المالية، سلطان بن سالم بن سعيد الحبسي، وعن الصندوق المدير العام بالوكالة، رشيد البدر. ويتألف المستشفى من 4 طوابق، بسعة 170 سريراً قابلة للتوسعة إلى 300 سرير،…
 
@@ -456,7 +456,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 15. الكويت تسجل تحولاً إيجابياً في اتجاهات السمنة لدى البالغين
 
-`Society & Services` · **2 outlets** · الأنباء, الرأي · 12h ago
+`Society & Services` · **2 outlets** · الأنباء, الرأي · 13h ago
 
 **Summary.** أعلنت وزارة الصحة عن تسجيل دولة الكويت تحولاً إيجابياً في اتجاهات السمنة لدى البالغين، وفقاً للنتائج الأولية التي عرضتها منظمة الصحة العالمية خلال القمة العالمية للسمنة، المنعقدة مؤخراً في العاصمة الإسبانية مدريد، لتكون الكويت ضمن 5 دول من أصل 34 دولة مشاركة في المبادرة العالمية أظهرت اتجاهات إيجابية لدى البالغين. وأظهرت النتائج انخفاضاً سنوياً في معدل انتشار السمنة لدى البالغين بمتوسط 0.14 نقطة مئوية خلال الفترة…
 
@@ -483,11 +483,11 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 16. وزير التربية يبحث مع المحافظين انضمام المدن الكويتية إلى شبكة «اليونسكو» للمدن الإبداعية
 
-`Society & Services` · **2 outlets** · الأنباء, الرأي · 12h ago
+`Society & Services` · **2 outlets** · الأنباء, الرأي · 13h ago
 
-**Summary.** بحث وزير التربية سيد جلال الطبطبائي مع محافظي محافظات البلاد، اليوم الخميس، فرص انضمام المدن الكويتية إلى شبكة (اليونسكو) للمدن الإبداعية والاستعداد لدورة الترشيح لعام 2027 بما يعكس ما تتمتع به مدن الكويت من مقومات ثقافية وتراثية وإبداعية. «التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين دراسيين منذ 44 دقيقة العبدالله يتسلم رسالة خطية من محمد بن راشد تتضمن دعوته لحضور القمة العالمية للحكومات منذ…
+**Summary.** بحث وزير التربية سيد جلال الطبطبائي مع محافظي محافظات البلاد، اليوم الخميس، فرص انضمام المدن الكويتية إلى شبكة (اليونسكو) للمدن الإبداعية والاستعداد لدورة الترشيح لعام 2027 بما يعكس ما تتمتع به مدن الكويت من مقومات ثقافية وتراثية وإبداعية. «التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين دراسيين منذ 32 دقيقة العبدالله يتسلم رسالة خطية من محمد بن راشد تتضمن دعوته لحضور القمة العالمية للحكومات منذ…
 
-بحث وزير التربية سيد جلال الطبطبائي مع محافظي محافظات البلاد، اليوم الخميس، فرص انضمام المدن الكويتية إلى شبكة (اليونسكو) للمدن الإبداعية والاستعداد لدورة الترشيح لعام 2027 بما يعكس ما تتمتع به مدن الكويت من مقومات ثقافية وتراثية وإبداعية. «التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين دراسيين منذ 44 دقيقة العبدالله يتسلم رسالة خطية من محمد بن راشد تتضمن دعوته لحضور القمة العالمية للحكومات منذ…
+بحث وزير التربية سيد جلال الطبطبائي مع محافظي محافظات البلاد، اليوم الخميس، فرص انضمام المدن الكويتية إلى شبكة (اليونسكو) للمدن الإبداعية والاستعداد لدورة الترشيح لعام 2027 بما يعكس ما تتمتع به مدن الكويت من مقومات ثقافية وتراثية وإبداعية. «التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين دراسيين منذ 32 دقيقة العبدالله يتسلم رسالة خطية من محمد بن راشد تتضمن دعوته لحضور القمة العالمية للحكومات منذ…
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
 
@@ -537,7 +537,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 18. «جوجل كلاود» تبرز جهود جامعة الكويت
 
-`Society & Services` · **2 outlets** · الرأي, الأنباء · 10h ago
+`Society & Services` · **2 outlets** · الرأي, الأنباء · 11h ago
 
 **Summary.** في تحديث بنيتها التحتية الأكاديمية والبحثية وتوظيف تقنيات الذكاء الاصطناعي والحوسبة السحابية سلطت شركة (جوجل كلاود) عبر منصتها الإعلامية الرسمية العالمية (Google Cloud Press Corner) الضوء على جهود جامعة الكويت في تحديث بنيتها التحتية الأكاديمية والبحثية وتوظيف تقنيات الذكاء الاصطناعي والحوسبة السحابية.ويكتسب التقرير الذي نشر عبر المنصة الإعلامية الرسمية لإحدى كبرى الشركات التكنولوجية العالمية بحسب جامعة الكويت أهمية…
 
@@ -672,7 +672,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 ### 23. «الصحة» تُدشن سياسة الإخلاء والنقل الطبي الجوي.. ووكيل الوزارة: تعزيز جودة الرعاية
 
-`Society & Services` · **2 outlets** · الرأي, الجريدة · 19h ago
+`Society & Services` · **2 outlets** · الرأي, الجريدة · 20h ago
 
 **Summary.** • النقل يشمل المرضى من الكويت إلى الخارج والعكس.. وبين المستشفيات الحكومية والخاصة بالداخل • التوسعات المرتقبة في المطار وزيادة أعداد المسافرين تستدعيان بناء خبرات في طب الطيران • دورات متخصصة في التعامل مع الطوارئ الطبية على متن الطائرات أكد وكيل وزارة الصحة الشيخ د.سلمان خليفة الصباح أهمية تنظيم منظومة نقل المرضى لا سيما النقل الجوي لمرضى العلاج بالخارج باعتبارها أولوية لتعزيز جودة الرعاية الصحية مع ضرورة إعداد…
 
@@ -697,9 +697,34 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 </details>
 
-### 24. Kuwait among five countries showing drop in adult obesity: WHO data
+### 24. Meta ordered to halt sales of its smart glasses in the Netherlands
 
-`Government & Politics` · **2 outlets** · Arab Times, Kuwait Times · 8h ago
+`Economy & Business` · **2 outlets** · Kuwait Times, Arab Times · 13h ago
+
+**Summary.** AMSTERDAM: A Dutch court on Thursday ordered US tech giant Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed an unacceptable threat to privacy by enabling widespread covert filming. The interim ruling represents one of the world’s most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): Kuwait Times, Arab Times.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: Kuwait Times, Arab Times.
+
+**🔎 Between the lines.**
+
+Not available — no AI provider is configured for this run. Outlets carrying it: Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns: Here's What You Should Know
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **Kuwait Times** (en) — [Meta ordered to halt sales of its smart glasses in the Netherlands](https://kuwaittimes.com/article/56135/business/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands/) · 20:42
+- **Arab Times** (en) — [Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns: Here's What You Should Know](https://www.arabtimesonline.com/news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-concerns-heres-what-you-should-know/) · 16:34
+
+</details>
+
+### 25. Kuwait among five countries showing drop in adult obesity: WHO data
+
+`Government & Politics` · **2 outlets** · Arab Times, Kuwait Times · 9h ago
 
 **Summary.** KUWAIT: Kuwait has recorded a positive shift in adult obesity trends, according to preliminary World Health Organization (WHO) results, making it one of only five of 34 countries in a global initiative to show improvement among adults, the Ministry of Health announced on Thursday. The results, presented by the WHO at the recent World Obesity Summit in Madrid, showed an average annual decrease of 0.14 percentage…
 
@@ -722,7 +747,7 @@ Not available — no AI provider is configured for this run. Outlets carrying it
 
 </details>
 
-### 25. ماكرون يطالب بزشكيان بوقف «الأعمال العدائية» ضد فرنسا
+### 26. ماكرون يطالب بزشكيان بوقف «الأعمال العدائية» ضد فرنسا
 
 `World & Region` · **2 outlets** · الرأي, الجريدة · 12h ago
 
@@ -749,36 +774,9 @@ Not available — no AI provider is configured for this run. Outlets carrying it
 
 </details>
 
-### 26. السرهيد: يوم الأحمدي الرياضي نموذج في دعم ذوي الإعاقة
-
-`Sport` · **2 outlets** · الرأي, الأنباء · 12h ago
-
-**Summary.** كونا - أكد رئيس اللجنة البارالمبية الكويتية منصور السرهيد، أن يوم الأحمدي الرياضي الذي نظّمته شركة نفط الكويت بمشاركة النادي الكويتي الرياضي للمعاقين وحضور محافظ الأحمدي الشيخ حمود الجابر يمثل نموذجاً للشراكة الوطنية في دعم الأشخاص ذوي الإعاقة وتمكينهم وتعزيز مشاركتهم الفاعلة في المجتمع. وقال السرهيد لـ (كونا) إن هذه الفعالية جسّدت الاهتمام بأبناء الكويت من ذوي الإعاقة وأتاحت لهم فرصة المشاركة في 5 ألعاب رياضية وسط…
-
-كونا - أكد رئيس اللجنة البارالمبية الكويتية منصور السرهيد، أن يوم الأحمدي الرياضي الذي نظّمته شركة نفط الكويت بمشاركة النادي الكويتي الرياضي للمعاقين وحضور محافظ الأحمدي الشيخ حمود الجابر يمثل نموذجاً للشراكة الوطنية في دعم الأشخاص ذوي الإعاقة وتمكينهم وتعزيز مشاركتهم الفاعلة في المجتمع. وقال السرهيد لـ (كونا) إن هذه الفعالية جسّدت الاهتمام بأبناء الكويت من ذوي الإعاقة وأتاحت لهم فرصة المشاركة في 5 ألعاب رياضية وسط…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الأنباء.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الأنباء.
-
-**🔎 Between the lines.**
-
-> Not available — no AI provider is configured for this run. Outlets carrying it: «البارالمبية الكويتية»: يوم الأحمدي الرياضي نموذج للشراكة الوطنية في دعم ذوي الإعاقة
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (2)</b></summary>
-
-- **الأنباء** (ar) — [«البارالمبية الكويتية»: يوم الأحمدي الرياضي نموذج للشراكة الوطنية في دعم ذوي الإعاقة](https://www.alanba.com.kw/1390823) · 18:38
-- **الرأي** (ar) — [السرهيد: يوم الأحمدي الرياضي نموذج في دعم ذوي الإعاقة](https://www.alraimedia.com/article/10886970/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%B1%D9%87%D9%8A%D8%AF-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D9%81%D9%8A-%D8%AF%D8%B9%D9%85-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9) · 22:00
-
-</details>
-
 ### 27. الناصر: تشريف ولي العهد تجسيد لدعم القيادة
 
-`Sport` · **2 outlets** · الأنباء, الجريدة · 12h ago
+`Sport` · **2 outlets** · الأنباء, الجريدة · 13h ago
 
 **Summary.** أعرب رئيس اللجنة الأولمبية الكويتية الشيخ فهد الناصر عن بالغ الفخر بتشريف سمو ولي العهد الشيخ صباح الخالد المباراة النهائية لكأس السوبر السعودي بين النصر والأهلي، على استاد جابر الأحمد الدولي. وقال الناصر، في تصريح صحافي، إن حضور سمو ولي العهد يجسد اهتمام القيادة السياسية بالرياضة، ودعمها المتواصل للقطاع الرياضي، وحرصها على تعزيز مكانة الكويت في استضافة كبرى البطولات.
 
@@ -805,30 +803,27 @@ Not available — no AI provider is configured for this run. Outlets carrying it
 
 </details>
 
-### 28. انعقاد جولة المفاوضات الأولى بين الكويت وباكستان بشأن الحماية المتبادلة للاستثمارات
+### 28. Japan's Cabinet approves record budget for fiscal 2027
 
-`Economy & Business` · **1 outlet** · الأنباء · 12h ago
+`Economy & Business` · **1 outlet** · Kuwait Times · 3h ago
 
-**Summary.** على هامش استقبال وكيل وزارة المالية بالتكليف سفير باكستان والوفد الفني المرافق له استقبل وكيل وزارة المالية بالتكليف سعد العلاطي سفير جمهورية باكستان الإسلامية لدى دولة الكويت ظفر إقبال والوفد المرافق له من مجلس الاستثمارات الخاصة، وذلك في إطار تعزيز العلاقات الثنائية المتميزة التي تجمع البلدين الصديقين، والحرص المشترك على توطيد أواصر التعاون الاقتصادي والمالي والاستثماري بينهما.وجاءت هذه الزيارة بالتزامن مع انعقاد…
+**Summary.** TOKYO: Japan's government on Friday approved a record 151.7-trillion-yen ($937.2 billion) budget proposal for the coming fiscal year, driven in part by the highest-ever defense spending as regional frictions deepen. The proposal, approved by the Cabinet of Prime Minister Sanae Takaichi, who is seen as a China hawk, is nearly 30 trillion yen higher than last year's request and is the largest initial budget in Japan's…
 
-على هامش استقبال وكيل وزارة المالية بالتكليف سفير باكستان والوفد الفني المرافق له استقبل وكيل وزارة المالية بالتكليف سعد العلاطي سفير جمهورية باكستان الإسلامية لدى دولة الكويت ظفر إقبال والوفد المرافق له من مجلس الاستثمارات الخاصة، وذلك في إطار تعزيز العلاقات الثنائية المتميزة التي تجمع البلدين الصديقين، والحرص المشترك على توطيد أواصر التعاون الاقتصادي والمالي والاستثماري بينهما.وجاءت هذه الزيارة بالتزامن مع انعقاد…
+**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): Kuwait Times.
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الأنباء.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الأنباء.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: Kuwait Times.
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: انعقاد جولة المفاوضات الأولى بين الكويت وباكستان بشأن اتفاقية التشجيع والحماية المتبادلة للاستثمارات
+Not available — no AI provider is configured for this run.
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (2)</b></summary>
+<details><summary><b>References (1)</b></summary>
 
-- **الأنباء** (ar) — [انعقاد جولة المفاوضات الأولى بين الكويت وباكستان بشأن اتفاقية التشجيع والحماية المتبادلة للاستثمارات](https://www.alanba.com.kw/1390735) · 13:29
-- **الأنباء** (ar) — [انعقاد جولة المفاوضات الأولى بين الكويت وباكستان بشأن الحماية المتبادلة للاستثمارات](https://www.alanba.com.kw/1390787) · 18:30
+- **Kuwait Times** (en) — [Japan's Cabinet approves record budget for fiscal 2027](https://kuwaittimes.com/article/56164/business/japans-cabinet-approves-record-budget-for-fiscal-2027/) · 07:17
 
 </details>
 
@@ -838,66 +833,66 @@ Not available — no AI provider is configured for this run. Outlets carrying it
 
 Carried by fewer outlets, ranked by reach. Links go to the primary source.
 
-29. على أوتار جيلين.. آيتاش وحفيده.. أمسية تجسد تواصل الأجيال بلغة الموسيقى — [الجريدة](https://www.aljarida.com/article/154502) `Government & Politics`
-30. وكيل وزارة العدل تترأس الاجتماع الـ28 للجنة الوطنية الدائمة لمكافحة الاتجار بالأشخاص وتهريب المهاجرين — [الجريدة](https://www.aljarida.com/article/154501) `Security & Courts`
-31. الطوائف المسيحية الغربية تحتفل بالميلاد — [الجريدة](https://www.aljarida.com/article/154497) `Government & Politics`
-32. Bethlehem celebrates Christmas with hopes for post-war turnaround — [Kuwait Times](https://kuwaittimes.com/article/56141/top-stories/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/) `Government & Politics`
-33. Ukraine reports lull in strikes on first day of Christmas truce — [Kuwait Times](https://kuwaittimes.com/article/56137/top-stories/ukraine-reports-lull-in-strikes-on-first-day-of-christmas-truce/) `World & Region`
-34. Nepal counts human cost of UN peacekeeping after Zionist strike — [Kuwait Times](https://kuwaittimes.com/article/56136/top-stories/nepal-counts-human-cost-of-un-peacekeeping-after-zionist-strike/) `Government & Politics`
-35. الحويلة: تمكين.. «المعاقين» — [الرأي](https://www.alraimedia.com/article/10886954/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D9%84%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%82%D9%8A%D9%86) `Government & Politics`
-36. «الإطفاء» تختتم دورة «مكافحة حرائق الطائرات» للحرس الوطني — [الجريدة](https://www.aljarida.com/article/154472) `Government & Politics`
-37. «آراء للبحوث والاستشارات»: 65% يفضلون الهدية المفاجئة ولو رمزية — [الجريدة](https://www.aljarida.com/article/154469) `Government & Politics`
-38. الكويت تدين وتستنكر بشدة التفجير الذي وقع في إقليم خيبر بختونخوا شمال غرب باكستان — [الرأي](https://www.alraimedia.com/article/10886945/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%88%D9%82%D8%B9-%D9%81%D9%8A-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%AE%D9%8A%D8%A8%D8%B1-%D8%A8%D8%AE%D8%AA%D9%88%D9%86%D8%AE%D9%88%D8%A7-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86) `Government & Politics`
-39. الكويت تُدين وتستنكر تفجيراً انتحارياً بشمال غرب باكستان أسفر عن قتلى وإصابات — [الجريدة](https://www.aljarida.com/article/154433) `Government & Politics`
-40. السفير الشهاب يدشن عودة الدبلوماسية الكويتية لدمشق — [الجريدة](https://www.aljarida.com/article/154495) `Government & Politics`
-41. انفراجة تدريجية لأزمة الكثافات في مدارس المطلاع — [الجريدة](https://www.aljarida.com/article/154478) `Society & Services`
-42. سوق «الفقع» يستقبل زبائنه الأسبوع المقبل بحلة جديدة — [الجريدة](https://www.aljarida.com/article/154479) `Economy & Business`
-43. الزبيدي: مؤتمر «دور الإعلام في التنمية» 28 الجاري — [الجريدة](https://www.aljarida.com/article/154471) `Government & Politics`
-44. التشهير الإلكتروني: محكمة بلا قاضٍ — [الأنباء](https://www.alanba.com.kw/1390766) `Security & Courts`
-45. فتاوى معاصرة — [الأنباء](https://www.alanba.com.kw/1390745) `Government & Politics`
-46. إغلاق شارع المغيرة بن شعبة في السالمية حتى الأحد 27 الجاري — [الأنباء](https://www.alanba.com.kw/1390752) `Government & Politics`
-47. وكيل الحرس الوطني كرّم المقدم محمد عبدالله — [الأنباء](https://www.alanba.com.kw/1390760) `Government & Politics`
-48. مفتاح الجنة — [الأنباء](https://www.alanba.com.kw/1390747) `Government & Politics`
-49. الإنفاق من منظور الكتاب والسنة — [الأنباء](https://www.alanba.com.kw/1390746) `Government & Politics`
-50. الدكتور سليمان حزين في الكويت.. بقلم: د.يعقوب يوسف الغنيم — [الأنباء](https://www.alanba.com.kw/1390818) `Government & Politics`
-51. «الصحة» تنظم ضوابط الإذن الطبي — [الأنباء](https://www.alanba.com.kw/1390816) `Society & Services`
-52. ظاهرة «الواسطة» فوق القانون — [الأنباء](https://www.alanba.com.kw/1390768) `Government & Politics`
-53. وكيل «الصحة»: منظومة نقل المرضى والنقل الجوي أولوية لتعزيز جودة الرعاية — [الأنباء](https://www.alanba.com.kw/1390770) `Society & Services`
-54. البحرين والأردن: تضامن كامل مع الكويت فيما تتخذه من إجراءات للحفاظ على سيادتها وأمنها — [الأنباء](https://www.alanba.com.kw/1390755) `Government & Politics`
-55. رئيس الوزراء تسلم دعوة لحضور القمة العالمية للحكومات في الإمارات فبراير المقبل — [الأنباء](https://www.alanba.com.kw/1390758) `Government & Politics`
-56. «التطبيقي» توسّع خدماتها الرقمية وتُدخل الذكاء الاصطناعي في العملية التعليمية — [الأنباء](https://www.alanba.com.kw/1390762) `Society & Services`
-57. عرّفي طفلك رحلة الإسراء والمعراج — [الأنباء](https://www.alanba.com.kw/1390749) `Government & Politics`
-58. الإسراء والمعراج.. دعوة إلهية لرسول الإنسانية — [الأنباء](https://www.alanba.com.kw/1390748) `Government & Politics`
-59. البلدية: 250 عامل نظافة و19 آلية لمواكبة استضافة كأس السوبر السعودي باستاد جابر الدولي — [الأنباء](https://www.alanba.com.kw/1390836) `Government & Politics`
-60. اللجنة "الوطنية لمكافحة الاتجار بالأشخاص"ناقشت مقترح "العدل" للربط الإلكتروني مع "القوى العاملة" بشأن الشكاوى العمالية — [الأنباء](https://www.alanba.com.kw/1390834) `Government & Politics`
-61. ماشطة ابنة فرعون — [الأنباء](https://www.alanba.com.kw/1390821) `Government & Politics`
-62. وزيرا دفاع السعودية والصين يبحثان تعزيز مسارات التعاون المشترك — [الأنباء](https://www.alanba.com.kw/1390840) `World & Region`
-63. وجهة نظر: الملكية الفكرية في قانون الدوائر الاقتصادية... اختصاص غير مكتمل — [الجريدة](https://www.aljarida.com/article/154465) `Economy & Business`
-64. هونغ كونغ تحتفي بموسم الأعياد بتجارب استثنائية — [الجريدة](https://www.aljarida.com/article/154466) `Economy & Business`
-65. «الأشغال» تغلق جزءاً من شارع المغيرة بن شعبة بالسالمية للصيانة — [الجريدة](https://www.aljarida.com/article/154429) `Government & Politics`
-66. «الاستئناف» تبرئ مواطنة ومواطناً من تهمة تزوير محرر رسمي وتلغي الحبس — [الرأي](https://www.alraimedia.com/article/10886936/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AA%D8%A8%D8%B1%D8%A6-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%88%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A7-%D9%85%D9%86-%D8%AA%D9%87%D9%85%D8%A9-%D8%AA%D8%B2%D9%88%D9%8A%D8%B1-%D9%85%D8%AD%D8%B1%D8%B1-%D8%B1%D8%B3%D9%85%D9%8A-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D8%A7%D9%84%D8%AD%D8%A8%D8%B3) `Security & Courts`
-67. «الصحة»: انخفاض معدل انتشار السمنة بين البالغين بمتوسط 0.14 نقطة مئوية سنوياً — [الجريدة](https://www.aljarida.com/article/154422) `Society & Services`
-68. سمو الأمير يهنئ محمد المنفي بذكرى استقلال بلاده: لليبيا وشعبها دوام التقدم والازدهار — [الرأي](https://www.alraimedia.com/article/10886932/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%85%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%8A%D9%87%D9%86%D8%A6-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%8A-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%84%D8%A7%D8%AF%D9%87-%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%B4%D8%B9%D8%A8%D9%87%D8%A7-%D8%AF%D9%88%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B2%D8%AF%D9%87%D8%A7%D8%B1) `Government & Politics`
-69. «الأرصاد»: طقس شديد البرودة ليلا في عطلة نهاية الأسبوع — [الرأي](https://www.alraimedia.com/article/10886931/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B7%D9%82%D8%B3-%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AF%D8%A9-%D9%84%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D8%B9%D8%B7%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9) `Society & Services`
-70. «الإطفاء» تنهي بنجاح خطتها لتأمين السوبر السعودي — [الرأي](https://www.alraimedia.com/article/10886930/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%AA%D9%86%D9%87%D9%8A-%D8%A8%D9%86%D8%AC%D8%A7%D8%AD-%D8%AE%D8%B7%D8%AA%D9%87%D8%A7-%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A) `Government & Politics`
-71. «التطبيقي» تطلق تحديثاً جديداً لتطبيقها الذكي — [الجريدة](https://www.aljarida.com/article/154413) `Government & Politics`
-72. ضعف الزخم وشح المحفزات يفرضان على البورصة أسبوعاً فاتراً — [الجريدة](https://www.aljarida.com/article/154467) `Economy & Business`
-73. النفط يستقر بعد استبعاد ترامب عملاً عسكرياً ضد إيران — [الجريدة](https://www.aljarida.com/article/154464) `Economy & Business`
-74. مجلس محافظة الجهراء يناقش مع بلدية الكويت ضوابط الارتدادات والزراعة في مناطق السكن الخاص والنموذجي — [الرأي](https://www.alraimedia.com/article/10886937/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D8%AC%D9%84%D8%B3-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D8%A7%D8%A1-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B9-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A) `Society & Services`
-75. وكيل «المالية» بحث وسفير باكستان توطيد أواصر التعاون الاقتصادي والمالي والاستثماري — [الجريدة](https://www.aljarida.com/article/154434) `Economy & Business`
-76. القيادة السياسية تهنئ رئيس المجلس الرئاسي الليبي بذكرى استقلال بلاده — [الجريدة](https://www.aljarida.com/article/154419) `Government & Politics`
-77. بيت التمويل الكويتي: ريادة رقمية عبر منصة KFH Home — [الجريدة](https://www.aljarida.com/article/154462) `Economy & Business`
-78. «بنك وربة» يختتم برنامج «رواد 7.0» — [الجريدة](https://www.aljarida.com/article/154461) `Economy & Business`
-79. ضعف الطلب يهدد صناديق العملات المشفرة الأميركية بموجة إغلاقات — [الجريدة](https://www.aljarida.com/article/154468) `Economy & Business`
-80. السعودية توقع اتفاقية تطوير وتشغيل مطار أبها الدولي الجديد لمدة 30 عاماً — [الجريدة](https://www.aljarida.com/article/154473) `Economy & Business`
-81. 6 ساعات سير في الفضاء لإصلاح تكييف المحطة الدولية — [الرأي](https://www.alraimedia.com/article/10887025/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/6-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%AA%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9) `Government & Politics`
-82. ترامب يعتزم توقيع تشريع يشدد القيود على صادرات الرقائق — [الرأي](https://www.alraimedia.com/article/10887024/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D9%8A%D8%B4%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82) `World & Region`
-83. اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأميركية — [الرأي](https://www.alraimedia.com/article/10887026/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AF%D9%81%D8%B9-10-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9) `World & Region`
-84. العبودي: أكثر من 700 مليون دولار خسرها العراق في أيام بسبب الهجمات على ناقلات النفط — [الرأي](https://www.alraimedia.com/article/10887022/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-700-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D8%B3%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7) `Economy & Business`
-85. بيت لحم تحيي عيد الميلاد وسط آمال بالسلام — [الرأي](https://www.alraimedia.com/article/10887021/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D9%8A%D8%AA-%D9%84%D8%AD%D9%85-%D8%AA%D8%AD%D9%8A%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%B3%D8%B7-%D8%A2%D9%85%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85) `Government & Politics`
-86. ترامب: روبيو يجري محادثات مع كوبا — [الرأي](https://www.alraimedia.com/article/10887020/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D8%AC%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7) `World & Region`
-87. وزير النقل الهندي: فقدان بحارين إثر إصابة ناقلة قبالة سلطنة عُمان — [الرأي](https://www.alraimedia.com/article/10887017/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A-%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D8%A8%D8%AD%D8%A7%D8%B1%D9%8A%D9%86-%D8%A5%D8%AB%D8%B1-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86) `World & Region`
-88. الإمارات ترحب بإعلان هدنة موقتة بين روسيا وأوكرانيا وتثمن الجهود الأميركية — [الرأي](https://www.alraimedia.com/article/10887018/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%87%D8%AF%D9%86%D8%A9-%D9%85%D9%88%D9%82%D8%AA%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%AA%D8%AB%D9%85%D9%86-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9) `World & Region`
+29. Asian markets mixed as US-China truce offsets chip tensions — [Kuwait Times](https://kuwaittimes.com/article/56158/business/asian-markets-mixed-as-us-china-truce-offsets-chip-tensions/) `Economy & Business`
+30. انعقاد جولة المفاوضات الأولى بين الكويت وباكستان بشأن الحماية المتبادلة للاستثمارات — [الأنباء](https://www.alanba.com.kw/1390787) `Economy & Business`
+31. على أوتار جيلين.. آيتاش وحفيده.. أمسية تجسد تواصل الأجيال بلغة الموسيقى — [الجريدة](https://www.aljarida.com/article/154502) `Government & Politics`
+32. وكيل وزارة العدل تترأس الاجتماع الـ28 للجنة الوطنية الدائمة لمكافحة الاتجار بالأشخاص وتهريب المهاجرين — [الجريدة](https://www.aljarida.com/article/154501) `Security & Courts`
+33. الطوائف المسيحية الغربية تحتفل بالميلاد — [الجريدة](https://www.aljarida.com/article/154497) `Government & Politics`
+34. الحويلة: تمكين.. «المعاقين» — [الرأي](https://www.alraimedia.com/article/10886954/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D9%84%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%82%D9%8A%D9%86) `Government & Politics`
+35. «الإطفاء» تختتم دورة «مكافحة حرائق الطائرات» للحرس الوطني — [الجريدة](https://www.aljarida.com/article/154472) `Government & Politics`
+36. «آراء للبحوث والاستشارات»: 65% يفضلون الهدية المفاجئة ولو رمزية — [الجريدة](https://www.aljarida.com/article/154469) `Government & Politics`
+37. الكويت تدين وتستنكر بشدة التفجير الذي وقع في إقليم خيبر بختونخوا شمال غرب باكستان — [الرأي](https://www.alraimedia.com/article/10886945/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%88%D9%82%D8%B9-%D9%81%D9%8A-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%AE%D9%8A%D8%A8%D8%B1-%D8%A8%D8%AE%D8%AA%D9%88%D9%86%D8%AE%D9%88%D8%A7-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86) `Government & Politics`
+38. السفير الشهاب يدشن عودة الدبلوماسية الكويتية لدمشق — [الجريدة](https://www.aljarida.com/article/154495) `Government & Politics`
+39. انفراجة تدريجية لأزمة الكثافات في مدارس المطلاع — [الجريدة](https://www.aljarida.com/article/154478) `Society & Services`
+40. سوق «الفقع» يستقبل زبائنه الأسبوع المقبل بحلة جديدة — [الجريدة](https://www.aljarida.com/article/154479) `Economy & Business`
+41. الزبيدي: مؤتمر «دور الإعلام في التنمية» 28 الجاري — [الجريدة](https://www.aljarida.com/article/154471) `Government & Politics`
+42. التشهير الإلكتروني: محكمة بلا قاضٍ — [الأنباء](https://www.alanba.com.kw/1390766) `Security & Courts`
+43. فتاوى معاصرة — [الأنباء](https://www.alanba.com.kw/1390745) `Government & Politics`
+44. إغلاق شارع المغيرة بن شعبة في السالمية حتى الأحد 27 الجاري — [الأنباء](https://www.alanba.com.kw/1390752) `Government & Politics`
+45. وكيل الحرس الوطني كرّم المقدم محمد عبدالله — [الأنباء](https://www.alanba.com.kw/1390760) `Government & Politics`
+46. مفتاح الجنة — [الأنباء](https://www.alanba.com.kw/1390747) `Government & Politics`
+47. الإنفاق من منظور الكتاب والسنة — [الأنباء](https://www.alanba.com.kw/1390746) `Government & Politics`
+48. الدكتور سليمان حزين في الكويت.. بقلم: د.يعقوب يوسف الغنيم — [الأنباء](https://www.alanba.com.kw/1390818) `Government & Politics`
+49. «الصحة» تنظم ضوابط الإذن الطبي — [الأنباء](https://www.alanba.com.kw/1390816) `Society & Services`
+50. ظاهرة «الواسطة» فوق القانون — [الأنباء](https://www.alanba.com.kw/1390768) `Government & Politics`
+51. وكيل «الصحة»: منظومة نقل المرضى والنقل الجوي أولوية لتعزيز جودة الرعاية — [الأنباء](https://www.alanba.com.kw/1390770) `Society & Services`
+52. البحرين والأردن: تضامن كامل مع الكويت فيما تتخذه من إجراءات للحفاظ على سيادتها وأمنها — [الأنباء](https://www.alanba.com.kw/1390755) `Government & Politics`
+53. رئيس الوزراء تسلم دعوة لحضور القمة العالمية للحكومات في الإمارات فبراير المقبل — [الأنباء](https://www.alanba.com.kw/1390758) `Government & Politics`
+54. «التطبيقي» توسّع خدماتها الرقمية وتُدخل الذكاء الاصطناعي في العملية التعليمية — [الأنباء](https://www.alanba.com.kw/1390762) `Society & Services`
+55. عرّفي طفلك رحلة الإسراء والمعراج — [الأنباء](https://www.alanba.com.kw/1390749) `Government & Politics`
+56. الإسراء والمعراج.. دعوة إلهية لرسول الإنسانية — [الأنباء](https://www.alanba.com.kw/1390748) `Government & Politics`
+57. البلدية: 250 عامل نظافة و19 آلية لمواكبة استضافة كأس السوبر السعودي باستاد جابر الدولي — [الأنباء](https://www.alanba.com.kw/1390836) `Government & Politics`
+58. اللجنة "الوطنية لمكافحة الاتجار بالأشخاص"ناقشت مقترح "العدل" للربط الإلكتروني مع "القوى العاملة" بشأن الشكاوى العمالية — [الأنباء](https://www.alanba.com.kw/1390834) `Government & Politics`
+59. ماشطة ابنة فرعون — [الأنباء](https://www.alanba.com.kw/1390821) `Government & Politics`
+60. China-US trade truce extended as Beijing repeats warnings on chip curbs — [Kuwait Times](https://kuwaittimes.com/article/56110/business/china-us-trade-truce-extended-as-beijing-repeats-warnings-on-chip-curbs/) `Economy & Business`
+61. وزيرا دفاع السعودية والصين يبحثان تعزيز مسارات التعاون المشترك — [الأنباء](https://www.alanba.com.kw/1390840) `World & Region`
+62. وجهة نظر: الملكية الفكرية في قانون الدوائر الاقتصادية... اختصاص غير مكتمل — [الجريدة](https://www.aljarida.com/article/154465) `Economy & Business`
+63. S Korea court orders SK chief Chey to pay $706m in alimony — [Kuwait Times](https://kuwaittimes.com/article/56134/business/s-korea-court-orders-sk-chief-chey-to-pay-706m-in-alimony/) `Economy & Business`
+64. Stocks get Christmas boost from US-China trade truce, dollar firm — [Kuwait Times](https://kuwaittimes.com/article/56133/business/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/) `Economy & Business`
+65. Will cyberattacks make cash king once again? — [Kuwait Times](https://kuwaittimes.com/article/56121/business/will-cyberattacks-make-cash-king-once-again/) `Economy & Business`
+66. هونغ كونغ تحتفي بموسم الأعياد بتجارب استثنائية — [الجريدة](https://www.aljarida.com/article/154466) `Economy & Business`
+67. الكويت تُدين وتستنكر تفجيراً انتحارياً بشمال غرب باكستان أسفر عن قتلى وإصابات — [الجريدة](https://www.aljarida.com/article/154433) `Government & Politics`
+68. «الأشغال» تغلق جزءاً من شارع المغيرة بن شعبة بالسالمية للصيانة — [الجريدة](https://www.aljarida.com/article/154429) `Government & Politics`
+69. «الاستئناف» تبرئ مواطنة ومواطناً من تهمة تزوير محرر رسمي وتلغي الحبس — [الرأي](https://www.alraimedia.com/article/10886936/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AA%D8%A8%D8%B1%D8%A6-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%88%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A7-%D9%85%D9%86-%D8%AA%D9%87%D9%85%D8%A9-%D8%AA%D8%B2%D9%88%D9%8A%D8%B1-%D9%85%D8%AD%D8%B1%D8%B1-%D8%B1%D8%B3%D9%85%D9%8A-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D8%A7%D9%84%D8%AD%D8%A8%D8%B3) `Security & Courts`
+70. «الصحة»: انخفاض معدل انتشار السمنة بين البالغين بمتوسط 0.14 نقطة مئوية سنوياً — [الجريدة](https://www.aljarida.com/article/154422) `Society & Services`
+71. سمو الأمير يهنئ محمد المنفي بذكرى استقلال بلاده: لليبيا وشعبها دوام التقدم والازدهار — [الرأي](https://www.alraimedia.com/article/10886932/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%85%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%8A%D9%87%D9%86%D8%A6-%D9%85%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%85%D9%86%D9%81%D9%8A-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A8%D9%84%D8%A7%D8%AF%D9%87-%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%B4%D8%B9%D8%A8%D9%87%D8%A7-%D8%AF%D9%88%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%B2%D8%AF%D9%87%D8%A7%D8%B1) `Government & Politics`
+72. «الأرصاد»: طقس شديد البرودة ليلا في عطلة نهاية الأسبوع — [الرأي](https://www.alraimedia.com/article/10886931/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B7%D9%82%D8%B3-%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AF%D8%A9-%D9%84%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D8%B9%D8%B7%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9) `Society & Services`
+73. «الإطفاء» تنهي بنجاح خطتها لتأمين السوبر السعودي — [الرأي](https://www.alraimedia.com/article/10886930/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%AA%D9%86%D9%87%D9%8A-%D8%A8%D9%86%D8%AC%D8%A7%D8%AD-%D8%AE%D8%B7%D8%AA%D9%87%D8%A7-%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A) `Government & Politics`
+74. «التطبيقي» تطلق تحديثاً جديداً لتطبيقها الذكي — [الجريدة](https://www.aljarida.com/article/154413) `Government & Politics`
+75. ضعف الزخم وشح المحفزات يفرضان على البورصة أسبوعاً فاتراً — [الجريدة](https://www.aljarida.com/article/154467) `Economy & Business`
+76. Singapore to charge Megaspeed — [Kuwait Times](https://kuwaittimes.com/article/56123/business/singapore-to-charge-megaspeed/) `Economy & Business`
+77. النفط يستقر بعد استبعاد ترامب عملاً عسكرياً ضد إيران — [الجريدة](https://www.aljarida.com/article/154464) `Economy & Business`
+78. مجلس محافظة الجهراء يناقش مع بلدية الكويت ضوابط الارتدادات والزراعة في مناطق السكن الخاص والنموذجي — [الرأي](https://www.alraimedia.com/article/10886937/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D8%AC%D9%84%D8%B3-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D8%A7%D8%A1-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B9-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A) `Society & Services`
+79. القيادة السياسية تهنئ رئيس المجلس الرئاسي الليبي بذكرى استقلال بلاده — [الجريدة](https://www.aljarida.com/article/154419) `Government & Politics`
+80. بيت التمويل الكويتي: ريادة رقمية عبر منصة KFH Home — [الجريدة](https://www.aljarida.com/article/154462) `Economy & Business`
+81. «بنك وربة» يختتم برنامج «رواد 7.0» — [الجريدة](https://www.aljarida.com/article/154461) `Economy & Business`
+82. ضعف الطلب يهدد صناديق العملات المشفرة الأميركية بموجة إغلاقات — [الجريدة](https://www.aljarida.com/article/154468) `Economy & Business`
+83. السعودية توقع اتفاقية تطوير وتشغيل مطار أبها الدولي الجديد لمدة 30 عاماً — [الجريدة](https://www.aljarida.com/article/154473) `Economy & Business`
+84. الرئيس الأميركي يتعهد بكشف سبب انفجار مصنع المتفجرات في صربيا — [الرأي](https://www.alraimedia.com/article/10887024/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B5%D8%B1%D8%A8%D9%8A%D8%A7) `Government & Politics`
+85. العبودي: أكثر من 700 مليون دولار خسرها العراق في أيام بسبب الهجمات على ناقلات النفط — [الرأي](https://www.alraimedia.com/article/10887022/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-700-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D8%B3%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7) `Economy & Business`
+86. بيت لحم تحيي عيد الميلاد وسط آمال بالسلام — [الرأي](https://www.alraimedia.com/article/10887021/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D9%8A%D8%AA-%D9%84%D8%AD%D9%85-%D8%AA%D8%AD%D9%8A%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%B3%D8%B7-%D8%A2%D9%85%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85) `Government & Politics`
+87. ترامب: روبيو يجري محادثات مع كوبا — [الرأي](https://www.alraimedia.com/article/10887020/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D8%AC%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7) `World & Region`
+88. وزير النقل الهندي: فقدان بحارين إثر إصابة ناقلة قبالة سلطنة عُمان — [الرأي](https://www.alraimedia.com/article/10887017/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A-%D9%81%D9%82%D8%AF%D8%A7%D9%86-%D8%A8%D8%AD%D8%A7%D8%B1%D9%8A%D9%86-%D8%A5%D8%AB%D8%B1-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86) `World & Region`
 
 ---
 
@@ -905,7 +900,7 @@ Carried by fewer outlets, ranked by reach. Links go to the primary source.
 
 Every article collected in this window, grouped by outlet. This is the raw record behind the briefing above.
 
-### الرأي — 90 articles
+### الرأي — 88 articles
 
 - 22:00 `latest` [الأمير يعزّي خادم الحرمين بوفاة الأميرة مشاعل آل سعود](https://www.alraimedia.com/article/10887001/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D9%8A%D8%B9%D8%B2%D9%8A-%D8%AE%D8%A7%D8%AF%D9%85-%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86-%D8%A8%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D8%A9-%D9%85%D8%B4%D8%A7%D8%B9%D9%84-%D8%A2%D9%84-%D8%B3%D8%B9%D9%88%D8%AF)
 - 15:22 `local` [«التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين دراسيين](https://www.alraimedia.com/article/10886941/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-18-%D8%A3%D9%84%D9%81-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%B7%D9%84%D8%A7%D8%A8%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%AC%D9%8A%D9%84-%D9%88%D8%B7%D9%86-%D8%B9%D9%84%D9%89-%D9%85%D8%AF%D9%89-%D8%B9%D8%A7%D9%85%D9%8A%D9%86-%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D9%8A%D9%86)
@@ -930,7 +925,6 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 22:00 `latest` [حصاد استثنائي لموارد «الوطني» البشرية 2026](https://www.alraimedia.com/article/10886975/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-2026)
 - 14:18 `local` [«الصحة» تدشّن سياسة موحدة للإخلاء والنقل الطبي الجوي](https://www.alraimedia.com/article/10886938/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%AF%D8%B4%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9-%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%84%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D8%A1-%D9%88%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%8A)
 - 22:00 `latest` [ماكرون يطالب بزشكيان بوقف «الأعمال العدائية» ضد فرنسا](https://www.alraimedia.com/article/10886984/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%B2%D8%B4%D9%83%D9%8A%D8%A7%D9%86-%D8%A8%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B6%D8%AF-%D9%81%D8%B1%D9%86%D8%B3%D8%A7)
-- 22:00 `latest` [السرهيد: يوم الأحمدي الرياضي نموذج في دعم ذوي الإعاقة](https://www.alraimedia.com/article/10886970/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%B1%D9%87%D9%8A%D8%AF-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D9%81%D9%8A-%D8%AF%D8%B9%D9%85-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)
 - 19:59 `local` [الحويلة: تمكين.. «المعاقين»](https://www.alraimedia.com/article/10886954/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D9%84%D8%A9-%D8%AA%D9%85%D9%83%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%82%D9%8A%D9%86)
 - 17:03 `local` [الكويت تدين وتستنكر بشدة التفجير الذي وقع في إقليم خيبر بختونخوا شمال غرب باكستان](https://www.alraimedia.com/article/10886945/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D9%88%D9%82%D8%B9-%D9%81%D9%8A-%D8%A5%D9%82%D9%84%D9%8A%D9%85-%D8%AE%D9%8A%D8%A8%D8%B1-%D8%A8%D8%AE%D8%AA%D9%88%D9%86%D8%AE%D9%88%D8%A7-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86)
 - 13:37 `local` [«الاستئناف» تبرئ مواطنة ومواطناً من تهمة تزوير محرر رسمي وتلغي الحبس](https://www.alraimedia.com/article/10886936/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%A6%D9%86%D8%A7%D9%81-%D8%AA%D8%A8%D8%B1%D8%A6-%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A9-%D9%88%D9%85%D9%88%D8%A7%D8%B7%D9%86%D8%A7-%D9%85%D9%86-%D8%AA%D9%87%D9%85%D8%A9-%D8%AA%D8%B2%D9%88%D9%8A%D8%B1-%D9%85%D8%AD%D8%B1%D8%B1-%D8%B1%D8%B3%D9%85%D9%8A-%D9%88%D8%AA%D9%84%D8%BA%D9%8A-%D8%A7%D9%84%D8%AD%D8%A8%D8%B3)
@@ -938,9 +932,7 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 11:27 `local` [«الأرصاد»: طقس شديد البرودة ليلا في عطلة نهاية الأسبوع](https://www.alraimedia.com/article/10886931/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B7%D9%82%D8%B3-%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%AF%D8%A9-%D9%84%D9%8A%D9%84%D8%A7-%D9%81%D9%8A-%D8%B9%D8%B7%D9%84%D8%A9-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9)
 - 10:23 `local` [«الإطفاء» تنهي بنجاح خطتها لتأمين السوبر السعودي](https://www.alraimedia.com/article/10886930/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%AA%D9%86%D9%87%D9%8A-%D8%A8%D9%86%D8%AC%D8%A7%D8%AD-%D8%AE%D8%B7%D8%AA%D9%87%D8%A7-%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A)
 - 14:21 `local` [مجلس محافظة الجهراء يناقش مع بلدية الكويت ضوابط الارتدادات والزراعة في مناطق السكن الخاص والنموذجي](https://www.alraimedia.com/article/10886937/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D8%AC%D9%84%D8%B3-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D8%B1%D8%A7%D8%A1-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D9%85%D8%B9-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%A7%D9%84%D8%A7%D8%B1%D8%AA%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC%D9%8A)
-- 06:13 `last-page` [6 ساعات سير في الفضاء لإصلاح تكييف المحطة الدولية](https://www.alraimedia.com/article/10887025/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/6-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%AA%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9)
-- 06:13 `world` [ترامب يعتزم توقيع تشريع يشدد القيود على صادرات الرقائق](https://www.alraimedia.com/article/10887024/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D9%8A%D8%B4%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82)
-- 05:54 `world` [اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأميركية](https://www.alraimedia.com/article/10887026/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AF%D9%81%D8%B9-10-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9)
+- 06:13 `latest` [الرئيس الأميركي يتعهد بكشف سبب انفجار مصنع المتفجرات في صربيا](https://www.alraimedia.com/article/10887024/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D9%84%D9%85%D8%AA%D9%81%D8%AC%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B5%D8%B1%D8%A8%D9%8A%D8%A7)
 - 04:53 `latest` [العبودي: أكثر من 700 مليون دولار خسرها العراق في أيام بسبب الهجمات على ناقلات النفط](https://www.alraimedia.com/article/10887022/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%AF%D9%8A-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-700-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D8%B3%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-%D8%A3%D9%8A%D8%A7%D9%85-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7)
 - 03:54 `latest` [بيت لحم تحيي عيد الميلاد وسط آمال بالسلام](https://www.alraimedia.com/article/10887021/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D9%8A%D8%AA-%D9%84%D8%AD%D9%85-%D8%AA%D8%AD%D9%8A%D9%8A-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%B3%D8%B7-%D8%A2%D9%85%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85)
 - 03:53 `latest` [ترامب: روبيو يجري محادثات مع كوبا](https://www.alraimedia.com/article/10887020/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%8A%D8%AC%D8%B1%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%B9-%D9%83%D9%88%D8%A8%D8%A7)
@@ -949,6 +941,8 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 01:45 `latest` [العراق ينفي وقوع قصف في «جرف الصخر»](https://www.alraimedia.com/article/10887016/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D9%86%D9%81%D9%8A-%D9%88%D9%82%D9%88%D8%B9-%D9%82%D8%B5%D9%81-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1)
 - 02:08 `latest` [البابا ليو يدعو إلى الوحدة في عالم «معقد»](https://www.alraimedia.com/article/10887019/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%D8%A7-%D9%84%D9%8A%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%B9%D9%82%D8%AF)
 - 05:29 `latest` [«التحالف» ينشر مشاهد استهداف إمدادات وتحشيدات الميليشيا الحوثية في تعز](https://www.alraimedia.com/article/10887023/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%A7%D9%87%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%88%D8%AA%D8%AD%D8%B4%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2)
+- 06:13 `last-page` [6 ساعات سير في الفضاء لإصلاح تكييف المحطة الدولية](https://www.alraimedia.com/article/10887025/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/6-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%AA%D9%83%D9%8A%D9%8A%D9%81-%D8%A7%D9%84%D9%85%D8%AD%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9)
+- 06:13 `world` [ترامب يعتزم توقيع تشريع يشدد القيود على صادرات الرقائق](https://www.alraimedia.com/article/10887024/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D8%AA%D8%B2%D9%85-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9-%D9%8A%D8%B4%D8%AF%D8%AF-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82)
 - 05:26 `world` [أردوغان يعلن نجاح الرحلة الأولى للنموذج التجريبي الجديد من المقاتلة «KAAN»](https://www.alraimedia.com/article/10887028/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D8%B1%D8%AF%D9%88%D8%BA%D8%A7%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D9%86%D8%AC%D8%A7%D8%AD-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%84%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A9-kaan)
 - 05:06 `world` [الرئيس الكوبي: نواصل رفع درجة التأهب وتعزيز جاهزية أجهزتنا الدفاعية](https://www.alraimedia.com/article/10887027/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D8%A8%D9%8A-%D9%86%D9%88%D8%A7%D8%B5%D9%84-%D8%B1%D9%81%D8%B9-%D8%AF%D8%B1%D8%AC%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D8%A8-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D8%A3%D8%AC%D9%87%D8%B2%D8%AA%D9%86%D8%A7-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%D9%8A%D8%A9)
 - 23:19 `latest` [«اللجنة الوطنية»: تعزيز التنسيق بين الجهات لمتابعة تنفيذ استراتيجية مكافحة الاتجار بالأشخاص وتهريب المهاجرين](https://www.alraimedia.com/article/10887015/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AC%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%88%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D9%8A%D9%86)
@@ -964,9 +958,6 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 22:00 `latest` [أبناء بالتزوير... و«ابن» على الورق](https://www.alraimedia.com/article/10886996/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D8%A8%D9%86-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%88%D8%B1%D9%82)
 - 22:00 `latest` [«كويتي 1960»... غير «كويتي 1990»](https://www.alraimedia.com/article/10886995/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%83%D9%88%D9%8A%D8%AA%D9%8A-1960-%D8%BA%D9%8A%D8%B1-%D9%83%D9%88%D9%8A%D8%AA%D9%8A-1990)
 - 22:00 `latest` [سقوط الأخ الأول... كشف 271 جنسية مزورة](https://www.alraimedia.com/article/10886994/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%A3%D8%AE-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%83%D8%B4%D9%81-271-%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D9%85%D8%B2%D9%88%D8%B1%D8%A9)
-- 22:00 `latest` [الالتزام بإرشادات السلامة البحرية ضرورة لحماية الأرواح وضمان رحلات آمنة](https://www.alraimedia.com/article/10886993/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%A8%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D8%A7%D8%AD-%D9%88%D8%B6%D9%85%D8%A7%D9%86-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%86%D8%A9)
-- 22:00 `latest` [كيف نعرف أن الطفل يمر بأزمة نفسية؟](https://www.alraimedia.com/article/10886991/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%83%D9%8A%D9%81-%D9%86%D8%B9%D8%B1%D9%81-%D8%A3%D9%86-%D8%A7%D9%84%D8%B7%D9%81%D9%84-%D9%8A%D9%85%D8%B1-%D8%A8%D8%A3%D8%B2%D9%85%D8%A9-%D9%86%D9%81%D8%B3%D9%8A%D8%A9)
-- 22:00 `latest` [كيف ينجو البعوض من المبيدات القاتلة؟](https://www.alraimedia.com/article/10886990/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%83%D9%8A%D9%81-%D9%8A%D9%86%D8%AC%D9%88-%D8%A7%D9%84%D8%A8%D8%B9%D9%88%D8%B6-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D8%AA%D9%84%D8%A9)
 - 22:00 `latest` [بعد فنزويلا... هل يخطط ترامب لتغيير النظام في كوبا بعملية عسكرية؟](https://www.alraimedia.com/article/10886988/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D8%B9%D8%AF-%D9%81%D9%86%D8%B2%D9%88%D9%8A%D9%84%D8%A7-%D9%87%D9%84-%D9%8A%D8%AE%D8%B7%D8%B7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D8%A8%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9)
 - 22:00 `latest` [بريطانيا تبحث العودة إلى الاتحاد الأوروبي](https://www.alraimedia.com/article/10886987/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A)
 - 22:00 `latest` [البحرين والإمارات... تنسيق مشترك وتعزيز التعاون وتوسيع الشراكات](https://www.alraimedia.com/article/10886986/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D9%85%D8%B4%D8%AA%D8%B1%D9%83-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%88%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A7%D8%AA)
@@ -977,28 +968,30 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 22:00 `latest` [«وربة» يرسخ الابتكار في تطوير العمل المصرفي](https://www.alraimedia.com/article/10886977/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%88%D8%B1%D8%A8%D8%A9-%D9%8A%D8%B1%D8%B3%D8%AE-%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D9%81%D9%8A-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%81%D9%8A)
 - 22:00 `latest` [غلاسنر مندهش من تراجع يونايتد](https://www.alraimedia.com/article/10886973/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%BA%D9%84%D8%A7%D8%B3%D9%86%D8%B1-%D9%85%D9%86%D8%AF%D9%87%D8%B4-%D9%85%D9%86-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF)
 - 22:00 `latest` [إيرادات «مليارية» لبرشلونة](https://www.alraimedia.com/article/10886972/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A5%D9%8A%D8%B1%D8%A7%D8%AF%D8%A7%D8%AA-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9)
-- 22:00 `latest` [ريتشارليسون إلى طرابزون سبور](https://www.alraimedia.com/article/10886971/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%B1%D9%8A%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D9%8A%D8%B3%D9%88%D9%86-%D8%A5%D9%84%D9%89-%D8%B7%D8%B1%D8%A7%D8%A8%D8%B2%D9%88%D9%86-%D8%B3%D8%A8%D9%88%D8%B1)
-- 22:00 `latest` [قطع 150 كم متعلقاً بين عربتي قطار فائق السرعة](https://www.alraimedia.com/article/10886989/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%82%D8%B7%D8%B9-150-%D9%83%D9%85-%D9%85%D8%AA%D8%B9%D9%84%D9%82%D8%A7-%D8%A8%D9%8A%D9%86-%D8%B9%D8%B1%D8%A8%D8%AA%D9%8A-%D9%82%D8%B7%D8%A7%D8%B1-%D9%81%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B3%D8%B1%D8%B9%D8%A9)
 - 22:00 `latest` [مدبولي: المواطن كان البطل في تحمل صعوبة الإصلاح الاقتصادي](https://www.alraimedia.com/article/10886985/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%B7%D9%84-%D9%81%D9%8A-%D8%AA%D8%AD%D9%85%D9%84-%D8%B5%D8%B9%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A)
 - 22:00 `latest` [كيف تحصّن بنوك الخليج والعالم بنيتها الرقمية أمام الهجمات السيبرانية عابرة الحدود؟](https://www.alraimedia.com/article/10886978/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%83%D9%8A%D9%81-%D8%AA%D8%AD%D8%B5%D9%86-%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A8%D9%86%D9%8A%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%B9%D8%A7%D8%A8%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF)
 - 22:00 `latest` [اختبار صعب لـ «سيتي» على أرض نيوكاسل](https://www.alraimedia.com/article/10886974/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%B5%D8%B9%D8%A8-%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D8%B1%D8%B6-%D9%86%D9%8A%D9%88%D9%83%D8%A7%D8%B3%D9%84)
-- 22:00 `latest` [فرنسا خالية من «إنفلونزا الطيور»](https://www.alraimedia.com/article/10886992/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B2%D8%A7-%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1)
+- 05:54 `world` [اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأميركية](https://www.alraimedia.com/article/10887026/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%AF%D9%81%D8%B9-10-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%84%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9)
 - 22:00 `latest` [سالفه](https://www.alraimedia.com/article/10887010/%D8%B3%D8%A7%D9%84%D9%81%D9%87/%D8%B3%D8%A7%D9%84%D9%81%D9%87)
+- 22:00 `last-page` [كيف ينجو البعوض من المبيدات القاتلة؟](https://www.alraimedia.com/article/10886990/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%83%D9%8A%D9%81-%D9%8A%D9%86%D8%AC%D9%88-%D8%A7%D9%84%D8%A8%D8%B9%D9%88%D8%B6-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D8%A7%D8%AA%D9%84%D8%A9)
+- 22:00 `last-page` [كيف نعرف أن الطفل يمر بأزمة نفسية؟](https://www.alraimedia.com/article/10886991/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%83%D9%8A%D9%81-%D9%86%D8%B9%D8%B1%D9%81-%D8%A3%D9%86-%D8%A7%D9%84%D8%B7%D9%81%D9%84-%D9%8A%D9%85%D8%B1-%D8%A8%D8%A3%D8%B2%D9%85%D8%A9-%D9%86%D9%81%D8%B3%D9%8A%D8%A9)
+- 22:00 `last-page` [الالتزام بإرشادات السلامة البحرية ضرورة لحماية الأرواح وضمان رحلات آمنة](https://www.alraimedia.com/article/10886993/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%A8%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D9%88%D8%A7%D8%AD-%D9%88%D8%B6%D9%85%D8%A7%D9%86-%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A2%D9%85%D9%86%D8%A9)
 - 21:47 `last-page` [حولي.. ضبط متهمَين بـ «شبو» و«هيروين»](https://www.alraimedia.com/article/10887011/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A%D8%A9/%D8%AD%D9%88%D9%84%D9%8A-%D8%B6%D8%A8%D8%B7-%D9%85%D8%AA%D9%87%D9%85%D9%8A%D9%86-%D8%A8-%D8%B4%D8%A8%D9%88-%D9%88%D9%87%D9%8A%D8%B1%D9%88%D9%8A%D9%86)
 - 21:32 `last-page` [310 إجراءات في حملة أمنية موسعة بصباح السالم.. وضبط 24 مخالف إقامة](https://www.alraimedia.com/article/10886957/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/310-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%AD%D9%85%D9%84%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%85%D9%88%D8%B3%D8%B9%D8%A9-%D8%A8%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%B3%D8%A7%D9%84%D9%85-%D9%88%D8%B6%D8%A8%D8%B7-24-%D9%85%D8%AE%D8%A7%D9%84%D9%81-%D8%A5%D9%82%D8%A7%D9%85%D8%A9)
 - 19:55 `world` [تركيا تعلن بدء إجراءات تخليها عن «إس-400»](https://www.alraimedia.com/article/10886952/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%AF%D8%A1-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AA%D8%AE%D9%84%D9%8A%D9%87%D8%A7-%D8%B9%D9%86-%D8%A5%D8%B3-400)
 - 19:05 `world` [سوريا.. قتلى وجرحى بانفجار يهز حي المزة](https://www.alraimedia.com/article/10886950/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%82%D8%AA%D9%84%D9%89-%D9%88%D8%AC%D8%B1%D8%AD%D9%89-%D8%A8%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%8A%D9%87%D8%B2-%D8%AD%D9%8A-%D8%A7%D9%84%D9%85%D8%B2%D8%A9)
 - 18:58 `world` [قلق متزايد في كوبا وسط تقارير عن تحرك عسكري أميركي محتمل](https://www.alraimedia.com/article/10886949/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%82%D9%84%D9%82-%D9%85%D8%AA%D8%B2%D8%A7%D9%8A%D8%AF-%D9%81%D9%8A-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%B3%D8%B7-%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B9%D9%86-%D8%AA%D8%AD%D8%B1%D9%83-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%85%D8%AD%D8%AA%D9%85%D9%84)
+- 22:00 `last-page` [قطع 150 كم متعلقاً بين عربتي قطار فائق السرعة](https://www.alraimedia.com/article/10886989/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%82%D8%B7%D8%B9-150-%D9%83%D9%85-%D9%85%D8%AA%D8%B9%D9%84%D9%82%D8%A7-%D8%A8%D9%8A%D9%86-%D8%B9%D8%B1%D8%A8%D8%AA%D9%8A-%D9%82%D8%B7%D8%A7%D8%B1-%D9%81%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B3%D8%B1%D8%B9%D8%A9)
 - 18:08 `last-page` [أشهر المعالم التاريخية والحضارية حول العالم تلتقي في «بوليفارد وورلد» بموسم الرياض](https://www.alraimedia.com/article/10886946/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A3%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AD%D8%B6%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D9%84%D8%AA%D9%82%D9%8A-%D9%81%D9%8A-%D8%A8%D9%88%D9%84%D9%8A%D9%81%D8%A7%D8%B1%D8%AF-%D9%88%D9%88%D8%B1%D9%84%D8%AF-%D8%A8%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6)
+- 22:00 `last-page` [فرنسا خالية من «إنفلونزا الطيور»](https://www.alraimedia.com/article/10886992/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A5%D9%86%D9%81%D9%84%D9%88%D9%86%D8%B2%D8%A7-%D8%A7%D9%84%D8%B7%D9%8A%D9%88%D8%B1)
 - 15:03 `last-page` [«التمييز» تقضي بحبس ضابط وعسكريينِ و3 «بدون» 3 سنوات و4 أشهر بتهمة دس مخدرات في مركبة وافد](https://www.alraimedia.com/article/10886940/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D9%85%D9%8A%D9%8A%D8%B2-%D8%AA%D9%82%D8%B6%D9%8A-%D8%A8%D8%AD%D8%A8%D8%B3-%D8%B6%D8%A7%D8%A8%D8%B7-%D9%88%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D9%883-%D8%A8%D8%AF%D9%88%D9%86-3-%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%884-%D8%A3%D8%B4%D9%87%D8%B1-%D8%A8%D8%AA%D9%87%D9%85%D8%A9-%D8%AF%D8%B3-%D9%85%D8%AE%D8%AF%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D9%88%D8%A7%D9%81%D8%AF)
-- 08:15 `world` [بكين تؤكد تمديد الهدنة التجارية مع واشنطن حتى 10 يوليو](https://www.alraimedia.com/article/10886927/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D9%83%D9%8A%D9%86-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D8%B9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AD%D8%AA%D9%89-10-%D9%8A%D9%88%D9%84%D9%8A%D9%88)
 - 22:00 `opinion` [المناهج الدراسية... فيلم رعب!](https://www.alraimedia.com/article/10886958/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%87%D8%AC-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A%D9%84%D9%85-%D8%B1%D8%B9%D8%A8)
 - 22:00 `opinion` [من هناك بدأت!](https://www.alraimedia.com/article/10886959/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%85%D9%86-%D9%87%D9%86%D8%A7%D9%83-%D8%A8%D8%AF%D8%A3%D8%AA)
 - 22:00 `opinion` [ملفات إبستين الجنسية توحد «الجمهوري» و«الديمقراطي» ضد «فيتو» ترامب](https://www.alraimedia.com/article/10886960/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A5%D8%A8%D8%B3%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%AA%D9%88%D8%AD%D8%AF-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A-%D8%B6%D8%AF-%D9%81%D9%8A%D8%AA%D9%88-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8)
 - 22:00 `opinion` [اليمن في الواجهة مجدداً](https://www.alraimedia.com/article/10886961/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7)
 - 22:00 `opinion` [رسالة إلى دروازة الشامية](https://www.alraimedia.com/article/10886962/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A5%D9%84%D9%89-%D8%AF%D8%B1%D9%88%D8%A7%D8%B2%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A%D8%A9)
 
-### الجريدة — 87 articles
+### الجريدة — 86 articles
 
 - 14:29 `local` [القيادة السياسية تعزي خادم الحرمين الشريفين بوفاة الأميرة مشاعل آل سعود](https://www.aljarida.com/article/154431)
 - 15:09 `local` [18 ألف مشاركة طلابية في «جيل وطن: جيل واعٍ وجاهز ومسؤول» على مدى عامين](https://www.aljarida.com/article/154432)
@@ -1028,19 +1021,18 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 21:35 `local` [الطوائف المسيحية الغربية تحتفل بالميلاد](https://www.aljarida.com/article/154497)
 - 19:38 `local` [«الإطفاء» تختتم دورة «مكافحة حرائق الطائرات» للحرس الوطني](https://www.aljarida.com/article/154472)
 - 19:21 `local` [«آراء للبحوث والاستشارات»: 65% يفضلون الهدية المفاجئة ولو رمزية](https://www.aljarida.com/article/154469)
-- 15:45 `local` [الكويت تُدين وتستنكر تفجيراً انتحارياً بشمال غرب باكستان أسفر عن قتلى وإصابات](https://www.aljarida.com/article/154433)
 - 21:33 `local` [السفير الشهاب يدشن عودة الدبلوماسية الكويتية لدمشق](https://www.aljarida.com/article/154495)
 - 19:56 `local` [انفراجة تدريجية لأزمة الكثافات في مدارس المطلاع](https://www.aljarida.com/article/154478)
 - 19:58 `local` [سوق «الفقع» يستقبل زبائنه الأسبوع المقبل بحلة جديدة](https://www.aljarida.com/article/154479)
 - 19:37 `local` [الزبيدي: مؤتمر «دور الإعلام في التنمية» 28 الجاري](https://www.aljarida.com/article/154471)
 - 21:42 `economy` [وجهة نظر: الملكية الفكرية في قانون الدوائر الاقتصادية... اختصاص غير مكتمل](https://www.aljarida.com/article/154465)
 - 19:06 `economy` [هونغ كونغ تحتفي بموسم الأعياد بتجارب استثنائية](https://www.aljarida.com/article/154466)
+- 15:45 `local` [الكويت تُدين وتستنكر تفجيراً انتحارياً بشمال غرب باكستان أسفر عن قتلى وإصابات](https://www.aljarida.com/article/154433)
 - 14:23 `local` [«الأشغال» تغلق جزءاً من شارع المغيرة بن شعبة بالسالمية للصيانة](https://www.aljarida.com/article/154429)
 - 13:08 `local` [«الصحة»: انخفاض معدل انتشار السمنة بين البالغين بمتوسط 0.14 نقطة مئوية سنوياً](https://www.aljarida.com/article/154422)
 - 10:06 `local` [«التطبيقي» تطلق تحديثاً جديداً لتطبيقها الذكي](https://www.aljarida.com/article/154413)
 - 19:16 `economy` [ضعف الزخم وشح المحفزات يفرضان على البورصة أسبوعاً فاتراً](https://www.aljarida.com/article/154467)
 - 19:00 `economy` [النفط يستقر بعد استبعاد ترامب عملاً عسكرياً ضد إيران](https://www.aljarida.com/article/154464)
-- 15:48 `economy` [وكيل «المالية» بحث وسفير باكستان توطيد أواصر التعاون الاقتصادي والمالي والاستثماري](https://www.aljarida.com/article/154434)
 - 12:11 `local` [القيادة السياسية تهنئ رئيس المجلس الرئاسي الليبي بذكرى استقلال بلاده](https://www.aljarida.com/article/154419)
 - 18:58 `economy` [بيت التمويل الكويتي: ريادة رقمية عبر منصة KFH Home](https://www.aljarida.com/article/154462)
 - 18:57 `economy` [«بنك وربة» يختتم برنامج «رواد 7.0»](https://www.aljarida.com/article/154461)
@@ -1048,6 +1040,7 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 19:38 `economy` [السعودية توقع اتفاقية تطوير وتشغيل مطار أبها الدولي الجديد لمدة 30 عاماً](https://www.aljarida.com/article/154473)
 - 13:46 `economy` [مجلس الذهب العالمي يتوقع ارتفاع أسعار المعدن الأصفر 20% خلال 2027](https://www.aljarida.com/article/154426)
 - 09:55 `economy` [ترامب: أكبر مشكلة نواجهها ليست الصين بل «الاحتياطي الفيدرالي»](https://www.aljarida.com/article/154412)
+- 15:48 `economy` [وكيل «المالية» بحث وسفير باكستان توطيد أواصر التعاون الاقتصادي والمالي والاستثماري](https://www.aljarida.com/article/154434)
 - 11:37 `economy` [«دلّال» التطبيق العقاري الأكثر تحميلاً بالكويت](https://www.aljarida.com/article/154418)
 - 10:56 `economy` [بدء أعمال مشروع «نفط الكويت» لتطوير مرافق التصدير بـ979 مليون دولار](https://www.aljarida.com/article/154416)
 - 09:16 `economy` [بعد موجة إلغاء طلبيات.. «إنفيديا» تواجه تخمة في سوق الرقائق المستعملة](https://www.aljarida.com/article/154409)
@@ -1076,7 +1069,6 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 21:41 `opinion` [قراءة في مشروع إصلاح منظومة التعليم... تصوّر ينتظر قراراً (6 - 8)](https://www.aljarida.com/article/154477)
 - 21:35 `opinion` [قصيدة: الشيخ عبدالرحمن الشاغوري (1914 - 2004) م (851 -914 هـ) ​](https://www.aljarida.com/article/154439)
 - 21:34 `opinion` [في تلال بلوشستان... ثروة من الذهب والعنف *](https://www.aljarida.com/article/154445)
-- 07:56 `world` [نيبال: ارتفاع قتلى فيضانات إلى 4568 شخصاً](https://www.aljarida.com/article/154408)
 - 21:36 `opinion` [زمن الغُربة!](https://www.aljarida.com/article/154457)
 - 21:44 `opinion` [درايش: يوم طاحت نجمتين](https://www.aljarida.com/article/154491)
 - 21:34 `opinion` [الطريق الثالث لجي دي فانس *](https://www.aljarida.com/article/154444)
@@ -1113,7 +1105,6 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 18:30 `kuwait` [«الصحة» تعلن عن تحوّل إيجابي في اتجاهات السمنة لدى البالغين بالكويت](https://www.alanba.com.kw/1390763)
 - 18:30 `kuwait` [وزير التربية بحث انضمام المدن الكويتية إلى شبكة اليونسكو للمدن الإبداعية](https://www.alanba.com.kw/1390753)
 - 20:02 `kuwait` [جامعة الكويت: "جوجل كلاود" تبرز جهود الجامعة بتوظيف تقنيات الذكاء الاصطناعي والحوسبة السحابية](https://www.alanba.com.kw/1390835)
-- 18:38 `sport` [«البارالمبية الكويتية»: يوم الأحمدي الرياضي نموذج للشراكة الوطنية في دعم ذوي الإعاقة](https://www.alanba.com.kw/1390823)
 - 18:30 `sport` [الجلاهمة: تشريف سمو ولي العهد نهائي السوبر السعودي تتويج لنجاح البطولة](https://www.alanba.com.kw/1390798)
 - 18:30 `sport` [فهد الناصر: تشريف سمو ولي العهد نهائي السوبر السعودي مصدر فخر واعتزاز](https://www.alanba.com.kw/1390800)
 - 11:38 `sport` [فهد الناصر: تشريف سمو ولي العهد نهائي السوبر السعودي مصدر فخر واعتزاز](https://www.alanba.com.kw/1390726)
@@ -1152,6 +1143,7 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 10:32 `world` [محطة الفضاء تفقد إحدى دائرتي تبريدها... ورائدان يخرجان لإصلاحها عشية الميلاد](https://www.alanba.com.kw/1390720)
 - 18:30 `sport` [بشار عبدالله: دعم لا محدود من القيادة السياسية للقطاع الرياضي](https://www.alanba.com.kw/1390799)
 - 11:41 `sport` [بشار عبدالله: دعم لا محدود من القيادة السياسية للقطاع الرياضي](https://www.alanba.com.kw/1390727)
+- 18:38 `sport` [«البارالمبية الكويتية»: يوم الأحمدي الرياضي نموذج للشراكة الوطنية في دعم ذوي الإعاقة](https://www.alanba.com.kw/1390823)
 - 18:30 `sport` [«أزرق الفروانية» إلى نهائي «أغلى الكؤوس»](https://www.alanba.com.kw/1390796)
 - 18:30 `sport` [قبازرد يقفز 58 مرتبة في تصنيف التنس العالمي](https://www.alanba.com.kw/1390801)
 - 19:01 `sport` [الكويت يبلغ نهائي كأس سمو الأمير بفوزه على الفحيحيل](https://www.alanba.com.kw/1390832)
@@ -1160,17 +1152,10 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 ### Arab Times — 34 articles
 
 - 02:00 `latest` [Five Arrested in Four Kuwait Drug Cases; 7,000 Captagon Pills Seized](https://www.arabtimesonline.com/news/five-arrested-in-four-kuwait-drug-cases-7000-captagon-pills-seized/)
+- 16:34 `latest` [Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns: Here's What You Should Know](https://www.arabtimesonline.com/news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-concerns-heres-what-you-should-know/)
 - 01:05 `latest` [Kuwait sees positive shift in obesity among adults](https://www.arabtimesonline.com/news/kuwait-sees-positive-shift-in-obesity-among-adults/)
-- 00:04 `kuwait` [Kuwait security aces Saudi Super Cup final](https://www.arabtimesonline.com/news/kuwait-security-aces-saudi-super-cup-final/)
-- 19:52 `latest` [Al-Mutairi: Saudi Super Cup highlights Kuwait-Saudi brotherly ties](https://www.arabtimesonline.com/news/al-mutairi-saudi-super-cup-highlights-kuwait-saudi-brotherly-ties/)
-- 00:57 `kuwait` [Info Ministry urges expat employees to update ‘iqama’ details via eHub](https://www.arabtimesonline.com/news/info-ministry-urges-expat-employees-to-update-iqama-details-via-ehub/)
-- 00:56 `kuwait` [UAE, Jordan back Kuwait after Daesh, Qaeda arrests](https://www.arabtimesonline.com/news/uae-jordan-back-kuwait-after-daesh-qaeda-arrests/)
-- 00:46 `kuwait` [A chilling 2°C awaits Kuwait](https://www.arabtimesonline.com/news/a-chilling-2c-awaits-kuwait/)
-- 00:11 `kuwait` [Bishop Berardi Calls for Peace Amid Regional Crisis in Christmas Message](https://www.arabtimesonline.com/news/bishop-berardi-calls-for-peace-amid-regional-crisis-in-christmas-message/)
-- 00:00 `kuwait` [PAM Reviews Indemnity Fund and Smart Recruitment Project](https://www.arabtimesonline.com/news/pam-reviews-indemnity-fund-and-smart-recruitment-project/)
 - 09:21 `latest` [Gaza's Christians Mark Fourth Christmas Amid War as Community Shrinks to 537](https://www.arabtimesonline.com/news/gazas-christians-mark-fourth-christmas-amid-war-as-community-shrinks-to-537/)
 - 09:08 `latest` [Italy Sees Sharp Rise in Flu and COVID-19 as Respiratory Infections Hit 5.5 Million](https://www.arabtimesonline.com/news/italy-sees-sharp-rise-in-flu-and-covid-19-as-respiratory-infections-hit-55-million/)
-- 20:17 `kuwait` [Kuwait air defenses intercepting hostile drones, Army says](https://www.arabtimesonline.com/news/kuwait-air-defenses-intercepting-hostile-drones-army-says/)
 - 02:04 `latest` [Kuwait Court Sentences Social Media Influencer to 6 Months for Insulting Lawyers](https://www.arabtimesonline.com/news/kuwait-court-sentences-social-media-influencer-to-6-months-for-insulting-lawyers/)
 - 01:53 `latest` [Iran Claims It Shot Down US Drone Near Qeshm Island](https://www.arabtimesonline.com/news/iran-claims-it-shot-down-us-drone-near-qeshm-island/)
 - 01:49 `latest` [India condemns tanker attack off Oman; two Indian sailors missing](https://www.arabtimesonline.com/news/india-condemns-tanker-attack-off-oman-two-indian-sailors-missing/)
@@ -1179,45 +1164,49 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - 01:15 `latest` [PAAET racing toward digital shift](https://www.arabtimesonline.com/news/paaet-racing-toward-digital-shift/)
 - 01:11 `latest` [KFAED inks KD 31.25m loan deal for hospital in Oman](https://www.arabtimesonline.com/news/kfaed-inks-kd-3125m-loan-deal-for-hospital-in-oman/)
 - 01:01 `latest` [Kuwait, Pakistan to promote trade and investment](https://www.arabtimesonline.com/news/kuwait-pakistan-to-promote-trade-and-investment/)
+- 00:57 `latest` [Info Ministry urges expat employees to update ‘iqama’ details via eHub](https://www.arabtimesonline.com/news/info-ministry-urges-expat-employees-to-update-iqama-details-via-ehub/)
+- 00:56 `latest` [UAE, Jordan back Kuwait after Daesh, Qaeda arrests](https://www.arabtimesonline.com/news/uae-jordan-back-kuwait-after-daesh-qaeda-arrests/)
+- 00:46 `latest` [A chilling 2°C awaits Kuwait](https://www.arabtimesonline.com/news/a-chilling-2c-awaits-kuwait/)
+- 00:04 `latest` [Kuwait security aces Saudi Super Cup final](https://www.arabtimesonline.com/news/kuwait-security-aces-saudi-super-cup-final/)
+- 19:52 `latest` [Al-Mutairi: Saudi Super Cup highlights Kuwait-Saudi brotherly ties](https://www.arabtimesonline.com/news/al-mutairi-saudi-super-cup-highlights-kuwait-saudi-brotherly-ties/)
+- 00:11 `latest` [Bishop Berardi Calls for Peace Amid Regional Crisis in Christmas Message](https://www.arabtimesonline.com/news/bishop-berardi-calls-for-peace-amid-regional-crisis-in-christmas-message/)
+- 00:00 `latest` [PAM Reviews Indemnity Fund and Smart Recruitment Project](https://www.arabtimesonline.com/news/pam-reviews-indemnity-fund-and-smart-recruitment-project/)
 - 23:45 `latest` [Sabah Al-Salem Security Sweep Nets Wanted Individuals and 310 Violations and Actions](https://www.arabtimesonline.com/news/sabah-al-salem-security-sweep-nets-wanted-individuals-and-310-violations-and-actions/)
-- 23:57 `latest` [25th Dec](https://www.arabtimesonline.com/news/25th-dec-2026-arab-times-kuwait-epaper/)
 - 23:19 `latest` [They Cut Wild Plants for KD 8 a Bag – Their Car Got Crushed!](https://www.arabtimesonline.com/news/they-cut-wild-plants-for-kd-8-a-bag-their-car-got-crushed/)
+- 20:17 `latest` [Kuwait air defenses intercepting hostile drones, Army says](https://www.arabtimesonline.com/news/kuwait-air-defenses-intercepting-hostile-drones-army-says/)
 - 20:01 `latest` [Al-Jalahma: Crown Prince's presence crowns Saudi Super Cup success](https://www.arabtimesonline.com/news/al-jalahma-crown-princes-presence-crowns-saudi-super-cup-success/)
 - 19:56 `latest` [Kuwait is all set for the international shooting championship](https://www.arabtimesonline.com/news/kuwait-is-all-set-for-the-international-shooting-championship/)
 - 19:45 `latest` [Al-Roumi hails growing success of Arabian horse races](https://www.arabtimesonline.com/news/al-roumi-hails-growing-success-of-arabian-horse-races/)
 - 16:45 `latest` [Kuwaiti Man Walks Free in Wife-Beating Case Over Two-Year-Old Son](https://www.arabtimesonline.com/news/kuwaiti-man-walks-free-in-wife-beating-case-over-two-year-old-son/)
 - 23:37 `latest` [Hawally Patrols Net Two Suspects; 98 Sachets of Drugs Seized](https://www.arabtimesonline.com/news/hawally-patrols-net-two-suspects-98-sachets-of-drugs-seized/)
-- 16:34 `latest` [Dutch Court Bans Meta Smart Glasses Sales Over Privacy Concerns: Here's What You Should Know](https://www.arabtimesonline.com/news/dutch-court-bans-meta-smart-glasses-sales-over-privacy-concerns-heres-what-you-should-know/)
+- 23:57 `latest` [25th Dec](https://www.arabtimesonline.com/news/25th-dec-2026-arab-times-kuwait-epaper/)
 - 17:07 `latest` [Kuwait Police Officer, Two Personnel Jailed for Planting Drugs in Expat's Car](https://www.arabtimesonline.com/news/kuwait-police-officer-two-personnel-jailed-for-planting-drugs-in-expats-car/)
 - 11:55 `latest` [Bangladesh Seeks Halt to Indian Freight Trains Amid Hasina Return Tensions](https://www.arabtimesonline.com/news/bangladesh-seeks-halt-to-indian-freight-trains-amid-hasina-return-tensions/)
 - 11:39 `latest` [Indian Bus Driver Shot Dead by Singapore Police After 2 hrs. Bus Chase](https://www.arabtimesonline.com/news/indian-bus-driver-shot-dead-by-singapore-police-after-2-hrs-bus-chase/)
 - 11:31 `latest` [Afghanistan Claims Strikes on Pakistani Facility as Tensions Escalate](https://www.arabtimesonline.com/news/afghanistan-claims-strikes-on-pakistani-facility-as-tensions-escalate/)
 - 11:27 `latest` [Tanker struck by unknown projectile off Oman’s Shinas coast](https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-omans-shinas-coast/)
 
-### Kuwait Times — 22 articles
+### Kuwait Times — 19 articles
 
+- 20:42 `business` [Meta ordered to halt sales of its smart glasses in the Netherlands](https://kuwaittimes.com/article/56135/business/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands/)
 - 12:34 `latest` [Kuwait among five countries showing drop in adult obesity: WHO data](https://kuwaittimes.com/article/56114/kuwait/kuwait-among-five-countries-showing-drop-in-adult-obesity-who-data/)
-- 21:24 `top-stories` [Bethlehem celebrates Christmas with hopes for post-war turnaround](https://kuwaittimes.com/article/56141/top-stories/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/)
-- 20:47 `top-stories` [Ukraine reports lull in strikes on first day of Christmas truce](https://kuwaittimes.com/article/56137/top-stories/ukraine-reports-lull-in-strikes-on-first-day-of-christmas-truce/)
-- 20:44 `top-stories` [Nepal counts human cost of UN peacekeeping after Zionist strike](https://kuwaittimes.com/article/56136/top-stories/nepal-counts-human-cost-of-un-peacekeeping-after-zionist-strike/)
+- 07:17 `business` [Japan's Cabinet approves record budget for fiscal 2027](https://kuwaittimes.com/article/56164/business/japans-cabinet-approves-record-budget-for-fiscal-2027/)
+- 06:43 `business` [Asian markets mixed as US-China truce offsets chip tensions](https://kuwaittimes.com/article/56158/business/asian-markets-mixed-as-us-china-truce-offsets-chip-tensions/)
+- 19:09 `business` [How could US chip laws impact China and global trade?](https://kuwaittimes.com/article/56122/business/how-could-us-chip-laws-impact-china-and-global-trade/)
+- 09:56 `latest` [China-US trade truce extended as Beijing repeats warnings on chip curbs](https://kuwaittimes.com/article/56110/business/china-us-trade-truce-extended-as-beijing-repeats-warnings-on-chip-curbs/)
+- 20:38 `business` [S Korea court orders SK chief Chey to pay $706m in alimony](https://kuwaittimes.com/article/56134/business/s-korea-court-orders-sk-chief-chey-to-pay-706m-in-alimony/)
+- 20:36 `business` [Stocks get Christmas boost from US-China trade truce, dollar firm](https://kuwaittimes.com/article/56133/business/stocks-get-christmas-boost-from-us-china-trade-truce-dollar-firm/)
+- 19:08 `business` [Will cyberattacks make cash king once again?](https://kuwaittimes.com/article/56121/business/will-cyberattacks-make-cash-king-once-again/)
+- 19:11 `business` [Singapore to charge Megaspeed](https://kuwaittimes.com/article/56123/business/singapore-to-charge-megaspeed/)
 - 13:17 `latest` [Illegal residents agency, Customs discuss faster transactions](https://kuwaittimes.com/article/56118/kuwait/illegal-residents-agency-customs-discuss-faster-transactions/)
 - 13:15 `latest` [Suicide bomber kills at least 18 at funeral in northwest Pakistan](https://kuwaittimes.com/article/56117/world/suicide-bomber-kills-at-least-18-at-funeral-in-northwest-pakistan/)
 - 12:38 `latest` [Cold to very cold weekend ahead, with chances of frost, fog and light rain](https://kuwaittimes.com/article/56116/kuwait/cold-to-very-cold-weekend-ahead-with-chances-of-frost-fog-and-light-rain/)
 - 12:35 `latest` [Kuwaiti Amiri Guard, Jordanian Royal Guard conclude Nashama Shields 4 exercise](https://kuwaittimes.com/article/56115/kuwait/kuwaiti-amiri-guard-jordanian-royal-guard-conclude-nashama-shields-4-exercise/)
 - 12:24 `latest` [Malaysia's king orders ministers to stay in office to 'ensure stability'](https://kuwaittimes.com/article/56113/world/malaysias-king-orders-ministers-to-stay-in-office-to-ensure-stability/)
 - 10:00 `latest` [Two more executives arrested over deadly Indian coal mine blast](https://kuwaittimes.com/article/56111/world/two-more-executives-arrested-over-deadly-indian-coal-mine-blast/)
-- 09:56 `latest` [China-US trade truce extended as Beijing repeats warnings on chip curbs](https://kuwaittimes.com/article/56110/business/china-us-trade-truce-extended-as-beijing-repeats-warnings-on-chip-curbs/)
 - 08:48 `latest` [Today in Kuwait's history](https://kuwaittimes.com/article/56109/kuwait/today-in-kuwaits-history/)
-- 08:10 `latest` [Coalition intercepts Houthi drones and ballistic missile fired at Saudi Arabia](https://kuwaittimes.com/article/56108/world/coalition-intercepts-houthi-drones-and-ballistic-missile-fired-at-saudi-arabia/)
-- 08:06 `latest` [At least 25 miners rescued from flooded Bolivian gold mine](https://kuwaittimes.com/article/56107/world/at-least-25-miners-rescued-from-flooded-bolivian-gold-mine/)
-- 07:57 `latest` [US military drills off Cuba stoke Christmas tensions as UN urges calm](https://kuwaittimes.com/article/56105/world/us-military-drills-off-cuba-stoke-christmas-tensions-as-un-urges-calm/)
-- 07:53 `latest` [Peru mudslide death toll rises to 54 as dozens remain missing](https://kuwaittimes.com/article/56104/world/peru-mudslide-death-toll-rises-to-54-as-dozens-remain-missing/)
-- 07:51 `latest` [Catherine Pollard sworn in as interim UN secretary-general](https://kuwaittimes.com/article/56103/world/catherine-pollard-sworn-in-as-interim-un-secretary-general/)
-- 07:49 `latest` [Pakistani strikes kill civilians in Afghanistan's Paktika, Kabul retaliates](https://kuwaittimes.com/article/56102/world/pakistani-strikes-kill-civilians-in-afghanistans-paktika-kabul-retaliates/)
-- 07:47 `latest` [Brazil police say they foiled attack plot ahead of Lula's inauguration](https://kuwaittimes.com/article/56101/world/brazil-police-say-they-foiled-attack-plot-ahead-of-lulas-inauguration/)
 - 13:17 `latest` [Health undersecretary: Organizing patient, air transport a priority to enhance healthcare quality](https://kuwaittimes.com/article/56119/kuwait/health-undersecretary-organizing-patient-air-transport-a-priority-to-enhance-healthcare-quality/)
 - 12:18 `latest` [In Bethlehem, wall mural shows Mary in Palestinian keffiyeh](https://kuwaittimes.com/article/56112/world/in-bethlehem-wall-mural-shows-mary-in-palestinian-keffiyeh/)
-- 08:01 `latest` [Storms snarl US holiday travel on busiest flying day of year](https://kuwaittimes.com/article/56106/world/storms-snarl-us-holiday-travel-on-busiest-flying-day-of-year/)
 
 ---
 
@@ -1260,11 +1249,11 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - `S21 «Ooredoo الكويت» تصدر «سند» بهوية وطنية: batch S21: no provider available`
 - `S22 «الوطني»: حصاد استثنائي للموارد البشرية خلال 2026: batch S22: no provider available`
 - `S23 «الصحة» تُدشن سياسة الإخلاء والنقل الطبي الجوي.. ووكيل الوزارة: تعزيز…: batch S23: no provider available`
-- `S24 Kuwait among five countries showing drop in adult obesity: WHO data: batch S24: no provider available`
-- `S25 ماكرون يطالب بزشكيان بوقف «الأعمال العدائية» ضد فرنسا: batch S25: no provider available`
-- `S26 السرهيد: يوم الأحمدي الرياضي نموذج في دعم ذوي الإعاقة: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S24 Meta ordered to halt sales of its smart glasses in the Netherlands: batch S24: no provider available`
+- `S25 Kuwait among five countries showing drop in adult obesity: WHO data: batch S25: no provider available`
+- `S26 ماكرون يطالب بزشكيان بوقف «الأعمال العدائية» ضد فرنسا: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
 - `S27 الناصر: تشريف ولي العهد تجسيد لدعم القيادة: batch S27: no provider available`
-- `S28 انعقاد جولة المفاوضات الأولى بين الكويت وباكستان بشأن الحماية…: batch S28: no provider available`
+- `S28 Japan's Cabinet approves record budget for fiscal 2027: batch S28: no provider available`
 - `S1 الأمير يعزّي خادم الحرمين بوفاة الأميرة مشاعل آل سعود: batch S1: no provider available`
 - `S2 «التربية»: 18 ألف مشاركة طلابية في مبادرة «جيل وطن» على مدى عامين…: batch S2: no provider available`
 - `S3 «القوى العاملة» تبحث إنشاء صندوق لمكافأة نهاية الخدمة ونظام الاستقدام…: batch S3: no provider available`
@@ -1275,8 +1264,8 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 - `S8 مستشفى الصدري ينجح في إجراء أول عمليتين لاستئصال المريء بالروبوت…: batch S8: no provider available`
 - `S9 «الجزيرة» تطلق «تخفيضات السنة الجديدة»: batch S9: no provider available`
 - `S10 «المكافحة»: ضبط 5 متهمين بـ 7 آلاف قرص كبتاجون: batch S10: no provider available`
-- `S11 سفير البحرين: نجاح متميز لاستضافة كأس السوبر السعودي: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
-- `S12 الدفاعات الجوية الكويتية تتصدى لهجمات طائرات مسيرة معادية: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S11 سفير البحرين: نجاح متميز لاستضافة كأس السوبر السعودي: batch S11: no provider available`
+- `S12 الدفاعات الجوية الكويتية تتصدى لهجمات طائرات مسيرة معادية: batch S12: no provider available`
 
 </details>
 
