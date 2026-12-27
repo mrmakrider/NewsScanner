@@ -1,13 +1,13 @@
 # 🇰🇼 Kuwait Morning Brief
-### Saturday, 26 December 2026 · السبت 26 ديسمبر 2026
+### Sunday, 27 December 2026 · الأحد 27 ديسمبر 2026
 
-> Generated **09:54 Kuwait time** · window: last 26h · **93 articles** from **5 outlets** → **73 stories** (3 major)
+> Generated **07:49 Kuwait time** · window: last 26h · **284 articles** from **6 outlets** → **236 stories** (4 major)
 
 ## ✍️ Editor's note
 
-28 distinct stories were carried across the Kuwaiti press in this window, 3 of them by three or more outlets. The leading story was: الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي العراقية. This extractive fallback does not infer subtext or verify cross-day trends.
+28 distinct stories were carried across the Kuwaiti press in this window, 4 of them by three or more outlets. The leading story was: الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية. This extractive fallback does not infer subtext or verify cross-day trends.
 
-أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 3 منها ثلاثة مصادر أو أكثر.
+أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 4 منها ثلاثة مصادر أو أكثر.
 
 ## 🔍 What today's coverage is *not* saying
 
@@ -30,7 +30,7 @@ Use the prior notes as follow-up prompts, then verify each pending action, owner
 **The longer arc**
 
 Historical context from previous editions (context only, not evidence of a current development):
-- 2026-12-25: 28 distinct stories were carried across the Kuwaiti press in this window, 11 of them by three or more outlets. The leading story was: الأمير يعزّي خادم الحرمين بوفاة الأميرة مشاعل آل سعود. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior watchlist: Compare future reports against the historical notes and verify any carry-over against current source material. | pattern under way: Historical context from previous editions (context only, not evidence of a current development): - 2026-12-24: 28 distinct stories were carried across the Kuwaiti press in this window, 6 of them by three or more outlets. The leading story was: Foreign minister discusses development, academic cooperation with AGFUND chief. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this…
+- 2026-12-26: 28 distinct stories were carried across the Kuwaiti press in this window, 3 of them by three or more outlets. The leading story was: الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي العراقية. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior watchlist: Compare future reports against the historical notes and verify any carry-over against current source material. | pattern under way: Historical context from previous editions (context only, not evidence of a current development): - 2026-12-25: 28 distinct stories were carried across the Kuwaiti press in this window, 11 of them by three or more outlets. The leading story was: الأمير يعزّي خادم الحرمين بوفاة الأميرة مشاعل آل سعود. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback…
 
 This deterministic fallback cannot determine whether today's coverage continues, reverses, or extends those patterns.
 
@@ -38,15 +38,16 @@ This deterministic fallback cannot determine whether today's coverage continues,
 
 ## 📊 Today at a glance
 
-- **73** distinct stories, **3** carried by 3+ outlets
-- **Busiest outlets:** الرأي (42), الأنباء (26), الجريدة (13), Arab Times (11), Kuwait Times (1)
-- **Government & Politics:** 21
-- **Economy & Business:** 5
-- **Security & Courts:** 4
-- **Society & Services:** 8
-- **Sport:** 5
-- **World & Region:** 29
+- **236** distinct stories, **4** carried by 3+ outlets
+- **Busiest outlets:** الرأي (89), الجريدة (77), الأنباء (49), Arab Times (36), Kuwait Times (27), Times Kuwait (6)
+- **Government & Politics:** 82
+- **Economy & Business:** 34
+- **Security & Courts:** 5
+- **Society & Services:** 9
+- **Sport:** 32
+- **World & Region:** 58
 - **Culture & Entertainment:** 1
+- **Opinion & Analysis:** 15
 
 ---
 
@@ -54,13 +55,13 @@ This deterministic fallback cannot determine whether today's coverage continues,
 
 The 28 most widely carried stories this window, each with its sources. Full analysis where a model was available.
 
-### 1. 🔥 الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي العراقية
+### 1. 🔥 الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية
 
 `World & Region` · **3 outlets** · الأنباء, الرأي, الجريدة · 8h ago
 
-**Summary.** دان الأردن اليوم الجمعة الاعتداءات الغاشمة على دولة الكويت باستخدام طائرات مسيرة قادمة من الأراضي العراقية. وأكدت وزارة الخارجية الأردنية في بيان صحافي أن هذه الاعتداءات تعد انتهاكا سافرا لسيادة دولة الكويت وتهديدا لأمنها واستقرارها وسلامة أراضيها وخرقا صارخا للقانون الدولي. رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت منذ ساعة الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق منذ ساعة
+**Summary.** استنكرت الاعتداء على الرياض.. وجددت التضامن المطلق مع المملكة أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها الشديدين لاستمرار الاعتداءات الإرهابية التي تشنها ميليشيا الحوثي على المملكة العربية السعودية الشقيقة، والتي كان آخرها الاعتداء على العاصمة الرياض، مما أسفر عن وفاة شخصين وإصابة آخرين، فضلاً عن وقوع أضرار مادية، في انتهاكٍ صارخٍ لسيادة المملكة وخرقٍ فاضحٍ لقواعد القانون الدولي والقانون الدولي الإنساني.…
 
-دان الأردن اليوم الجمعة الاعتداءات الغاشمة على دولة الكويت باستخدام طائرات مسيرة قادمة من الأراضي العراقية. وأكدت وزارة الخارجية الأردنية في بيان صحافي أن هذه الاعتداءات تعد انتهاكا سافرا لسيادة دولة الكويت وتهديدا لأمنها واستقرارها وسلامة أراضيها وخرقا صارخا للقانون الدولي. رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت منذ ساعة الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق منذ ساعة
+استنكرت الاعتداء على الرياض.. وجددت التضامن المطلق مع المملكة أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها الشديدين لاستمرار الاعتداءات الإرهابية التي تشنها ميليشيا الحوثي على المملكة العربية السعودية الشقيقة، والتي كان آخرها الاعتداء على العاصمة الرياض، مما أسفر عن وفاة شخصين وإصابة آخرين، فضلاً عن وقوع أضرار مادية، في انتهاكٍ صارخٍ لسيادة المملكة وخرقٍ فاضحٍ لقواعد القانون الدولي والقانون الدولي الإنساني.…
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, الجريدة.
 
@@ -68,33 +69,30 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: مصر تدين الاعتداءات على الكويت بطائرات مسيرة: انتهاك صارخ للقانون الدولي وتهديد مباشر لأمنها واستقرارها; البحرين تدين الاعتداءات الإرهابية على الكويت بطائرات مسيّرة أُطلقت من الأراضي العراقية: انتهاك صارخ لسيادتها; رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت; الأردن ورابطة العالم الإسلامي يدينان الاعتداءات على الكويت بطائرات مسيرة قادمة من العراق
+> Not available — no AI provider is configured for this run. Outlets carrying it: عُمان تدين وتستنكر الاعتداءات على الكويت والسعودية وتؤكد تضامنها معهما; سلطنة عمان تدين الاعتداءات على الكويت والسعودية; الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية: انتهاك صارخ لسيادة المملكة; الكويت تدين الاعتداءات الحوثية على السعودية وتجدد تضامنها المطلق معها
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (9)</b></summary>
+<details><summary><b>References (6)</b></summary>
 
-- **الأنباء** (ar) — [الأردن ورابطة العالم الإسلامي يدينان الاعتداءات على الكويت بطائرات مسيرة قادمة من العراق](https://www.alanba.com.kw/1390882) · 21:37
-- **الأنباء** (ar) — [الإمارات تدين بأشد العبارات الهجمات العدوانية على الكويت بطائرات مسيّرة قادمة من العراق](https://www.alanba.com.kw/1390875) · 19:36
-- **الأنباء** (ar) — [البحرين تدين الاعتداءات الإرهابية على الكويت بطائرات مسيّرة أُطلقت من الأراضي العراقية: انتهاك صارخ لسيادتها](https://www.alanba.com.kw/1390883) · 22:01
-- **الأنباء** (ar) — [مصر تدين الاعتداءات على الكويت بطائرات مسيرة: انتهاك صارخ للقانون الدولي وتهديد مباشر لأمنها واستقرارها](https://www.alanba.com.kw/1390885) · 22:34
-- **الجريدة** (ar) — [الكويت تُدين اعتداءات لفصائل وميليشيات بمُسيرات من الأراضي العراقية: انتهاك صارخ](https://www.aljarida.com/article/154524) · 19:23
-- **الرأي** (ar) — [الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي العراقية](https://www.alraimedia.com/article/10887056/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9) · 00:44
-- **الرأي** (ar) — [الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق](https://www.alraimedia.com/article/10887055/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82) · 00:33
-- **الرأي** (ar) — [رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت](https://www.alraimedia.com/article/10887057/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA) · 00:48
-- **الرأي** (ar) — [مصر تدين انتهاك الحدود الشرقية للسودان](https://www.alraimedia.com/article/10887045/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86) · 19:58
+- **الأنباء** (ar) — [الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية: انتهاك صارخ لسيادة المملكة](https://www.alanba.com.kw/1390909) · 20:11
+- **الأنباء** (ar) — [عُمان تدين وتستنكر الاعتداءات على الكويت والسعودية وتؤكد تضامنها معهما](https://www.alanba.com.kw/1390991) · 20:51
+- **الجريدة** (ar) — [الكويت تدين الاعتداءات الحوثية على السعودية وتجدد تضامنها المطلق معها](https://www.aljarida.com/article/154581) · 19:03
+- **الرأي** (ar) — [الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية](https://www.alraimedia.com/article/10887086/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9) · 19:03
+- **الرأي** (ar) — [جامعة الدول العربية تدين الاعتداءات التي استهدفت الكويت: تهديد لأمن المنطقة واستقرارها](https://www.alraimedia.com/article/10887074/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1%D9%87%D8%A7) · 12:19
+- **الرأي** (ar) — [سلطنة عمان تدين الاعتداءات على الكويت والسعودية](https://www.alraimedia.com/article/10887156/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9) · 23:38
 
 </details>
 
-### 2. 🔥 السعودية والإمارات تدينان الاعتداءات الآثمة على الكويت بمسيّرات من الأراضي العراقية
+### 2. 🔥 AUM تختتم مشاركتها في كأس السوبر السعودي 2026
 
-`World & Region` · **3 outlets** · الأنباء, الرأي, الجريدة · 10h ago
+`Sport` · **3 outlets** · الأنباء, الرأي, الجريدة · 8h ago
 
-**Summary.** • جددت تضامنها التام معها ودعمها لكل ما من شأنه الحفاظ على أمنها واستقرارها أعربت وزارة الخارجية السعودية عن إدانة المملكة واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. وأكدت الوزارة في بيان أن هذه الاعتداءات تعد انتهاكاً صارخاً لسيادة دولة الكويت الشقيقة، وتصعيداً خطيراً يقوض أمن المنطقة واستقرارها. وأضافت أن المملكة تؤكد أن…
+**Summary.** اختتمت جامعة الشرق الأوسط الأمريكية (AUM) مشاركتها في كأس السوبر السعودي 2026، الذي استضافته دولة الكويت، بصفتها راعياً ذهبياً للبطولة، بعد أن أتاحت لأكثر من 500 طالب وطالبة فرصة معايشة أحد أبرز الأحداث...
 
-• جددت تضامنها التام معها ودعمها لكل ما من شأنه الحفاظ على أمنها واستقرارها أعربت وزارة الخارجية السعودية عن إدانة المملكة واستنكارها الشديدين للاعتداءات الآثمة التي استهدفت دولة الكويت الشقيقة بالطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية. وأكدت الوزارة في بيان أن هذه الاعتداءات تعد انتهاكاً صارخاً لسيادة دولة الكويت الشقيقة، وتصعيداً خطيراً يقوض أمن المنطقة واستقرارها. وأضافت أن المملكة تؤكد أن…
+اختتمت جامعة الشرق الأوسط الأمريكية (AUM) مشاركتها في كأس السوبر السعودي 2026، الذي استضافته دولة الكويت، بصفتها راعياً ذهبياً للبطولة، بعد أن أتاحت لأكثر من 500 طالب وطالبة فرصة معايشة أحد أبرز الأحداث...
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, الجريدة.
 
@@ -102,37 +100,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: السعودية تدين الاعتداءات الآثمة لجماعات مسلحة على الكويت من الأراضي العراقية: تصعيد خطير; السعودية تدين الاعتداءات الآثمة التي استهدفت الكويت بالطائرات المسيرة من الأراضي العراقية; الكويت تُدين بأشد العبارات الاعتداءات الآثمة من الفصائل والميليشيات والجماعات المسلحة من الأراضي العراقية ضد البلاد; الكويت تدين الاعتداءات الآثمة التي شنتها الفصائل والميليشيات والجماعات المسلحة من الأراضي العراقية ضد البلاد
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (5)</b></summary>
-
-- **الأنباء** (ar) — [السعودية تدين الاعتداءات الآثمة لجماعات مسلحة على الكويت من الأراضي العراقية: تصعيد خطير](https://www.alanba.com.kw/1390880) · 20:18
-- **الأنباء** (ar) — [الكويت تُدين بأشد العبارات الاعتداءات الآثمة من الفصائل والميليشيات والجماعات المسلحة من الأراضي العراقية ضد البلاد](https://www.alanba.com.kw/1390863) · 19:11
-- **الجريدة** (ar) — [السعودية والإمارات تدينان الاعتداءات الآثمة على الكويت بمسيّرات من الأراضي العراقية](https://www.aljarida.com/article/154531) · 23:02
-- **الرأي** (ar) — [السعودية تدين الاعتداءات الآثمة التي استهدفت الكويت بالطائرات المسيرة من الأراضي العراقية](https://www.alraimedia.com/article/10887052/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D8%AB%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9) · 23:16
-- **الرأي** (ar) — [الكويت تدين الاعتداءات الآثمة التي شنتها الفصائل والميليشيات والجماعات المسلحة من الأراضي العراقية ضد البلاد](https://www.alraimedia.com/article/10887043/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D8%AB%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B4%D9%86%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%88%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF) · 19:18
-
-</details>
-
-### 3. 🔥 التحالف: اعتراض وتدمير «مُسيّرة» أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض
-
-`World & Region` · **3 outlets** · الأنباء, الرأي, الجريدة · 22h ago
-
-**Summary.** أعلن تحالف دعم الشرعية في اليمن، اليوم الجمعة، أن الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية منذ 56 دقيقة مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل منذ ساعة
-
-أعلن تحالف دعم الشرعية في اليمن، اليوم الجمعة، أن الدفاع الجوي اعترض ودمر طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض. كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية منذ 56 دقيقة مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل منذ ساعة
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 3 outlet(s): الأنباء, الرأي, الجريدة.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الأنباء, الرأي, الجريدة.
-
-**🔎 Between the lines.**
-
-> Not available — no AI provider is configured for this run. Outlets carrying it: التحالف: اعتراض وتدمير مسيرة أطلقتها الميليشيا الحوثية باتجاه الرياض; «التحالف»: اعتراض وتدمير مسيرة أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض
+> Not available — no AI provider is configured for this run. Outlets carrying it: AUM تختتم مشاركتها في كأس السوبر السعودي 2026; «AUM» تختتم مشاركتها في كأس السوبر السعودي
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -140,19 +108,424 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 <details><summary><b>References (3)</b></summary>
 
-- **الأنباء** (ar) — [التحالف: اعتراض وتدمير مسيرة أطلقتها الميليشيا الحوثية باتجاه الرياض](https://www.alanba.com.kw/1390843) · 08:23
-- **الجريدة** (ar) — [«التحالف»: اعتراض وتدمير مسيرة أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض](https://www.aljarida.com/article/154513) · 10:57
-- **الرأي** (ar) — [التحالف: اعتراض وتدمير «مُسيّرة» أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض](https://www.alraimedia.com/article/10887031/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A3%D8%B7%D9%84%D9%82%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6) · 11:01
+- **الأنباء** (ar) — [AUM تختتم مشاركتها في كأس السوبر السعودي 2026](https://www.alanba.com.kw/1390922) · 20:11
+- **الجريدة** (ar) — [AUM تختتم مشاركتها في كأس السوبر السعودي 2026](https://www.aljarida.com/article/154584) · 19:23
+- **الرأي** (ar) — [«AUM» تختتم مشاركتها في كأس السوبر السعودي](https://www.alraimedia.com/article/10887152/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/aum-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%AA%D9%87%D8%A7-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A) · 22:00
 
 </details>
 
-### 4. البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي
+### 3. 🔥 «التحالف» يعلن تدمير 4 سفن نقلت مصادر حيوية للحوثيين عبر ميناء رأس عيسى
 
-`Security & Courts` · **2 outlets** · الرأي, الأنباء · 5h ago
+`World & Region` · **3 outlets** · الرأي, الأنباء, الجريدة · 13h ago
 
-**Summary.** دان بأشد العبارات الاعتداءات الآثمة باستخدام الطائرات المسيّرة دان البرلمان العربي بأشد العبارات الاعتداءات الآثمة التي استهدفت دولة الكويت باستخدام الطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية، مؤكدًا أن «هذه الاعتداءات تمثل انتهاكًا جسيمًا لسيادة دولة الكويت وتهديدًا مباشرًا لأمنها واستقرارها، وتصعيدًا خطيرًا من شأنه تقويض أمن المنطقة واستقرارها». وأعرب البرلمان العربي عن تضامنه الكامل مع دولة…
+**Summary.** دعمت المجهود العسكري والعمليات الإرهابية التي تنفذها الميليشيا أعلن تحالف دعم الشرعية في اليمن، اليوم السبت، التعامل مع أربع سفن عملت على تهريب ونقل مصادر حيوية إلى ميناء رأس عيسى لصالح الميليشيا الحوثية الإرهابية.ونقلت قيادة القوات المشتركة للتحالف، في بيان صحافي، عن الناطق الرسمي باسمها اللواء الركن تركي المالكي قوله إن السفن الأربع اخترفت آلية الأمم المتحدة للتحقيق والتفتيش ودخلت المياه الإقليمية اليمنية دون…
 
-دان بأشد العبارات الاعتداءات الآثمة باستخدام الطائرات المسيّرة دان البرلمان العربي بأشد العبارات الاعتداءات الآثمة التي استهدفت دولة الكويت باستخدام الطائرات المسيّرة، والتي شنتها جماعات مسلحة من الأراضي العراقية، مؤكدًا أن «هذه الاعتداءات تمثل انتهاكًا جسيمًا لسيادة دولة الكويت وتهديدًا مباشرًا لأمنها واستقرارها، وتصعيدًا خطيرًا من شأنه تقويض أمن المنطقة واستقرارها». وأعرب البرلمان العربي عن تضامنه الكامل مع دولة…
+دعمت المجهود العسكري والعمليات الإرهابية التي تنفذها الميليشيا أعلن تحالف دعم الشرعية في اليمن، اليوم السبت، التعامل مع أربع سفن عملت على تهريب ونقل مصادر حيوية إلى ميناء رأس عيسى لصالح الميليشيا الحوثية الإرهابية.ونقلت قيادة القوات المشتركة للتحالف، في بيان صحافي، عن الناطق الرسمي باسمها اللواء الركن تركي المالكي قوله إن السفن الأربع اخترفت آلية الأمم المتحدة للتحقيق والتفتيش ودخلت المياه الإقليمية اليمنية دون…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 3 outlet(s): الرأي, الأنباء, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: الرأي, الأنباء, الجريدة.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: قيادة القوات المشتركة للتحالف: تعاملنا مع 4 سفن هربت مصادر حيوية إلى ميناء رأس عيسى لصالح الميليشيا الحوثية; التحالف: تعاملنا مع 4 سفن هرّبت مصادر حيوية إلى ميناء رأس عيسى لصالح الحوثيين
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (3)</b></summary>
+
+- **الأنباء** (ar) — [قيادة القوات المشتركة للتحالف: تعاملنا مع 4 سفن هربت مصادر حيوية إلى ميناء رأس عيسى لصالح الميليشيا الحوثية](https://www.alanba.com.kw/1390907) · 14:53
+- **الجريدة** (ar) — [التحالف: تعاملنا مع 4 سفن هرّبت مصادر حيوية إلى ميناء رأس عيسى لصالح الحوثيين](https://www.aljarida.com/article/154556) · 17:45
+- **الرأي** (ar) — [«التحالف» يعلن تدمير 4 سفن نقلت مصادر حيوية للحوثيين عبر ميناء رأس عيسى](https://www.alraimedia.com/article/10887085/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-4-%D8%B3%D9%81%D9%86-%D9%86%D9%82%D9%84%D8%AA-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%B9%D8%A8%D8%B1-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89) · 18:28
+
+</details>
+
+### 4. 🔥 Al-Shuwaie tops third round of horseback archery league
+
+`Sport` · **3 outlets** · Arab Times, Times Kuwait, Kuwait Times · 12h ago
+
+**Summary.** KUWAIT: The third round of the Kuwait Equestrian Federation's horseback archery league for the 2026-2027 season concluded on Friday at the Hunting and Equestrian Club. Hussein Al-Shuwaie won the professional category, ahead of Fahad Al-Abdullah in second and Ibrahim Al-Enezi in third. In the men's amateur category, Fahad Al-Shuwaie took first place, followed by Sulaiman Al-Qaini and Ahmad Mohammad.
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 3 outlet(s): Arab Times, Times Kuwait, Kuwait Times.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 3 وسيلة إعلامية: Arab Times, Times Kuwait, Kuwait Times.
+
+**🔎 Between the lines.**
+
+Not available — no AI provider is configured for this run. Outlets carrying it: Mounted Shooting League completes third round; The Equestrian League for mounted shooting concludes its third round of competitions
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (3)</b></summary>
+
+- **Kuwait Times** (en) — [Al-Shuwaie tops third round of horseback archery league](https://kuwaittimes.com/article/56177/sports/al-shuwaie-tops-third-round-of-horseback-archery-league/) · 07:10
+- **Arab Times** (en) — [Mounted Shooting League completes third round](https://www.arabtimesonline.com/news/mounted-shooting-league-completes-third-round/) · 19:48
+- **Times Kuwait** (en) — [The Equestrian League for mounted shooting concludes its third round of competitions](https://timeskuwait.com/the-equestrian-league-for-mounted-shooting-concludes-its-third-round-of-competitions/) · 06:52
+
+</details>
+
+### 5. «النجاة الخيرية» تكرّم خرّيجي برنامج «مساعد محامٍ»
+
+`Economy & Business` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** كرّمت جمعية النجاة الخيرية خريجي برنامج «مساعد محامٍ ومعقّب قضائي»، والذي نُفذ ضمن مبادرة «تمكين» الوطنية، بالتعاون مع جمعية المحامين الكويتيين، واستهدف تأهيل الغارمين الكويتيين وفتح آفاق العمل والإنتاج أمامهم، بما يسهم في نقلهم من دائرة الاحتياج إلى المشاركة الفاعلة في المجتمع. وأُقيم حفل التكريم بمقر جمعية المحامين، بحضور عدد من مسؤولي الجمعيتين والمحاضرين والمشاركين في البرنامج. وفي كلمته خلال الحفل، أكد رئيس…
+
+كرّمت جمعية النجاة الخيرية خريجي برنامج «مساعد محامٍ ومعقّب قضائي»، والذي نُفذ ضمن مبادرة «تمكين» الوطنية، بالتعاون مع جمعية المحامين الكويتيين، واستهدف تأهيل الغارمين الكويتيين وفتح آفاق العمل والإنتاج أمامهم، بما يسهم في نقلهم من دائرة الاحتياج إلى المشاركة الفاعلة في المجتمع. وأُقيم حفل التكريم بمقر جمعية المحامين، بحضور عدد من مسؤولي الجمعيتين والمحاضرين والمشاركين في البرنامج. وفي كلمته خلال الحفل، أكد رئيس…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: «النجاة الخيرية» تكرّم خريجي برنامج «مساعد محام» لتأهيل الغارمين الكويتيين لسوق العمل
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [«النجاة الخيرية» تكرّم خريجي برنامج «مساعد محام» لتأهيل الغارمين الكويتيين لسوق العمل](https://www.alanba.com.kw/1390924) · 20:11
+- **الرأي** (ar) — [«النجاة الخيرية» تكرّم خرّيجي برنامج «مساعد محامٍ»](https://www.alraimedia.com/article/10887136/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B1%D9%85-%D8%AE%D8%B1%D9%8A%D8%AC%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D9%85%D8%AD%D8%A7%D9%85) · 22:00
+
+</details>
+
+### 6. المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية
+
+`Government & Politics` · **2 outlets** · الأنباء, الجريدة · 8h ago
+
+**Summary.** • رابعة حسين مكي: العضوية تعزز الجهود الدولية لمواجهة الأخبار المزيفة وترسيخ المصداقية الإعلامية رحبت الأستاذة رابعة حسين مكي الجمعة، نائب رئيس مجلس إدارة المركز الدولي لمكافحة التضليل الإعلامي لشؤون البرامج والتطوير، بانضمام المركز إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية. وقالت رابعة الجمعة في كلمتها: «نرحب اليوم بانضمام المركز الدولي لمكافحة التضليل الإعلامي رسمياً إلى تحالف اليونسكو للدراية الإعلامية…
+
+• رابعة حسين مكي: العضوية تعزز الجهود الدولية لمواجهة الأخبار المزيفة وترسيخ المصداقية الإعلامية رحبت الأستاذة رابعة حسين مكي الجمعة، نائب رئيس مجلس إدارة المركز الدولي لمكافحة التضليل الإعلامي لشؤون البرامج والتطوير، بانضمام المركز إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية. وقالت رابعة الجمعة في كلمتها: «نرحب اليوم بانضمام المركز الدولي لمكافحة التضليل الإعلامي رسمياً إلى تحالف اليونسكو للدراية الإعلامية…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الجريدة.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية](https://www.alanba.com.kw/1390921) · 20:11
+- **الجريدة** (ar) — [المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية](https://www.aljarida.com/article/154544) · 13:43
+
+</details>
+
+### 7. ربط بين «العدل» و«القوى العاملة» لتسريع إحالة الشكاوى العمالية
+
+`Government & Politics` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** لجنة مكافحة الاتجار بالأشخاص تبحث تعزيز التنسيق بين الجهات استعرضت اللجنة الوطنية الدائمة لمكافحة الاتجار بالأشخاص وتهريب المهاجرين، في اجتماع عقدته الخميس الماضي، متابعة تنفيذ الإستراتيجية الوطنية لمكافحة الاتجار بالأشخاص وتهريب المهاجرين وتعزيز التنسيق بين الجهات المعنية. وذكرت اللجنة، في بيان صحافي، أن اجتماعها الـ28 الذي عقد برئاسة وكيلة وزارة العدل نائب رئيس اللجنة عواطف السند، بحث جهود وزارات الخارجية والصحة…
+
+لجنة مكافحة الاتجار بالأشخاص تبحث تعزيز التنسيق بين الجهات استعرضت اللجنة الوطنية الدائمة لمكافحة الاتجار بالأشخاص وتهريب المهاجرين، في اجتماع عقدته الخميس الماضي، متابعة تنفيذ الإستراتيجية الوطنية لمكافحة الاتجار بالأشخاص وتهريب المهاجرين وتعزيز التنسيق بين الجهات المعنية. وذكرت اللجنة، في بيان صحافي، أن اجتماعها الـ28 الذي عقد برئاسة وكيلة وزارة العدل نائب رئيس اللجنة عواطف السند، بحث جهود وزارات الخارجية والصحة…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: «مكافحة الاتجار بالأشخاص» ناقشت الربط الإلكتروني مع «القوى العاملة» بشأن الشكاوى العمالية
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [«مكافحة الاتجار بالأشخاص» ناقشت الربط الإلكتروني مع «القوى العاملة» بشأن الشكاوى العمالية](https://www.alanba.com.kw/1390919) · 20:11
+- **الرأي** (ar) — [ربط بين «العدل» و«القوى العاملة» لتسريع إحالة الشكاوى العمالية](https://www.alraimedia.com/article/10887135/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B1%D8%A8%D8%B7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%83%D8%A7%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D9%8A%D8%A9) · 22:00
+
+</details>
+
+### 8. «الصحة» تعزّز الوعي بصحة المرأة في ملتقى «ملاذ ورعاية»
+
+`Society & Services` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** حضر وكيل وزارة الصحة الشيخ الدكتور سلمان خليفة الصباح ملتقى توعويا بعنوان (ملاذ ورعاية) بهدف تعزيز الوعي الصحي لدى المرأة وترسيخ مفاهيم الوقاية والرعاية الصحية في مختلف مراحل حياتها بتنظيم أطباء (البورد الكويتي لأمراض النساء والولادة) بالتعاون مع (رابطة النساء الكويتية). وذكرت وزارة الصحة في بيان، اليوم السبت، أن الملتقى يسلط الضوء على أهمية التطعيمات الوقائية والفحوصات الدورية للكشف المبكر عن سرطان عنق الرحم إلى…
+
+حضر وكيل وزارة الصحة الشيخ الدكتور سلمان خليفة الصباح ملتقى توعويا بعنوان (ملاذ ورعاية) بهدف تعزيز الوعي الصحي لدى المرأة وترسيخ مفاهيم الوقاية والرعاية الصحية في مختلف مراحل حياتها بتنظيم أطباء (البورد الكويتي لأمراض النساء والولادة) بالتعاون مع (رابطة النساء الكويتية). وذكرت وزارة الصحة في بيان، اليوم السبت، أن الملتقى يسلط الضوء على أهمية التطعيمات الوقائية والفحوصات الدورية للكشف المبكر عن سرطان عنق الرحم إلى…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: ملتقى «ملاذ ورعاية» يعزز الوعي بصحة المرأة في مختلف مراحل حياتها
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [ملتقى «ملاذ ورعاية» يعزز الوعي بصحة المرأة في مختلف مراحل حياتها](https://www.alanba.com.kw/1390975) · 20:11
+- **الرأي** (ar) — [«الصحة» تعزّز الوعي بصحة المرأة في ملتقى «ملاذ ورعاية»](https://www.alraimedia.com/article/10887076/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A8%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%85%D9%84%D8%A7%D8%B0-%D9%88%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9) · 14:56
+
+</details>
+
+### 9. سفارة اليابان تعلن فتح باب التقديم لمنحة تدريب المعلمين لعام 2027
+
+`Society & Services` · **2 outlets** · الأنباء, الجريدة · 8h ago
+
+**Summary.** أعلنت السفارة اليابانية لدى البلاد، فتح باب التقديم لمنحة حكومة اليابان لعام 2027، ضمن برنامج تدريب المعلمين، الذي يتيح للمعلمين الكويتيين فرصة إجراء أبحاث متخصصة في مجال التعليم المدرسي بالجامعات اليابانية. وذكرت السفارة، في بيان، أن برنامج المنح الدراسية الذي أطلقته الحكومة اليابانية عام 1954 يهدف إلى تعزيز التفاهم المتبادل بين الشعب الياباني وشعوب الدول الأخرى، إلى جانب الإسهام في تطوير التعاون الدولي في المجال…
+
+أعلنت السفارة اليابانية لدى البلاد، فتح باب التقديم لمنحة حكومة اليابان لعام 2027، ضمن برنامج تدريب المعلمين، الذي يتيح للمعلمين الكويتيين فرصة إجراء أبحاث متخصصة في مجال التعليم المدرسي بالجامعات اليابانية. وذكرت السفارة، في بيان، أن برنامج المنح الدراسية الذي أطلقته الحكومة اليابانية عام 1954 يهدف إلى تعزيز التفاهم المتبادل بين الشعب الياباني وشعوب الدول الأخرى، إلى جانب الإسهام في تطوير التعاون الدولي في المجال…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الجريدة.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: اليابان تفتح باب التقدم لمنحة تدريب المعلمين الكويتيين لعام 2027
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [اليابان تفتح باب التقدم لمنحة تدريب المعلمين الكويتيين لعام 2027](https://www.alanba.com.kw/1390973) · 20:11
+- **الجريدة** (ar) — [سفارة اليابان تعلن فتح باب التقديم لمنحة تدريب المعلمين لعام 2027](https://www.aljarida.com/article/154549) · 16:47
+
+</details>
+
+### 10. «مكافحة الفساد»: انتهاء التسجيل في «مجلس شباب النزاهة»
+
+`Government & Politics` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** أعلنت الهيئة العامة لمكافحة الفساد (نزاهة) انتهاء فترة التسجيل في برنامج «مجلس شباب النزاهة»، الذي تنفذه بالتعاون مع مركز صباح الأحمد للموهبة والإبداع، والانتقال إلى مرحلة تقييم طلبات المتقدمين واختيار المشاركين. وأشارت إلى أن البرنامج شهد إقبالاً لافتاً، حيث بلغ إجمالي عدد المتقدمين 367 متقدماً، بما يعكس اهتمام الشباب الكويتي بقضايا النزاهة والشفافية ورغبتهم في المساهمة في جهود الوقاية من الفساد ومكافحته. وزير…
+
+أعلنت الهيئة العامة لمكافحة الفساد (نزاهة) انتهاء فترة التسجيل في برنامج «مجلس شباب النزاهة»، الذي تنفذه بالتعاون مع مركز صباح الأحمد للموهبة والإبداع، والانتقال إلى مرحلة تقييم طلبات المتقدمين واختيار المشاركين. وأشارت إلى أن البرنامج شهد إقبالاً لافتاً، حيث بلغ إجمالي عدد المتقدمين 367 متقدماً، بما يعكس اهتمام الشباب الكويتي بقضايا النزاهة والشفافية ورغبتهم في المساهمة في جهود الوقاية من الفساد ومكافحته. وزير…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: انتهاء التسجيل في برنامج «مجلس شباب النزاهة» وبدء مرحلة تقييم واختيار المشاركين
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [انتهاء التسجيل في برنامج «مجلس شباب النزاهة» وبدء مرحلة تقييم واختيار المشاركين](https://www.alanba.com.kw/1390974) · 20:11
+- **الرأي** (ar) — [«مكافحة الفساد»: انتهاء التسجيل في «مجلس شباب النزاهة»](https://www.alraimedia.com/article/10887080/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D9%87%D8%A9) · 17:27
+
+</details>
+
+### 11. أوزبكستان تفتح فصولها الأربعة أمام السياح الكويتيين
+
+`Government & Politics` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** السفير يونسوف: مرافق ترفيهية وأنشطة تلبي احتياجات الجميع أكد سفير جمهورية أوزبكستان لدى البلاد أيوب خان يونسوف، حرص بلاده على تعزيز حضورها السياحي في السوق الكويتي، واستقطاب مزيد من السياح الكويتيين، مستفيدة من تنوع مقوماتها السياحية على مدار العام، وما توفره من خيارات تناسب العائلات ومختلف الفئات العمرية، فضلاً عن الفنادق الفاخرة والمنتجعات والوجهات الشتوية. وقال السفير يونسوف، على هامش المعرض السياحي الأوزبكي،…
+
+السفير يونسوف: مرافق ترفيهية وأنشطة تلبي احتياجات الجميع أكد سفير جمهورية أوزبكستان لدى البلاد أيوب خان يونسوف، حرص بلاده على تعزيز حضورها السياحي في السوق الكويتي، واستقطاب مزيد من السياح الكويتيين، مستفيدة من تنوع مقوماتها السياحية على مدار العام، وما توفره من خيارات تناسب العائلات ومختلف الفئات العمرية، فضلاً عن الفنادق الفاخرة والمنتجعات والوجهات الشتوية. وقال السفير يونسوف، على هامش المعرض السياحي الأوزبكي،…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: سفير أوزبكستان: استقطاب مزيد من السياح الكويتيين
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [سفير أوزبكستان: استقطاب مزيد من السياح الكويتيين](https://www.alanba.com.kw/1390971) · 20:11
+- **الرأي** (ar) — [أوزبكستان تفتح فصولها الأربعة أمام السياح الكويتيين](https://www.alraimedia.com/article/10887143/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%81%D8%AA%D8%AD-%D9%81%D8%B5%D9%88%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D9%8A%D9%86) · 22:00
+
+</details>
+
+### 12. الكويت تستضيف المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج الإشعاعي بالخليج
+
+`Government & Politics` · **2 outlets** · الأنباء, الجريدة · 8h ago
+
+**Summary.** • «الصحة»: فرصة لمواكبة التطورات المتسارعة والارتقاء بجودة الخدمات • انطلاق ملتقى «ملاذ ورعاية» لتعزيز الوعي الصحي للمرأة أعلن رئيس قسم العلاج الإشعاعي في مركز الكويت لمكافحة السرطان، د. ياسر حسن، استضافة الكويت لأول مرة، المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج الإشعاعي في الخليج 14 يناير المقبل، برعاية وزير الصحة د. أحمد العوضي وبتنظيم رابطة الأورام الكويتية بالتعاون مع الجمعية الأميركية للعلاج الإشعاعي…
+
+• «الصحة»: فرصة لمواكبة التطورات المتسارعة والارتقاء بجودة الخدمات • انطلاق ملتقى «ملاذ ورعاية» لتعزيز الوعي الصحي للمرأة أعلن رئيس قسم العلاج الإشعاعي في مركز الكويت لمكافحة السرطان، د. ياسر حسن، استضافة الكويت لأول مرة، المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج الإشعاعي في الخليج 14 يناير المقبل، برعاية وزير الصحة د. أحمد العوضي وبتنظيم رابطة الأورام الكويتية بالتعاون مع الجمعية الأميركية للعلاج الإشعاعي…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الجريدة.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: الكويت تستضيف للمرة الأولى المؤتمر الرابع للجمعية الأميركية للعلاج الإشعاعي 14 يناير
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [الكويت تستضيف للمرة الأولى المؤتمر الرابع للجمعية الأميركية للعلاج الإشعاعي 14 يناير](https://www.alanba.com.kw/1390972) · 20:11
+- **الجريدة** (ar) — [الكويت تستضيف المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج الإشعاعي بالخليج](https://www.aljarida.com/article/154586) · 19:56
+
+</details>
+
+### 13. وزيرة «الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة الإعاقة» أو الإخلال بالتزاماتها
+
+`Government & Politics` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** أكدت وزيرة الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم، عدم التهاون مع أي تقصير أو إخلال بالالتزامات التعاقدية لجميع الشركات المتعاقدة مع الوزارة والهيئة العامة لشؤون ذوي الإعاقة. ووجهت الحويلة المسؤولين بتكثيف الرقابة والمتابعة الميدانية لأداء الشركات المتعاقدة بما يضمن جودة الخدمات المقدمة ويحفظ المال العام ويحقق الالتزام الكامل ببنود العقود. وشددت على ضرورة الالتزام الكامل ببنود العقود…
+
+أكدت وزيرة الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم، عدم التهاون مع أي تقصير أو إخلال بالالتزامات التعاقدية لجميع الشركات المتعاقدة مع الوزارة والهيئة العامة لشؤون ذوي الإعاقة. ووجهت الحويلة المسؤولين بتكثيف الرقابة والمتابعة الميدانية لأداء الشركات المتعاقدة بما يضمن جودة الخدمات المقدمة ويحفظ المال العام ويحقق الالتزام الكامل ببنود العقود. وشددت على ضرورة الالتزام الكامل ببنود العقود…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: «الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة الإعاقة»
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [«الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة الإعاقة»](https://www.alanba.com.kw/1390970) · 20:11
+- **الرأي** (ar) — [وزيرة «الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة الإعاقة» أو الإخلال بالتزاماتها](https://www.alraimedia.com/article/10887070/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D9%84%D8%A7-%D8%AA%D9%87%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%AA%D9%82%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D9%88%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA%D9%87%D8%A7) · 08:57
+
+</details>
+
+### 14. بطاقة «مُعيل نفسه» لـ «مسحوبات الثامنة»... بلا رسوم للمرة الأولى
+
+`Security & Courts` · **2 outlets** · الأنباء, الرأي · 7h ago
+
+**Summary.** قرار بتعديل بيانات البطاقة المدنية للمُعدّلة أوضاعهن بعد سحب الجنسية صدر قرار من الهيئة العامة للمعلومات المدنية بشأن تعديل القرار الوزاري رقم 6 لسنة 2025 بشأن البطاقة المدنية للمُعدلة أوضاعهن بعد سحب الجنسية الكويتية وفق المادة الثامنة. ونصت المادة الأولى من القرار الذي حمل رقم 4 لسنة 2026، على أن يُستبدل نص المادة الأولى الوارد بالقرار رقم 6 لسنة 2025 بشأن البطاقة المدنية للمعدلة أوضاعهن بعد سحب الجنسية الكويتية…
+
+قرار بتعديل بيانات البطاقة المدنية للمُعدّلة أوضاعهن بعد سحب الجنسية صدر قرار من الهيئة العامة للمعلومات المدنية بشأن تعديل القرار الوزاري رقم 6 لسنة 2025 بشأن البطاقة المدنية للمُعدلة أوضاعهن بعد سحب الجنسية الكويتية وفق المادة الثامنة. ونصت المادة الأولى من القرار الذي حمل رقم 4 لسنة 2026، على أن يُستبدل نص المادة الأولى الوارد بالقرار رقم 6 لسنة 2025 بشأن البطاقة المدنية للمعدلة أوضاعهن بعد سحب الجنسية الكويتية…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: بطاقة مدنية بـ«معيل نفسه» لمن سُحبت منهم الجنسية وفق المادة الثامنة.. دون رسوم للمرة الأولى
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [بطاقة مدنية بـ«معيل نفسه» لمن سُحبت منهم الجنسية وفق المادة الثامنة.. دون رسوم للمرة الأولى](https://www.alanba.com.kw/1390995) · 21:46
+- **الرأي** (ar) — [بطاقة «مُعيل نفسه» لـ «مسحوبات الثامنة»... بلا رسوم للمرة الأولى](https://www.alraimedia.com/article/10887157/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%B9%D9%8A%D9%84-%D9%86%D9%81%D8%B3%D9%87-%D9%84-%D9%85%D8%B3%D8%AD%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%D8%A9-%D8%A8%D9%84%D8%A7-%D8%B1%D8%B3%D9%88%D9%85-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89) · 00:35
+
+</details>
+
+### 15. «لولو» تطلق «بهجة الموسم» و«مهرجان الشوكولاتة»
+
+`Economy & Business` · **2 outlets** · الأنباء, الرأي · 8h ago
+
+**Summary.** احتفت شركة لولو هايبر ماركت بموسم الأعياد بإطلاق حملتها المرتقبة «بهجة الموسم»، في فرعها بمنطقة الري، يوم 24 ديسمبر، وسط حضور لافت من العائلات والأطفال، الذين استمتعوا بأمسية حافلة بالأنشطة الترفيهية والفعاليات الاحتفالية في أجواء مفعمة بالبهجة والمرح. واستُهلت الفعاليات بمراسم تقطيع كعكة الاحتفال، إيذاناً بالانطلاق الرسمي لاحتفالات موسم الأعياد، وذلك بدعم من شركة «GTRC» وبحضور المدير الإقليمي لـ «لولو هايبر» في…
+
+احتفت شركة لولو هايبر ماركت بموسم الأعياد بإطلاق حملتها المرتقبة «بهجة الموسم»، في فرعها بمنطقة الري، يوم 24 ديسمبر، وسط حضور لافت من العائلات والأطفال، الذين استمتعوا بأمسية حافلة بالأنشطة الترفيهية والفعاليات الاحتفالية في أجواء مفعمة بالبهجة والمرح. واستُهلت الفعاليات بمراسم تقطيع كعكة الاحتفال، إيذاناً بالانطلاق الرسمي لاحتفالات موسم الأعياد، وذلك بدعم من شركة «GTRC» وبحضور المدير الإقليمي لـ «لولو هايبر» في…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: «لولو هايبر» تحتفي بموسم الأعياد في الكويت بإطلاق حملتي «بهجة الموسم» و«مهرجان الشوكولاتة»
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الأنباء** (ar) — [«لولو هايبر» تحتفي بموسم الأعياد في الكويت بإطلاق حملتي «بهجة الموسم» و«مهرجان الشوكولاتة»](https://www.alanba.com.kw/1390925) · 20:11
+- **الرأي** (ar) — [«لولو» تطلق «بهجة الموسم» و«مهرجان الشوكولاتة»](https://www.alraimedia.com/article/10887112/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%84%D9%88%D9%84%D9%88-%D8%AA%D8%B7%D9%84%D9%82-%D8%A8%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D9%88%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9) · 22:00
+
+</details>
+
+### 16. «الدفاع» تنعى أحد منتسبي القوة البرية إثر وفاته بسكتة قلبية أثناء أداء واجبه
+
+`Government & Politics` · **2 outlets** · الرأي, الجريدة · 15h ago
+
+**Summary.** نعت وزارة الدفاع وكيل أول إبراهيم دخيل محيور العنزي، أحد منتسبي القوة البرية، الذي وافته المنية إثر إصابته بسكتة قلبية أثناء أداء واجبه. وأعربت الوزارة، في بيان، عن بالغ الحزن والأسى لوفاته، سائلةً المولى عز وجل أن يتغمده بواسع رحمته، ويسكنه فسيح جناته، وأن يلهم ذويه الصبر والسلوان.
+
+نعت وزارة الدفاع وكيل أول إبراهيم دخيل محيور العنزي، أحد منتسبي القوة البرية، الذي وافته المنية إثر إصابته بسكتة قلبية أثناء أداء واجبه. وأعربت الوزارة، في بيان، عن بالغ الحزن والأسى لوفاته، سائلةً المولى عز وجل أن يتغمده بواسع رحمته، ويسكنه فسيح جناته، وأن يلهم ذويه الصبر والسلوان.
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: وزير الدفاع ينعى وكيل أول إبراهيم دخيل العنزي إثر وفاته بسكتة قلبية أثناء أداء واجبه
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الجريدة** (ar) — [«الدفاع» تنعى أحد منتسبي القوة البرية إثر وفاته بسكتة قلبية أثناء أداء واجبه](https://www.aljarida.com/article/154548) · 16:24
+- **الرأي** (ar) — [وزير الدفاع ينعى وكيل أول إبراهيم دخيل العنزي إثر وفاته بسكتة قلبية أثناء أداء واجبه](https://www.alraimedia.com/article/10887078/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%8A%D9%86%D8%B9%D9%89-%D9%88%D9%83%D9%8A%D9%84-%D8%A3%D9%88%D9%84-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%AF%D8%AE%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%86%D8%B2%D9%8A-%D8%A5%D8%AB%D8%B1-%D9%88%D9%81%D8%A7%D8%AA%D9%87-%D8%A8%D8%B3%D9%83%D8%AA%D8%A9-%D9%82%D9%84%D8%A8%D9%8A%D8%A9-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%A3%D8%AF%D8%A7%D8%A1-%D9%88%D8%A7%D8%AC%D8%A8%D9%87) · 16:33
+
+</details>
+
+### 17. «بورصة الكويت» تحصد «العلامة التجارية للعام»
+
+`Economy & Business` · **2 outlets** · الرأي, الجريدة · 10h ago
+
+**Summary.** اللقب للعام الثالث من «World Branding Awards» في فئة التمويل والاستثمار منح منتدى العلامات التجارية العالمي بورصة الكويت لقب «العلامة التجارية للعام» في فئة التمويل والاستثمار على مستوى الكويت، وذلك للعام الثالث على التوالي ضمن جوائز «World Branding Awards» لدورة 2026-2027. ويكتسب هذا التكريم أهمية خاصة لـ «بورصة الكويت»، إذ تحمل علامتها التجارية اسم الدولة وتمثّل سوق المال الكويتي أمام المجتمع الاستثماري الدولي.…
+
+اللقب للعام الثالث من «World Branding Awards» في فئة التمويل والاستثمار منح منتدى العلامات التجارية العالمي بورصة الكويت لقب «العلامة التجارية للعام» في فئة التمويل والاستثمار على مستوى الكويت، وذلك للعام الثالث على التوالي ضمن جوائز «World Branding Awards» لدورة 2026-2027. ويكتسب هذا التكريم أهمية خاصة لـ «بورصة الكويت»، إذ تحمل علامتها التجارية اسم الدولة وتمثّل سوق المال الكويتي أمام المجتمع الاستثماري الدولي.…
+
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.
+
+**🔎 Between the lines.**
+
+> Not available — no AI provider is configured for this run. Outlets carrying it: «بورصة الكويت» تحصد لقب «العلامة التجارية للعام»
+
+> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
+
+🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
+
+<details><summary><b>References (2)</b></summary>
+
+- **الجريدة** (ar) — [«بورصة الكويت» تحصد لقب «العلامة التجارية للعام»](https://www.aljarida.com/article/154553) · 17:33
+- **الرأي** (ar) — [«بورصة الكويت» تحصد «العلامة التجارية للعام»](https://www.alraimedia.com/article/10887109/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%A7%D9%85) · 22:00
+
+</details>
+
+### 18. الكويت تعتمد اللائحة الفنية الخليجية للمركبات الكهربائية إلزامياً.. اعتباراً من موديلات 2029 وما يليها
+
+`Sport` · **2 outlets** · الرأي, الأنباء · 4h ago
+
+**Summary.** أصدر وزير الدولة للشؤون الاقتصادية والاستثمار ووزير التجارة والصناعة بالوكالة ورئيس مجلس إدارة الهيئة العامة للصناعة عبد العزيز المرزوق، القرار الوزاري رقم 42 لسنة 2026 بشأن اعتماد اللائحة الفنية الخليجية للمركبات الكهربائية باعتبارها لائحة فنية كويتية إلزامية، على أن تسري أحكامها على موديلات عام 2029 وما يليها. ونص القرار، المنشور في الجريدة الرسمية «الكويت اليوم» على اعتماد اللائحة الفنية الخليجية للمركبات…
+
+أصدر وزير الدولة للشؤون الاقتصادية والاستثمار ووزير التجارة والصناعة بالوكالة ورئيس مجلس إدارة الهيئة العامة للصناعة عبد العزيز المرزوق، القرار الوزاري رقم 42 لسنة 2026 بشأن اعتماد اللائحة الفنية الخليجية للمركبات الكهربائية باعتبارها لائحة فنية كويتية إلزامية، على أن تسري أحكامها على موديلات عام 2029 وما يليها. ونص القرار، المنشور في الجريدة الرسمية «الكويت اليوم» على اعتماد اللائحة الفنية الخليجية للمركبات…
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الأنباء.
 
@@ -160,7 +533,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي العربي
+> Not available — no AI provider is configured for this run. Outlets carrying it: الكويت تعتمد اللائحة الفنية للمركبات الكهربائية اعتباراً من موديلات 2029
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -168,18 +541,18 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 <details><summary><b>References (2)</b></summary>
 
-- **الأنباء** (ar) — [البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي العربي](https://www.alanba.com.kw/1390884) · 22:25
-- **الرأي** (ar) — [البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي](https://www.alraimedia.com/article/10887063/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AC%D8%B2%D8%A1-%D9%84%D8%A7-%D9%8A%D8%AA%D8%AC%D8%B2%D8%A3-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A) · 04:16
+- **الأنباء** (ar) — [الكويت تعتمد اللائحة الفنية للمركبات الكهربائية اعتباراً من موديلات 2029](https://www.alanba.com.kw/1391000) · 22:19
+- **الرأي** (ar) — [الكويت تعتمد اللائحة الفنية الخليجية للمركبات الكهربائية إلزامياً.. اعتباراً من موديلات 2029 وما يليها](https://www.alraimedia.com/article/10887164/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A5%D9%84%D8%B2%D8%A7%D9%85%D9%8A%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86-%D9%85%D9%88%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-2029-%D9%88%D9%85%D8%A7-%D9%8A%D9%84%D9%8A%D9%87%D8%A7) · 03:29
 
 </details>
 
-### 5. الكويت تدين وتستنكر بشدة التفجير الذي استهدف أحد الحواجز الأمنية في سوريا
+### 19. «الأرصاد»: ضباب وانخفاض في الرؤية الأفقية
 
-`Security & Courts` · **2 outlets** · الأنباء, الرأي · 12h ago
+`Government & Politics` · **2 outlets** · الأنباء, الرأي · 8h ago
 
-**Summary.** أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها الشديدين للتفجير الذي استهدف أحد الحواجز الأمنية غرب العاصمة السورية دمشق وأسفر عن مقتل وإصابة عدد من الأشخاص. ‏وجددت الخارجية في بيان لها اليوم الجمعة موقف دولة الكويت الثابت الرافض لجميع أشكال العنف والإرهاب مشددة على دعمها لأمن الجمهورية العربية السورية الشقيقة واستقرارها وسيادتها ووحدة أراضيها وسلامة مواطنيها. الكويت ترحب بإعلان الرئيس الأميركي الهدنة بين…
+**Summary.** توقع مدير إدارة الأرصاد الجوية بالندب ضرار العلي انخفاض الرؤية الأفقية إلى ما دون ألف متر على بعض المناطق ليل اليوم السبت بسبب الضباب ويستمر حتى الصباح الباكر من يوم غد الأحد. وقال العلي لوكالة الأنباء الكويتية (كونا) «إن البلاد تتأثر بامتداد مرتفع جوي مصحوبا بكتلة هوائية رطبة ونتيجة لارتفاع الرطوبة النسبية وهدوء في سرعة الرياح ما يؤدي إلى حالة من الاستقرار في الأحوال الجوية ويسمح بتشكل الضباب في الساعات الأولى من…
 
-أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها الشديدين للتفجير الذي استهدف أحد الحواجز الأمنية غرب العاصمة السورية دمشق وأسفر عن مقتل وإصابة عدد من الأشخاص. ‏وجددت الخارجية في بيان لها اليوم الجمعة موقف دولة الكويت الثابت الرافض لجميع أشكال العنف والإرهاب مشددة على دعمها لأمن الجمهورية العربية السورية الشقيقة واستقرارها وسيادتها ووحدة أراضيها وسلامة مواطنيها. الكويت ترحب بإعلان الرئيس الأميركي الهدنة بين…
+توقع مدير إدارة الأرصاد الجوية بالندب ضرار العلي انخفاض الرؤية الأفقية إلى ما دون ألف متر على بعض المناطق ليل اليوم السبت بسبب الضباب ويستمر حتى الصباح الباكر من يوم غد الأحد. وقال العلي لوكالة الأنباء الكويتية (كونا) «إن البلاد تتأثر بامتداد مرتفع جوي مصحوبا بكتلة هوائية رطبة ونتيجة لارتفاع الرطوبة النسبية وهدوء في سرعة الرياح ما يؤدي إلى حالة من الاستقرار في الأحوال الجوية ويسمح بتشكل الضباب في الساعات الأولى من…
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
 
@@ -187,7 +560,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: الكويت تُدين تفجير أحد الحواجز الأمنية بالعاصمة السورية: موقفنا ثابت برفض كل أشكال العنف والإرهاب
+> Not available — no AI provider is configured for this run. Outlets carrying it: "الأرصاد": ضباب وانخفاض للرؤية الأفقية ليلاً حتى صباح الأحد
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -195,18 +568,18 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 <details><summary><b>References (2)</b></summary>
 
-- **الأنباء** (ar) — [الكويت تُدين تفجير أحد الحواجز الأمنية بالعاصمة السورية: موقفنا ثابت برفض كل أشكال العنف والإرهاب](https://www.alanba.com.kw/1390866) · 19:11
-- **الرأي** (ar) — [الكويت تدين وتستنكر بشدة التفجير الذي استهدف أحد الحواجز الأمنية في سوريا](https://www.alraimedia.com/article/10887049/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A3%D8%AD%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7) · 20:56
+- **الأنباء** (ar) — ["الأرصاد": ضباب وانخفاض للرؤية الأفقية ليلاً حتى صباح الأحد](https://www.alanba.com.kw/1390977) · 20:11
+- **الرأي** (ar) — [«الأرصاد»: ضباب وانخفاض في الرؤية الأفقية](https://www.alraimedia.com/article/10887154/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B6%D8%A8%D8%A7%D8%A8-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D9%82%D9%8A%D8%A9) · 22:48
 
 </details>
 
-### 6. «الداخلية»: الاعتراض على المخالفات المرورية.. عبر «سهل»
+### 20. «فيتش» تثبّت تصنيف «الأهلي» عند «A»
 
-`Society & Services` · **2 outlets** · الرأي, الجريدة · 15h ago
+`Economy & Business` · **2 outlets** · الرأي, الجريدة · 10h ago
 
-**Summary.** أطلقت وزارة الداخلية، خدمة إلكترونية جديدة في التطبيق الحكومي الموحد للخدمات الإلكترونية «سهل»، تتيح تقديم طلب اعتراض على المخالفات المرورية ومتابعة حالة الاعتراض إلكترونياً عبر التطبيق.
+**Summary.** ثبّتت وكالة «فيتش» للتصنيف الائتماني تصنيف البنك الأهلي الكويتي للقدرة على الوفاء بالالتزامات على المدى الطويل عند الدرجة «A» مع نظرة مستقبلية مستقرة، كما رفعت تصنيف الجدوى المالية «VR» للبنك من «bb» إلى «+bb»، ما يعكس تأكيداً جديداً لمتانة مركزه المالي وقدرته التنافسية العالية. وأوضحت الوكالة أن قرار رفع تصنيف الجدوى يعكس اعتماد «الأهلي» لسياسات منضبطة في إدارة المخاطر والائتمان، والتركيز المستمر على جودة الأصول،…
 
-أطلقت وزارة الداخلية، خدمة إلكترونية جديدة في التطبيق الحكومي الموحد للخدمات الإلكترونية «سهل»، تتيح تقديم طلب اعتراض على المخالفات المرورية ومتابعة حالة الاعتراض إلكترونياً عبر التطبيق.
+ثبّتت وكالة «فيتش» للتصنيف الائتماني تصنيف البنك الأهلي الكويتي للقدرة على الوفاء بالالتزامات على المدى الطويل عند الدرجة «A» مع نظرة مستقبلية مستقرة، كما رفعت تصنيف الجدوى المالية «VR» للبنك من «bb» إلى «+bb»، ما يعكس تأكيداً جديداً لمتانة مركزه المالي وقدرته التنافسية العالية. وأوضحت الوكالة أن قرار رفع تصنيف الجدوى يعكس اعتماد «الأهلي» لسياسات منضبطة في إدارة المخاطر والائتمان، والتركيز المستمر على جودة الأصول،…
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
 
@@ -214,7 +587,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: «الداخلية» تطلق خدمة الاعتراض على المخالفات المرورية عبر «سهل»
+> Not available — no AI provider is configured for this run. Outlets carrying it: «فيتش» تثبّت تصنيف «الأهلي» على المدى الطويل عند A
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -222,18 +595,18 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 <details><summary><b>References (2)</b></summary>
 
-- **الجريدة** (ar) — [«الداخلية»: الاعتراض على المخالفات المرورية.. عبر «سهل»](https://www.aljarida.com/article/154523) · 18:29
-- **الرأي** (ar) — [«الداخلية» تطلق خدمة الاعتراض على المخالفات المرورية عبر «سهل»](https://www.alraimedia.com/article/10887042/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%87%D9%84) · 19:01
+- **الجريدة** (ar) — [«فيتش» تثبّت تصنيف «الأهلي» على المدى الطويل عند A](https://www.aljarida.com/article/154554) · 17:35
+- **الرأي** (ar) — [«فيتش» تثبّت تصنيف «الأهلي» عند «A»](https://www.alraimedia.com/article/10887122/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AB%D8%A8%D8%AA-%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B9%D9%86%D8%AF-a) · 22:00
 
 </details>
 
-### 7. 3 إصابات بحريق منزل في منطقة صباح الأحمد
+### 21. «بيت التمويل» يطرح حلولاً تمويلية للسيارات والقوارب والدرّاجات
 
-`Society & Services` · **2 outlets** · الرأي, الجريدة · 21h ago
+`Economy & Business` · **2 outlets** · الرأي, الجريدة · 10h ago
 
-**Summary.** سيطرت فرق إطفاء مركزي عريفجان والكوت اليوم الجمعة على حريق منزل بمنطقة صباح الأحمد. وذكرت قوة الإطفاء العام أن الفرق باشرت بمكافحة الحريق والسيطرة عليه، فيما أسفر الحادث عن 3 إصابات تم تسليمها...
+**Summary.** بضمان مالي مع استحقاق العميل لأرباح الوديعة بفترة التمويل يواصل «بيت التمويل الكويتي» تعزيز منتج «تمويل السيارات والقوارب والدراجات مقابل ضمان مالي»، والذي يوفر للعملاء وسيلة تمويل مرنة وسريعة لاقتناء السيارات الجديدة والمستعملة، والقوارب، والدراجات البحرية والبرية، مقابل ضمان مالي من خلال الودائع الاستثمارية. ويأتي هذا المنتج ضمن إستراتيجية «بيت التمويل» الهادفة إلى تنويع الحلول التمويلية الإسلامية وتعزيز تجربة…
 
-سيطرت فرق إطفاء مركزي عريفجان والكوت اليوم الجمعة على حريق منزل بمنطقة صباح الأحمد. وذكرت قوة الإطفاء العام أن الفرق باشرت بمكافحة الحريق والسيطرة عليه، فيما أسفر الحادث عن 3 إصابات تم تسليمها...
+بضمان مالي مع استحقاق العميل لأرباح الوديعة بفترة التمويل يواصل «بيت التمويل الكويتي» تعزيز منتج «تمويل السيارات والقوارب والدراجات مقابل ضمان مالي»، والذي يوفر للعملاء وسيلة تمويل مرنة وسريعة لاقتناء السيارات الجديدة والمستعملة، والقوارب، والدراجات البحرية والبرية، مقابل ضمان مالي من خلال الودائع الاستثمارية. ويأتي هذا المنتج ضمن إستراتيجية «بيت التمويل» الهادفة إلى تنويع الحلول التمويلية الإسلامية وتعزيز تجربة…
 
 **Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
 
@@ -241,7 +614,7 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: «الإطفاء»: حريق منزل في «صباح الأحمد» يُسفر عن 3 إصابات
+> Not available — no AI provider is configured for this run. Outlets carrying it: «بيت التمويل»: حلول تمويلية مرنة للسيارات والقوارب والدراجات بضمان مالي
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -249,26 +622,26 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 <details><summary><b>References (2)</b></summary>
 
-- **الجريدة** (ar) — [«الإطفاء»: حريق منزل في «صباح الأحمد» يُسفر عن 3 إصابات](https://www.aljarida.com/article/154514) · 12:16
-- **الرأي** (ar) — [3 إصابات بحريق منزل في منطقة صباح الأحمد](https://www.alraimedia.com/article/10887033/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A%D8%A9/3-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D9%86%D8%B2%D9%84-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF) · 12:24
+- **الجريدة** (ar) — [«بيت التمويل»: حلول تمويلية مرنة للسيارات والقوارب والدراجات بضمان مالي](https://www.aljarida.com/article/154552) · 17:32
+- **الرأي** (ar) — [«بيت التمويل» يطرح حلولاً تمويلية للسيارات والقوارب والدرّاجات](https://www.alraimedia.com/article/10887120/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%8A%D8%B7%D8%B1%D8%AD-%D8%AD%D9%84%D9%88%D9%84%D8%A7-%D8%AA%D9%85%D9%88%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%AC%D8%A7%D8%AA) · 22:00
 
 </details>
 
-### 8. الجلاهمة يعلن فتح باب التسجيل للمشاركة في النسخة الـ 4 من يوم الكويت الرياضي
+### 22. «كامكو إنفست» باتت «برقان كابيتال»
 
-`Sport` · **2 outlets** · الأنباء, الرأي · 12h ago
+`Economy & Business` · **2 outlets** · الرأي, الجريدة · 10h ago
 
-**Summary.** أعرب عن تطلعه إلى تحقيق مشاركة مجتمعية واسعة تسهم في تعزيز مكانة الفعالية أعلن وزير الدولة لشؤون الشباب والرياضة الدكتور طارق الجلاهمة اليوم الجمعة فتح باب التسجيل للمشاركة في النسخة الرابعة من فعالية (يوم الكويت الرياضي) المقرر إقامتها في التاسع من يناير المقبل على جسر الشيخ جابر الأحمد ضمن موسم الكويت للشباب والرياضة. وقال الوزير الجلاهمة في تصريح لوكالة الانباء الكويتية (كونا) إن إقامة الفعالية تأتي في إطار…
+**Summary.** إطلاق الهوية الجديدة 4 يناير مع تغيير رمز تداولها في البورصة أفادت «كامكو إنفست»، باستكمال الإجراءات الرسمية لتغيير اسمها إلى «برقان كابيتال للاستثمار»، وذلك عقب استلام التأشير بالتعديل على السجل التجاري من وزارة التجارة والصناعة، بما يؤكد استكمال المتطلبات الرسمية لتغيير اسم الشركة. ومن المقرر أن تطلق الشركة هويتها المؤسسية الجديدة تحت اسم «برقان كابيتال» رسمياً يوم الاثنين الموافق 4 يناير 2027، لتبدأ بذلك مرحلة…
 
-أعرب عن تطلعه إلى تحقيق مشاركة مجتمعية واسعة تسهم في تعزيز مكانة الفعالية أعلن وزير الدولة لشؤون الشباب والرياضة الدكتور طارق الجلاهمة اليوم الجمعة فتح باب التسجيل للمشاركة في النسخة الرابعة من فعالية (يوم الكويت الرياضي) المقرر إقامتها في التاسع من يناير المقبل على جسر الشيخ جابر الأحمد ضمن موسم الكويت للشباب والرياضة. وقال الوزير الجلاهمة في تصريح لوكالة الانباء الكويتية (كونا) إن إقامة الفعالية تأتي في إطار…
+إطلاق الهوية الجديدة 4 يناير مع تغيير رمز تداولها في البورصة أفادت «كامكو إنفست»، باستكمال الإجراءات الرسمية لتغيير اسمها إلى «برقان كابيتال للاستثمار»، وذلك عقب استلام التأشير بالتعديل على السجل التجاري من وزارة التجارة والصناعة، بما يؤكد استكمال المتطلبات الرسمية لتغيير اسم الشركة. ومن المقرر أن تطلق الشركة هويتها المؤسسية الجديدة تحت اسم «برقان كابيتال» رسمياً يوم الاثنين الموافق 4 يناير 2027، لتبدأ بذلك مرحلة…
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الرأي.
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
 
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الرأي.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.
 
 **🔎 Between the lines.**
 
-> Not available — no AI provider is configured for this run. Outlets carrying it: الجلاهمة: فتح باب التسجيل للمشاركة في «يوم الكويت الرياضي»
+> Not available — no AI provider is configured for this run. Outlets carrying it: «كامكو إنفست» تطلق هويتها الجديدة «برقان كابيتال» 4 يناير 2027
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -276,260 +649,26 @@ The 28 most widely carried stories this window, each with its sources. Full anal
 
 <details><summary><b>References (2)</b></summary>
 
-- **الأنباء** (ar) — [الجلاهمة: فتح باب التسجيل للمشاركة في «يوم الكويت الرياضي»](https://www.alanba.com.kw/1390870) · 19:11
-- **الرأي** (ar) — [الجلاهمة يعلن فتح باب التسجيل للمشاركة في النسخة الـ 4 من يوم الكويت الرياضي](https://www.alraimedia.com/article/10887046/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D9%87%D9%85%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84-4-%D9%85%D9%86-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A) · 20:14
+- **الجريدة** (ar) — [«كامكو إنفست» تطلق هويتها الجديدة «برقان كابيتال» 4 يناير 2027](https://www.aljarida.com/article/154578) · 19:04
+- **الرأي** (ar) — [«كامكو إنفست» باتت «برقان كابيتال»](https://www.alraimedia.com/article/10887119/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%83%D8%A7%D9%85%D9%83%D9%88-%D8%A5%D9%86%D9%81%D8%B3%D8%AA-%D8%A8%D8%A7%D8%AA%D8%AA-%D8%A8%D8%B1%D9%82%D8%A7%D9%86-%D9%83%D8%A7%D8%A8%D9%8A%D8%AA%D8%A7%D9%84) · 22:00
 
 </details>
 
-### 9. «الأرصاد»: طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض في الرؤية الأفقية .. و«العظمى»: 21
+### 23. «الوطني»: أداء قوي لمجموعة الفروع الخارجية والشركات التابعة خلال 2026 يعكس مرونتها التشغيلية
 
-`Society & Services` · **1 outlet** · الأنباء · 2h ago
+`Economy & Business` · **2 outlets** · الرأي, الجريدة · 10h ago
 
-**Summary.** توقعت إدارة الأرصاد الجوية أن يسود طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض في الرؤية الأفقية بسبب الضباب و تتحسن تدريجيا والرياح متقلبة الإتجاه إلى جنوبية شرقية خفيفة إلى معتدلة السرعة 06 - 30 كم/ساعة . أما ليلا فسيكون الطقس بارد إلى شديد البرودة و غائم جزئيا إلى غائم والرياح جنوبية شرقية إلى متقلبة الإتجاه خفيفة إلى معتدلة السرعة 08 - 32 كم/ساعة مع فرصة لتكون الضباب على بعض المناطق . ودرجة الحرارة…
+**Summary.** في عالم تتسارع فيه المتغيرات الاقتصادية والجيوسياسية، وتتزايد فيه التحديات التي تواجه القطاع المصرفي العالمي، لم تعد قوة المؤسسات المالية تُقاس بحجم أعمالها وانتشارها الجغرافي فحسب، بل بقدرتها...
 
-توقعت إدارة الأرصاد الجوية أن يسود طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض في الرؤية الأفقية بسبب الضباب و تتحسن تدريجيا والرياح متقلبة الإتجاه إلى جنوبية شرقية خفيفة إلى معتدلة السرعة 06 - 30 كم/ساعة . أما ليلا فسيكون الطقس بارد إلى شديد البرودة و غائم جزئيا إلى غائم والرياح جنوبية شرقية إلى متقلبة الإتجاه خفيفة إلى معتدلة السرعة 08 - 32 كم/ساعة مع فرصة لتكون الضباب على بعض المناطق . ودرجة الحرارة…
+في عالم تتسارع فيه المتغيرات الاقتصادية والجيوسياسية، وتتزايد فيه التحديات التي تواجه القطاع المصرفي العالمي، لم تعد قوة المؤسسات المالية تُقاس بحجم أعمالها وانتشارها الجغرافي فحسب، بل بقدرتها...
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الأنباء.
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
 
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الأنباء.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الأنباء** (ar) — [«الأرصاد»: طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض في الرؤية الأفقية .. و«العظمى»: 21](https://www.alanba.com.kw/1390887) · 04:59
-
-</details>
-
-### 10. «المرور»: إغلاق مدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح حتى 2 يناير
-
-`Society & Services` · **1 outlet** · الجريدة · 10h ago
-
-**Summary.** أعلنت الإدارة العامة للمرور اليوم عن إغلاق كلي لمدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح 602 لمدة 8 أيام اعتباراً من اليوم الجمعة الساعة 12:00 من منتصف الليل حتى يوم السبت 2 يناير الساعة 12:00 مساء، وذلك لإجراء الصيانة اللازمة للطريق.
-
-أعلنت الإدارة العامة للمرور اليوم عن إغلاق كلي لمدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح 602 لمدة 8 أيام اعتباراً من اليوم الجمعة الساعة 12:00 من منتصف الليل حتى يوم السبت 2 يناير الساعة 12:00 مساء، وذلك لإجراء الصيانة اللازمة للطريق.
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.
 
 **🔎 Between the lines.**
 
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الجريدة** (ar) — [«المرور»: إغلاق مدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح حتى 2 يناير](https://www.aljarida.com/article/154532) · 23:32
-
-</details>
-
-### 11. ‏الكويت تدين التفجير الذي استهدف حاجزاً أمنياً غرب دمشق وأسفر عن مقتل عدد من الأشخاص
-
-`Security & Courts` · **1 outlet** · الجريدة · 14h ago
-
-**Summary.** • الخارجية أكدت موقف الكويت الرافض لجميع أشكال العنف والإرهاب أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها الشديدين للتفجير الذي استهدف أحد الحواجز الأمنية في غرب العاصمة دمشق بالجمهورية العربية السورية الشقيقة، وأسفر عن مقتل وإصابة عدد من الأشخاص. ‏وتتقدم الوزارة بخالص تعازي دولة الكويت وصادق مواساتها إلى حكومة وشعب الجمهورية العربية السورية الشقيقة وإلى أسر الضحايا، متمنيةً للمصابين الشفاء العاجل.
-
-• الخارجية أكدت موقف الكويت الرافض لجميع أشكال العنف والإرهاب أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها الشديدين للتفجير الذي استهدف أحد الحواجز الأمنية في غرب العاصمة دمشق بالجمهورية العربية السورية الشقيقة، وأسفر عن مقتل وإصابة عدد من الأشخاص. ‏وتتقدم الوزارة بخالص تعازي دولة الكويت وصادق مواساتها إلى حكومة وشعب الجمهورية العربية السورية الشقيقة وإلى أسر الضحايا، متمنيةً للمصابين الشفاء العاجل.
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الجريدة** (ar) — [‏الكويت تدين التفجير الذي استهدف حاجزاً أمنياً غرب دمشق وأسفر عن مقتل عدد من الأشخاص](https://www.aljarida.com/article/154525) · 19:39
-
-</details>
-
-### 12. «الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين أولوية قصوى
-
-`Government & Politics` · **1 outlet** · الأنباء · 12h ago
-
-**Summary.** المتحدث باسم الوزارة أكد التزامها الصارم بضوابط العقود لضمان جودة التنفيذ وحماية المال العام الفرق المختصة ترصد بشكل يومي جميع الشكاوى والبلاغات الواردة وتتعامل معها بجدية تامة أكد المتحدث الرسمي لوزارة الأشغال العامة فيصل الصواغ أن ما يتداول في بعض المنصات من اتهامات حول تجاهل آراء المواطنين أو التراخي في التعامل مع ملاحظاتهم هو توصيف يفتقر إلى الدقة ويجافي الواقع الميداني والإجرائي الذي تعمل وفقه الوزارة على مدار…
-
-المتحدث باسم الوزارة أكد التزامها الصارم بضوابط العقود لضمان جودة التنفيذ وحماية المال العام الفرق المختصة ترصد بشكل يومي جميع الشكاوى والبلاغات الواردة وتتعامل معها بجدية تامة أكد المتحدث الرسمي لوزارة الأشغال العامة فيصل الصواغ أن ما يتداول في بعض المنصات من اتهامات حول تجاهل آراء المواطنين أو التراخي في التعامل مع ملاحظاتهم هو توصيف يفتقر إلى الدقة ويجافي الواقع الميداني والإجرائي الذي تعمل وفقه الوزارة على مدار…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الأنباء.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الأنباء.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الأنباء** (ar) — [«الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين أولوية قصوى](https://www.alanba.com.kw/1390855) · 19:11
-
-</details>
-
-### 13. «المرور»: إغلاق كلي لمدخل ضاحية صباح الناصر من شارع 602 لمدة 8 أيام
-
-`Society & Services` · **1 outlet** · الأنباء · 11h ago
-
-**Summary.** أعلنت الإدارة العامة للمرور لمرتادي الطريق عن إغلاق كلي لمدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح 602 لمدة 8 أيام اعتباراً من اليوم الجمعة الموافق 2026/12/25 الساعة 12:00 من منتصف الليل حتى يوم السبت الموافق 2027/1/2 الساعة 12:00 مساء، وذلك لإجراء الصيانة اللازمة للطريق.
-
-أعلنت الإدارة العامة للمرور لمرتادي الطريق عن إغلاق كلي لمدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح 602 لمدة 8 أيام اعتباراً من اليوم الجمعة الموافق 2026/12/25 الساعة 12:00 من منتصف الليل حتى يوم السبت الموافق 2027/1/2 الساعة 12:00 مساء، وذلك لإجراء الصيانة اللازمة للطريق.
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الأنباء.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الأنباء.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الأنباء** (ar) — [«المرور»: إغلاق كلي لمدخل ضاحية صباح الناصر من شارع 602 لمدة 8 أيام](https://www.alanba.com.kw/1390879) · 20:06
-
-</details>
-
-### 14. وزيرة "الشؤون": لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و"هيئة الإعاقة" أو الإخلال بالتزاماتها
-
-`Government & Politics` · **1 outlet** · الرأي · 1h ago
-
-**Summary.** أكدت وزيرة الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم، عدم التهاون مع أي تقصير أو إخلال بالالتزامات التعاقدية لجميع الشركات المتعاقدة مع الوزارة والهيئة العامة لشؤون ذوي الإعاقة. ووجهت الحويلة المسؤولين بتكثيف الرقابة والمتابعة الميدانية لأداء الشركات المتعاقدة بما يضمن جودة الخدمات المقدمة ويحفظ المال العام ويحقق الالتزام الكامل ببنود العقود. وشددت على ضرورة الالتزام الكامل ببنود العقود…
-
-أكدت وزيرة الشؤون الاجتماعية وشؤون الأسرة والطفولة الدكتورة أمثال الحويلة اليوم، عدم التهاون مع أي تقصير أو إخلال بالالتزامات التعاقدية لجميع الشركات المتعاقدة مع الوزارة والهيئة العامة لشؤون ذوي الإعاقة. ووجهت الحويلة المسؤولين بتكثيف الرقابة والمتابعة الميدانية لأداء الشركات المتعاقدة بما يضمن جودة الخدمات المقدمة ويحفظ المال العام ويحقق الالتزام الكامل ببنود العقود. وشددت على ضرورة الالتزام الكامل ببنود العقود…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [وزيرة "الشؤون": لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و"هيئة الإعاقة" أو الإخلال بالتزاماتها](https://www.alraimedia.com/article/10887070/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D9%84%D8%A7-%D8%AA%D9%87%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%AA%D9%82%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D9%88%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA%D9%87%D8%A7) · 08:57
-
-</details>
-
-### 15. أمطار غزيرة وفيضانات تودي بحياة 17 شخصا في الإكوادور
-
-`World & Region` · **1 outlet** · الرأي · 3h ago
-
-**Summary.** لقي 17 شخصا على الأقل حتفهم في الإكوادور جراء انهيارات أرضية وفيضانات ناتجة عن هطول أمطار غزيرة مرتبطة بظاهرة «إل نينيو» المناخية، بحسب ما أفادت هيئة الطوارئ في البلاد. وأظهرت صور جرى تداولها على وسائل التواصل الاجتماعي سكانا يبحثون بين الأنقاض ويسيرون في شوارع غمرتها المياه ووصل منسوبها إلى مستوى الخصر. وكتب وزير البنية التحتية والتكنولوجيا الإكوادوري، روبرتو لوكي، على منصة اكس «أعلن ببالغ الأسى عن وفاة 17 شخصا…
-
-لقي 17 شخصا على الأقل حتفهم في الإكوادور جراء انهيارات أرضية وفيضانات ناتجة عن هطول أمطار غزيرة مرتبطة بظاهرة «إل نينيو» المناخية، بحسب ما أفادت هيئة الطوارئ في البلاد. وأظهرت صور جرى تداولها على وسائل التواصل الاجتماعي سكانا يبحثون بين الأنقاض ويسيرون في شوارع غمرتها المياه ووصل منسوبها إلى مستوى الخصر. وكتب وزير البنية التحتية والتكنولوجيا الإكوادوري، روبرتو لوكي، على منصة اكس «أعلن ببالغ الأسى عن وفاة 17 شخصا…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [أمطار غزيرة وفيضانات تودي بحياة 17 شخصا في الإكوادور](https://www.alraimedia.com/article/10887067/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-17-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1) · 06:53
-
-</details>
-
-### 16. مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل
-
-`Society & Services` · **1 outlet** · الرأي · 2h ago
-
-**Summary.** لقي 13 شخصا على الأقل مصرعهم، فيما نُقل 8 آخرون لتلقي العلاج، بعد اندلاع حريق مساء الجمعة في دار لرعاية المسنين جنوبي البرازيل، وذلك حسبما أفادت وسائل إعلام محلية. وأكدت إدارة الإطفاء بالولاية مصرع 13 شخصا في موقع الحريق، فيما أفادت حكومة البلدية بأنه تم نقل 8 أشخاص إلى المستشفى لتلقي العلاج. وأوضحت حكومة البلدية أن رجال الإطفاء يواصلون عمليات البحث داخل المبنى بحذر، نظرا إلى أن بعض أجزائه لا تزال غير آمنة.
-
-لقي 13 شخصا على الأقل مصرعهم، فيما نُقل 8 آخرون لتلقي العلاج، بعد اندلاع حريق مساء الجمعة في دار لرعاية المسنين جنوبي البرازيل، وذلك حسبما أفادت وسائل إعلام محلية. وأكدت إدارة الإطفاء بالولاية مصرع 13 شخصا في موقع الحريق، فيما أفادت حكومة البلدية بأنه تم نقل 8 أشخاص إلى المستشفى لتلقي العلاج. وأوضحت حكومة البلدية أن رجال الإطفاء يواصلون عمليات البحث داخل المبنى بحذر، نظرا إلى أن بعض أجزائه لا تزال غير آمنة.
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل](https://www.alraimedia.com/article/10887068/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%B5%D8%B1%D8%B9-13-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D8%AF%D8%A7%D8%B1-%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84) · 08:08
-
-</details>
-
-### 17. كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية
-
-`Government & Politics` · **1 outlet** · الرأي · 1h ago
-
-**Summary.** ​قال الرئيس الكوري الجنوبي لي ⁠جيه ميونج اليوم السبت، إن ​كوريا الجنوبية ستبدأ قريبا العمل على غواصة تعمل بالطاقة ‌النووية، وذلك في الوقت الذي تواصل فيه سول محادثاتها مع واشنطن لتأمين الوقود النووي لهذه الغواصة. وأضاف "نحن الآن بصدد تأمين الميزانية ⁠والبدء في ‌أعمال التصميم التفصيلية في إطار تلك العملية". واتفقت كوريا الجنوبية والولايات المتحدة على استئناف المحادثات على مستوى العمل بشأن مشروع الغواصة بعد ‌أن التقى…
-
-​قال الرئيس الكوري الجنوبي لي ⁠جيه ميونج اليوم السبت، إن ​كوريا الجنوبية ستبدأ قريبا العمل على غواصة تعمل بالطاقة ‌النووية، وذلك في الوقت الذي تواصل فيه سول محادثاتها مع واشنطن لتأمين الوقود النووي لهذه الغواصة. وأضاف "نحن الآن بصدد تأمين الميزانية ⁠والبدء في ‌أعمال التصميم التفصيلية في إطار تلك العملية". واتفقت كوريا الجنوبية والولايات المتحدة على استئناف المحادثات على مستوى العمل بشأن مشروع الغواصة بعد ‌أن التقى…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية](https://www.alraimedia.com/article/10887069/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%BA%D9%88%D8%A7%D8%B5%D8%A9-%D8%AA%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9) · 08:50
-
-</details>
-
-### 18. البحرين تعرب عن التضامن الكامل مع الكويت
-
-`World & Region` · **1 outlet** · الرأي · 7h ago
-
-**Summary.** دانت الاعتداءات الآثمة عليها بطائرات مسيرة أطلقت من العراق أعربت مملكة البحرين عن إدانتها واستنكارها الشديدين للاعتداءات الآثمة التي شنتها فصائل وميليشيات مسلحة على دولة الكويت باستخدام طائرات مسيرة أطلقت من أراضي جمهورية العراق. مصر تدين الاعتداءات على الكويت وتجدد التأكيد على التضامن الكامل معها منذ 49 دقيقة رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت منذ ساعتين وأكدت الوزارة تضامن مملكة البحرين…
-
-دانت الاعتداءات الآثمة عليها بطائرات مسيرة أطلقت من العراق أعربت مملكة البحرين عن إدانتها واستنكارها الشديدين للاعتداءات الآثمة التي شنتها فصائل وميليشيات مسلحة على دولة الكويت باستخدام طائرات مسيرة أطلقت من أراضي جمهورية العراق. مصر تدين الاعتداءات على الكويت وتجدد التأكيد على التضامن الكامل معها منذ 49 دقيقة رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت منذ ساعتين وأكدت الوزارة تضامن مملكة البحرين…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-> Not available — no AI provider is configured for this run. Outlets carrying it: مصر تدين الاعتداءات على الكويت وتجدد التأكيد على التضامن الكامل معها
+> Not available — no AI provider is configured for this run. Outlets carrying it: أداء قوي لفروع «الوطني» الخارجية وشركاته التابعة
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
@@ -537,320 +676,208 @@ Not available — no AI provider is configured for this run.
 
 <details><summary><b>References (2)</b></summary>
 
-- **الرأي** (ar) — [البحرين تعرب عن التضامن الكامل مع الكويت](https://www.alraimedia.com/article/10887061/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D8%B1%D8%A8-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA) · 02:32
-- **الرأي** (ar) — [مصر تدين الاعتداءات على الكويت وتجدد التأكيد على التضامن الكامل معها](https://www.alraimedia.com/article/10887060/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%A3%D9%83%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%85%D8%B9%D9%87%D8%A7) · 02:24
+- **الجريدة** (ar) — [«الوطني»: أداء قوي لمجموعة الفروع الخارجية والشركات التابعة خلال 2026 يعكس مرونتها التشغيلية](https://www.aljarida.com/article/154561) · 17:59
+- **الرأي** (ar) — [أداء قوي لفروع «الوطني» الخارجية وشركاته التابعة](https://www.alraimedia.com/article/10887116/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A3%D8%AF%D8%A7%D8%A1-%D9%82%D9%88%D9%8A-%D9%84%D9%81%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%88%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9) · 22:00
 
 </details>
 
-### 19. Today in Kuwait's history
+### 24. «نفط الكويت» تكرم الكفاءات الوطنية في «العملية للطاقة» بـ «جائزة فخر 2026»
 
-`Government & Politics` · **1 outlet** · Kuwait Times · 21h ago
+`Economy & Business` · **2 outlets** · الرأي, الجريدة · 10h ago
 
-**Summary.** KUWAIT: Following are events that took place in Kuwait on December 25: 1967 – The Kuwait Trade Union Federation is founded from two professional federations, the Federation of Government Sector Employees' Unions and the Federation of Oil and Petrochemical Industry Workers, bringing together 15 unions in the two sectors. 1978 – Actor and playwright Saqer Al-Rashoud dies at the age of 37 in a traffic accident in the…
+**Summary.** أعلنت الشركة العملية للطاقة تكريم شركة نفط الكويت للمهندس محمد القلاف، مدير عمليات المشاريع في شركتها التابعة «صن دريلنغ الكويت»، وخلال حفل ومعرض «جائزة فخر 2026»، حيث اختير ضمن 5 من مديري العمليات الكويتيين الشباب المتميزين لدى الشركات المتعاقدة مع «نفط الكويت». ونظمت «نفط الكويت» حفل توزيع جوائز «فخر 2026»، برعاية وحضور نائب الرئيس التنفيذي (الاستكشاف والحفر) محمد العبدالجليل. من جانبها قالت المدير العام للموارد…
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): Kuwait Times.
+أعلنت الشركة العملية للطاقة تكريم شركة نفط الكويت للمهندس محمد القلاف، مدير عمليات المشاريع في شركتها التابعة «صن دريلنغ الكويت»، وخلال حفل ومعرض «جائزة فخر 2026»، حيث اختير ضمن 5 من مديري العمليات الكويتيين الشباب المتميزين لدى الشركات المتعاقدة مع «نفط الكويت». ونظمت «نفط الكويت» حفل توزيع جوائز «فخر 2026»، برعاية وحضور نائب الرئيس التنفيذي (الاستكشاف والحفر) محمد العبدالجليل. من جانبها قالت المدير العام للموارد…
 
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: Kuwait Times.
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الرأي, الجريدة.
+
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الرأي, الجريدة.
 
 **🔎 Between the lines.**
 
-Not available — no AI provider is configured for this run.
+> Not available — no AI provider is configured for this run. Outlets carrying it: «العملية للطاقة»: تكريم المهندس القلاف من «نفط الكويت»
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (1)</b></summary>
+<details><summary><b>References (2)</b></summary>
 
-- **Kuwait Times** (en) — [Today in Kuwait's history](https://kuwaittimes.com/article/56167/kuwait/today-in-kuwaits-history/) · 12:47
+- **الجريدة** (ar) — [«العملية للطاقة»: تكريم المهندس القلاف من «نفط الكويت»](https://www.aljarida.com/article/154566) · 18:41
+- **الرأي** (ar) — [«نفط الكويت» تكرم الكفاءات الوطنية في «العملية للطاقة» بـ «جائزة فخر 2026»](https://www.alraimedia.com/article/10887118/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D9%83%D8%B1%D9%85-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A8-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%81%D8%AE%D8%B1-2026) · 22:00
 
 </details>
 
-### 20. أم تتبرع بكليتها لشخص غريب لتمنح طفلها فرصة لحياة جديدة
+### 25. فتح باب التسجيل في «اليوم الرياضي»
 
-`World & Region` · **1 outlet** · الأنباء · 1h ago
+`Sport` · **2 outlets** · الأنباء, الجريدة · 8h ago
 
-**Summary.** لم يمنع عدم التوافق الطبي أما أسترالية من مساعدة طفلها البالغ 3 أعوام ونصف العام بعدما وجدت حلا عبر برنامج لتبادل الكلى أتاح لها التبرع بإحدى كليتيها لشخص لا تعرفه مقابل حصول ابنها على كلية متوافقة من متبرع آخر. وبحسب هيئة الإذاعة الأسترالية، كان الطفل قد أمضى نحو ثلث حياته يخضع لغسيل الكلى إثر إصابته باضطراب وراثي نادر تسبب في توقف كليتيه عن العمل. وانضمت الأسرة إلى برنامج مشترك بين أستراليا ونيوزيلندا يتيح تبادل…
+**Summary.** أعلن وزير الدولة لشؤون الشباب والرياضة د. طارق الجلاهمة، أمس الجمعة، فتح باب التسجيل للمشاركة في النسخة الرابعة من فعالية «يوم الكويت الرياضي»، المقررة في 9 يناير المقبل على جسر الشيخ جابر الأحمد، ضمن موسم الكويت للشباب والرياضة. وقال الجلاهمة، في تصريح لـ«كونا»، إن إقامة الفعالية تأتي في إطار بناء مجتمع رياضي صحي مستدام، وتعزيز ثقافة ممارسة الرياضة لدى مختلف فئات المجتمع، وترسيخ مفهوم «الرياضة للجميع»، بما يسهم في…
 
-لم يمنع عدم التوافق الطبي أما أسترالية من مساعدة طفلها البالغ 3 أعوام ونصف العام بعدما وجدت حلا عبر برنامج لتبادل الكلى أتاح لها التبرع بإحدى كليتيها لشخص لا تعرفه مقابل حصول ابنها على كلية متوافقة من متبرع آخر. وبحسب هيئة الإذاعة الأسترالية، كان الطفل قد أمضى نحو ثلث حياته يخضع لغسيل الكلى إثر إصابته باضطراب وراثي نادر تسبب في توقف كليتيه عن العمل. وانضمت الأسرة إلى برنامج مشترك بين أستراليا ونيوزيلندا يتيح تبادل…
+أعلن وزير الدولة لشؤون الشباب والرياضة د. طارق الجلاهمة، أمس الجمعة، فتح باب التسجيل للمشاركة في النسخة الرابعة من فعالية «يوم الكويت الرياضي»، المقررة في 9 يناير المقبل على جسر الشيخ جابر الأحمد، ضمن موسم الكويت للشباب والرياضة. وقال الجلاهمة، في تصريح لـ«كونا»، إن إقامة الفعالية تأتي في إطار بناء مجتمع رياضي صحي مستدام، وتعزيز ثقافة ممارسة الرياضة لدى مختلف فئات المجتمع، وترسيخ مفهوم «الرياضة للجميع»، بما يسهم في…
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الأنباء.
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الجريدة.
 
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الأنباء.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الجريدة.
 
 **🔎 Between the lines.**
 
-Not available — no AI provider is configured for this run.
+> Not available — no AI provider is configured for this run. Outlets carrying it: جامعة عبدالله السالم: فتح باب الالتحاق للفصل الدراسي الثاني 2027/2026 غداً الأحد حتى 30 ديسمبر
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (1)</b></summary>
+<details><summary><b>References (2)</b></summary>
 
-- **الأنباء** (ar) — [أم تتبرع بكليتها لشخص غريب لتمنح طفلها فرصة لحياة جديدة](https://www.alanba.com.kw/1390888) · 05:28
+- **الأنباء** (ar) — [جامعة عبدالله السالم: فتح باب الالتحاق للفصل الدراسي الثاني 2027/2026 غداً الأحد حتى 30 ديسمبر](https://www.alanba.com.kw/1390979) · 20:11
+- **الجريدة** (ar) — [فتح باب التسجيل في «اليوم الرياضي»](https://www.aljarida.com/article/154597) · 20:27
 
 </details>
 
-### 21. الملك تشارلز يحذر في رسالة الميلاد من أن تحجب التكنولوجيا الجديدة إنسانيتنا
+### 26. الجلاهمة يشيد بـ «تحدي مبارك الكبير الرياضي»
 
-`Government & Politics` · **1 outlet** · الرأي · 4h ago
+`Sport` · **2 outlets** · الأنباء, الجريدة · 8h ago
 
-**Summary.** اعتبر ملك انكلترا تشارلز الثالث في رسالته السنوية بمناسبة عيد الميلاد التي بُثت الجمعة، إنه لا ينبغي السماح للتكنولوجيا الجديدة بأن تحجب ما وصفه بـ"نور الإنسانية الكامن في داخلنا"، في ظل تزايد المخاوف بشأن التطور السريع للذكاء الاصطناعي. زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري» منذ 55 دقيقة دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد» منذ 4 ساعات وأكد الملك الذي هو أيضا رئيس…
+**Summary.** أشاد وزير الدولة لشؤون الشباب والرياضة، د. طارق الجلاهمة، اليوم، بفعالية «تحدي محافظة مبارك الكبير الرياضي» في نسختها الثالثة، بمشاركة أكثر من 4 آلاف متسابق. وقال الجلاهمة، في تصريح صحافي عقب...
 
-اعتبر ملك انكلترا تشارلز الثالث في رسالته السنوية بمناسبة عيد الميلاد التي بُثت الجمعة، إنه لا ينبغي السماح للتكنولوجيا الجديدة بأن تحجب ما وصفه بـ"نور الإنسانية الكامن في داخلنا"، في ظل تزايد المخاوف بشأن التطور السريع للذكاء الاصطناعي. زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري» منذ 55 دقيقة دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد» منذ 4 ساعات وأكد الملك الذي هو أيضا رئيس…
+أشاد وزير الدولة لشؤون الشباب والرياضة، د. طارق الجلاهمة، اليوم، بفعالية «تحدي محافظة مبارك الكبير الرياضي» في نسختها الثالثة، بمشاركة أكثر من 4 آلاف متسابق. وقال الجلاهمة، في تصريح صحافي عقب...
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): الأنباء, الجريدة.
 
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: الأنباء, الجريدة.
 
 **🔎 Between the lines.**
 
-Not available — no AI provider is configured for this run.
+> Not available — no AI provider is configured for this run. Outlets carrying it: 4 آلاف متسابق في تحدي «مبارك الكبير» الرياضي
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (1)</b></summary>
+<details><summary><b>References (2)</b></summary>
 
-- **الرأي** (ar) — [الملك تشارلز يحذر في رسالة الميلاد من أن تحجب التكنولوجيا الجديدة إنسانيتنا](https://www.alraimedia.com/article/10887065/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D8%B2-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%81%D9%8A-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%85%D9%86-%D8%A3%D9%86-%D8%AA%D8%AD%D8%AC%D8%A8-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%AA%D9%86%D8%A7) · 05:45
+- **الأنباء** (ar) — [4 آلاف متسابق في تحدي «مبارك الكبير» الرياضي](https://www.alanba.com.kw/1390920) · 20:11
+- **الجريدة** (ar) — [الجلاهمة يشيد بـ «تحدي مبارك الكبير الرياضي»](https://www.aljarida.com/article/154593) · 20:23
 
 </details>
 
-### 22. تأسيس حزب معارض جديد في اليابان
+### 27. Bahrain condemns drone attacks on Kuwait
 
-`Government & Politics` · **1 outlet** · الرأي · 4h ago
+`World & Region` · **2 outlets** · Arab Times, Kuwait Times · 55m ago
 
-**Summary.** تأسس حزب معارض جديد تحت اسم «الحزب الليبرالي» في اليابان يوم الجمعة، بهدف ترسيخ مكانته كقوة سياسية رئيسية في مجلس الشيوخ الذي لا يتمتع فيه الائتلاف الحاكم بالأغلبية، وذلك حسبما أفادت وكالة أنباء ((كيودو)) اليابانية. الملك تشارلز يحذر في رسالة الميلاد من أن تحجب التكنولوجيا الجديدة إنسانيتنا منذ ساعة زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري» منذ ساعة وفي هذا السياق، قال هاتا «يتعين علينا التصدي…
+**Summary.** MANAMA: Bahrain strongly condemned the drone attacks carried out on Kuwait by armed factions and militias, which it said were launched from Iraqi territory. Bahrain's foreign ministry said in a statement on Friday that the attacks were a flagrant violation of Kuwait's sovereignty and territorial integrity, a serious breach of international law and the UN Charter, a blatant challenge to UN Security Council Resolution…
 
-تأسس حزب معارض جديد تحت اسم «الحزب الليبرالي» في اليابان يوم الجمعة، بهدف ترسيخ مكانته كقوة سياسية رئيسية في مجلس الشيوخ الذي لا يتمتع فيه الائتلاف الحاكم بالأغلبية، وذلك حسبما أفادت وكالة أنباء ((كيودو)) اليابانية. الملك تشارلز يحذر في رسالة الميلاد من أن تحجب التكنولوجيا الجديدة إنسانيتنا منذ ساعة زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري» منذ ساعة وفي هذا السياق، قال هاتا «يتعين علينا التصدي…
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): Arab Times, Kuwait Times.
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: Arab Times, Kuwait Times.
 
 **🔎 Between the lines.**
 
-Not available — no AI provider is configured for this run.
+Not available — no AI provider is configured for this run. Outlets carrying it: Kuwait, Qatar, UAE, Jordan, Bahrain, Turkey and Pakistan Condemn Houthi Attack on Saudi Arabia
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (1)</b></summary>
+<details><summary><b>References (2)</b></summary>
 
-- **الرأي** (ar) — [تأسيس حزب معارض جديد في اليابان](https://www.alraimedia.com/article/10887066/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%AD%D8%B2%D8%A8-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86) · 05:44
+- **Kuwait Times** (en) — [Bahrain condemns drone attacks on Kuwait](https://kuwaittimes.com/article/56183/kuwait/bahrain-condemns-drone-attacks-on-kuwait/) · 09:18
+- **Arab Times** (en) — [Kuwait, Qatar, UAE, Jordan, Bahrain, Turkey and Pakistan Condemn Houthi Attack on Saudi Arabia](https://www.arabtimesonline.com/news/kuwait-qatar-uae-jordan-bahrain-turkey-and-pakistan-condemn-houthi-attack-on-saudi-arabia/) · 07:14
 
 </details>
 
-### 23. وفاة عبدالله المسلم.. رائد في المسرح والإذاعة
+### 28. Over 4,000 take part in third Mubarak Al-Kabeer Sports Challenge
 
-`Culture & Entertainment` · **1 outlet** · الرأي · 8h ago
+`Sport` · **2 outlets** · Arab Times, Kuwait Times · 11h ago
 
-**Summary.** فقدت الساحة الثقافية والفنية الكويتية عبدالله عبدالعزيز عبدالله المسلم، والد الفنان الدكتور عبدالعزيز المسلم، الذي وافته المنية مساء الجمعة 25 ديسمبر، في مستشفى الرازي، عن عمر ناهز 81 عاماً، بعد مسيرة حافلة بالعطاء في مجالات متعددة، ترك خلالها بصمات في المسرح والإذاعة والعمل الأمني والتعاوني. حديقة الحيوانات بالرياض تعيد افتتاح أبوابها غدًا ضمن موسم الرياض 2026 منذ 6 ساعات «الداخلية» تطلق خدمة الاعتراض على المخالفات…
+**Summary.** KUWAIT: Minister of State for Youth and Sports Affairs Dr Tareq Al-Jalahma on Saturday praised the third Mubarak Al-Kabeer Sports Challenge, organized by Mubarak Al-Kabeer Governorate with more than 4,000 participants. Speaking after the start of the main race, Al-Jalahma said the event was important for promoting physical and mental health and raising awareness of the value of sport. He said the large turnout…
 
-فقدت الساحة الثقافية والفنية الكويتية عبدالله عبدالعزيز عبدالله المسلم، والد الفنان الدكتور عبدالعزيز المسلم، الذي وافته المنية مساء الجمعة 25 ديسمبر، في مستشفى الرازي، عن عمر ناهز 81 عاماً، بعد مسيرة حافلة بالعطاء في مجالات متعددة، ترك خلالها بصمات في المسرح والإذاعة والعمل الأمني والتعاوني. حديقة الحيوانات بالرياض تعيد افتتاح أبوابها غدًا ضمن موسم الرياض 2026 منذ 6 ساعات «الداخلية» تطلق خدمة الاعتراض على المخالفات…
+**Why it matters.** Analysed without an AI provider. This story was carried by 2 outlet(s): Arab Times, Kuwait Times.
 
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
+تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 2 وسيلة إعلامية: Arab Times, Kuwait Times.
 
 **🔎 Between the lines.**
 
-Not available — no AI provider is configured for this run.
+Not available — no AI provider is configured for this run. Outlets carrying it: More than 4,000 join Mubarak Al-Kabeer Sports Challenge
 
 > غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
 
 🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
 
-<details><summary><b>References (1)</b></summary>
+<details><summary><b>References (2)</b></summary>
 
-- **الرأي** (ar) — [وفاة عبدالله المسلم.. رائد في المسرح والإذاعة](https://www.alraimedia.com/article/10887059/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D9%88%D9%81%D8%A7%D8%A9-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%B1%D8%A7%D8%A6%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D9%88%D8%A7%D9%84%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9) · 01:47
-
-</details>
-
-### 24. دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد»
-
-`Government & Politics` · **1 outlet** · الرأي · 9h ago
-
-**Summary.** دوت انفجارات مساء الجمعة في كييف عقب صدور إنذار من صواريخ روسية، بعد أكثر من ساعة بقليل من انتهاء وقف إطلاق النار في عيد الميلاد بين موسكو وكييف. وسمع دوي انفجارين على الأقل بعد الهدنة التي استمرت 48 ساعة وأدت إلى انخفاض واضح في الأعمال العدائية، رغم إعلان كلا الطرفين تسجيل انتهاكات. وانتهى مساء الجمعة وقف إطلاق النار الذي استمر 48 ساعة بمناسبة عيد الميلاد بين روسيا وأوكرانيا، وأدى إلى تراجع ملحوظ في الأعمال…
-
-دوت انفجارات مساء الجمعة في كييف عقب صدور إنذار من صواريخ روسية، بعد أكثر من ساعة بقليل من انتهاء وقف إطلاق النار في عيد الميلاد بين موسكو وكييف. وسمع دوي انفجارين على الأقل بعد الهدنة التي استمرت 48 ساعة وأدت إلى انخفاض واضح في الأعمال العدائية، رغم إعلان كلا الطرفين تسجيل انتهاكات. وانتهى مساء الجمعة وقف إطلاق النار الذي استمر 48 ساعة بمناسبة عيد الميلاد بين روسيا وأوكرانيا، وأدى إلى تراجع ملحوظ في الأعمال…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد»](https://www.alraimedia.com/article/10887058/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AF%D9%88%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D9%8A%D9%8A%D9%81-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D8%B9-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF) · 01:13
-
-</details>
-
-### 25. «دوري الفروسية» للرماية من على ظهر الخيل يختتم منافسات الجولة الثالثة
-
-`Sport` · **1 outlet** · الرأي · 10h ago
-
-**Summary.** اختتمت اليوم الجمعة منافسات الجولة الثالثة من دوري الاتحاد الكويتي للفروسية للرماية من على ظهر الخيل للموسم (2026 -2027) التي أقيمت على مضمار نادي الصيد والفروسية. وتصدر الفارس حسين الشويعة الجولة الثالثة من دوري الرماية من على ظهر الخيل لفئة (المحترفين) وجاء بالمركز الثاني الفارس فهد العبدالله وحل الفارس إبراهيم العنزي بالمركز الثالث. نادي «الكويت» يحقق فوزه الأول في البطولة العربية للأندية الأبطال لكرة الماء بتونس…
-
-اختتمت اليوم الجمعة منافسات الجولة الثالثة من دوري الاتحاد الكويتي للفروسية للرماية من على ظهر الخيل للموسم (2026 -2027) التي أقيمت على مضمار نادي الصيد والفروسية. وتصدر الفارس حسين الشويعة الجولة الثالثة من دوري الرماية من على ظهر الخيل لفئة (المحترفين) وجاء بالمركز الثاني الفارس فهد العبدالله وحل الفارس إبراهيم العنزي بالمركز الثالث. نادي «الكويت» يحقق فوزه الأول في البطولة العربية للأندية الأبطال لكرة الماء بتونس…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [«دوري الفروسية» للرماية من على ظهر الخيل يختتم منافسات الجولة الثالثة](https://www.alraimedia.com/article/10887054/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%81%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D9%85%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%B9%D9%84%D9%89-%D8%B8%D9%87%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D9%84-%D9%8A%D8%AE%D8%AA%D8%AA%D9%85-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9) · 00:10
-
-</details>
-
-### 26. زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري»
-
-`Government & Politics` · **1 outlet** · الرأي · 5h ago
-
-**Summary.** ​حضر الزعيم الكوري الشمالي كيم جونغ ⁠أون برفقة أسرته الافتتاح الكبير لمنتجع للتزلج ​احتفالا بما وصفته وسائل الإعلام الحكومية يوم ‌السبت بأنه تذكير «بمستوى الحياة المتحضرة» الذي يسعى إلى توفيره للشعب. دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد» منذ 4 ساعات اليابان: تسريب بيانات 300 ألف شخص إثر هجوم إلكتروني منذ 14 ساعة وقالت الوكالة إنه «عبر عن أمله في أن تشتهر المنطقة كونها منتجع تزلج جذابا…
-
-​حضر الزعيم الكوري الشمالي كيم جونغ ⁠أون برفقة أسرته الافتتاح الكبير لمنتجع للتزلج ​احتفالا بما وصفته وسائل الإعلام الحكومية يوم ‌السبت بأنه تذكير «بمستوى الحياة المتحضرة» الذي يسعى إلى توفيره للشعب. دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد» منذ 4 ساعات اليابان: تسريب بيانات 300 ألف شخص إثر هجوم إلكتروني منذ 14 ساعة وقالت الوكالة إنه «عبر عن أمله في أن تشتهر المنطقة كونها منتجع تزلج جذابا…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري»](https://www.alraimedia.com/article/10887064/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B2%D8%B9%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%B5%D9%81-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D9%84%D9%84%D8%AA%D8%B2%D9%84%D8%AC-%D8%A8%D8%A3%D9%86%D9%87-%D9%86%D8%AC%D8%A7%D8%AD-%D8%AB%D9%88%D8%B1%D9%8A) · 05:02
-
-</details>
-
-### 27. «التحالف» ينشر مشاهد من استهداف ورش تصنيع وتجميع مكونات الصواريخ والمسيرات التابعة للميليشيا الحوثية
-
-`Government & Politics` · **1 outlet** · الرأي · 6h ago
-
-**Summary.** نشر تحالف دعم الشرعية «مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية».
-
-نشر تحالف دعم الشرعية «مشاهد من استهدافات قوات التحالف الجوية لورش تصنيع وتجميع مكونات الصواريخ الباليستية والطائرات المسيرة التابعة للميليشيا الحوثية الإرهابية».
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الرأي.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الرأي.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الرأي** (ar) — [«التحالف» ينشر مشاهد من استهداف ورش تصنيع وتجميع مكونات الصواريخ والمسيرات التابعة للميليشيا الحوثية](https://www.alraimedia.com/article/10887062/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%A7%D9%87%D8%AF-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%88%D8%B1%D8%B4-%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D9%88%D8%AA%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D9%83%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9) · 03:58
-
-</details>
-
-### 28. العراق: أكثر من 700 مليون دولار خسائر في أيام بسبب الهجمات على ناقلات النفط
-
-`Economy & Business` · **1 outlet** · الجريدة · 22h ago
-
-**Summary.** • 13 مُسيرة قادمة من الخارج نفذت هجمات على مدار 7 أيام • تهديد مباشر لاقتصادنا ويقوض الاستقرار المالي ويمس معيشة المواطنين بشكل واضح • استمرارها يدفعنا إلى تقديم مزيد من الخصومات على الأسعار لاستقطاب المشترين وللحيلولة دون إيقاف صادراتنا قال المتحدث باسم الحكومة العراقية حيدر العبودي اليوم الخميس إن العراق خسر في غضون الأيام القليلة الماضية فقط أكثر من 700 مليون دولار بسبب الهجمات بالطائرات المسيرة على ناقلات النفط…
-
-• 13 مُسيرة قادمة من الخارج نفذت هجمات على مدار 7 أيام • تهديد مباشر لاقتصادنا ويقوض الاستقرار المالي ويمس معيشة المواطنين بشكل واضح • استمرارها يدفعنا إلى تقديم مزيد من الخصومات على الأسعار لاستقطاب المشترين وللحيلولة دون إيقاف صادراتنا قال المتحدث باسم الحكومة العراقية حيدر العبودي اليوم الخميس إن العراق خسر في غضون الأيام القليلة الماضية فقط أكثر من 700 مليون دولار بسبب الهجمات بالطائرات المسيرة على ناقلات النفط…
-
-**Why it matters.** Analysed without an AI provider. This story was carried by 1 outlet(s): الجريدة.
-
-تم التحليل دون مزود ذكاء اصطناعي. نشر هذا الخبر 1 وسيلة إعلامية: الجريدة.
-
-**🔎 Between the lines.**
-
-Not available — no AI provider is configured for this run.
-
-> غير متاح — لم يتم إعداد مزود ذكاء اصطناعي لهذه الجولة.
-
-🔴 *Confidence: low* — Extractive mode — no model was used, so no subtext is inferred.
-
-<details><summary><b>References (1)</b></summary>
-
-- **الجريدة** (ar) — [العراق: أكثر من 700 مليون دولار خسائر في أيام بسبب الهجمات على ناقلات النفط](https://www.aljarida.com/article/154515) · 12:14
+- **Kuwait Times** (en) — [Over 4,000 take part in third Mubarak Al-Kabeer Sports Challenge](https://kuwaittimes.com/article/56191/kuwait/over-4000-take-part-in-third-mubarak-al-kabeer-sports-challenge/) · 13:04
+- **Arab Times** (en) — [More than 4,000 join Mubarak Al-Kabeer Sports Challenge](https://www.arabtimesonline.com/news/more-than-4000-join-mubarak-al-kabeer-sports-challenge/) · 20:31
 
 </details>
 
 ---
 
-## 🗞️ Also today (45 more stories)
+## 🗞️ Also today (60 more stories)
 
 Carried by fewer outlets, ranked by reach. Links go to the primary source.
 
-29. نادي «الكويت» يحقق فوزه الأول في البطولة العربية للأندية الأبطال لكرة الماء بتونس — [الرأي](https://www.alraimedia.com/article/10887053/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%8A%D8%AD%D9%82%D9%82-%D9%81%D9%88%D8%B2%D9%87-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D8%A8%D8%AA%D9%88%D9%86%D8%B3) `Sport`
-30. التحالف: حساب «إسهام - بوابة بلاغات التحالف» على «فيسبوك» ليس له علاقة أو ارتباط بقيادة القوات المشتركة — [الرأي](https://www.alraimedia.com/article/10887050/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A5%D8%B3%D9%87%D8%A7%D9%85---%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%B9%D9%84%D9%89-%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83-%D9%84%D9%8A%D8%B3-%D9%84%D9%87-%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D8%A3%D9%88-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9) `Government & Politics`
-31. الكويت ترحب بإعلان الرئيس الأميركي الهدنة بين روسيا وأكرانيا — [الرأي](https://www.alraimedia.com/article/10887048/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7) `World & Region`
-32. حديقة الحيوانات بالرياض تعيد افتتاح أبوابها غدًا ضمن موسم الرياض 2026 — [الرأي](https://www.alraimedia.com/article/10887044/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8%D9%87%D8%A7-%D8%BA%D8%AF%D8%A7-%D8%B6%D9%85%D9%86-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-2026) `Society & Services`
-33. الصين تحذّر من تداعيات القيود الأميركية الجديدة على صادرات الرقائق وتتوعّد بالرد — [الرأي](https://www.alraimedia.com/article/10887041/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF) `World & Region`
-34. فعالية «رمال القطيف» تنطلق بـ30 يوماً من المغامرات الصحراوية — [الرأي](https://www.alraimedia.com/article/10887040/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%B1%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81-%D8%AA%D9%86%D8%B7%D9%84%D9%82-%D8%A830-%D9%8A%D9%88%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A%D8%A9) `Government & Politics`
-35. «المركزي»: 51.89 مليار دينار.. إجمالي الإنفاق في الكويت خلال 11 شهراً عبر 1.53 مليار معاملة — [الرأي](https://www.alraimedia.com/article/10887038/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-5189-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-11-%D8%B4%D9%87%D8%B1%D8%A7-%D8%B9%D8%A8%D8%B1-153-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9) `Economy & Business`
-36. المملكة المتحدة تؤكد تضامنها مع فنلندا في أعقاب انتهاك مجالها الجوي — [الرأي](https://www.alraimedia.com/article/10887051/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D8%B6%D8%A7%D9%85%D9%86%D9%87%D8%A7-%D9%85%D8%B9-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A3%D8%B9%D9%82%D8%A7%D8%A8-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D9%85%D8%AC%D8%A7%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A) `Security & Courts`
-37. روسيا: تركيب معدات جديدة في منشآت النفط لزيادة إمدادات الوقود — [الرأي](https://www.alraimedia.com/article/10887039/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D9%85%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF) `Economy & Business`
-38. وفيات الجمعة 25 ديسمبر 2026 — [الرأي](https://www.alraimedia.com/article/10887047/%D9%88%D9%81%D9%8A%D8%A7%D8%AA/%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-25-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026) `Government & Politics`
-39. يوم كادت الرياح الشمسية تختفي: تفسير جديد بعد 27 عاماً — [الأنباء](https://www.alanba.com.kw/1390881) `World & Region`
-40. تحالف دعم الشرعية في اليمن: حساب «إسهام» لا يتبع لنا ولا يمثل قنواتنا الرسمية — [الأنباء](https://www.alanba.com.kw/1390871) `World & Region`
-41. ملك البحرين والرئيس اللبناني يبحثان سبل تعزيز العلاقات الثنائية — [الأنباء](https://www.alanba.com.kw/1390865) `World & Region`
-42. القبض على طلال مصطفى طلاس نائب وزير الدفاع الأسبق في نظام الأسد — [الجريدة](https://www.aljarida.com/article/154527) `World & Region`
-43. الجيش السوداني: صد هجمات من الدعم السريع انطلاقا من إثيوبياً — [الجريدة](https://www.aljarida.com/article/154521) `World & Region`
-44. الرئيس اللبناني: منفتح على أي حوار دون شروط والحكومة لن تتراجع عن قراراتها — [الجريدة](https://www.aljarida.com/article/154519) `World & Region`
-45. الجيش اليمني: تنفيذ 1257 عملية استهداف ضد الحوثيين في جبهات عدة — [الرأي](https://www.alraimedia.com/article/10887037/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-1257-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D8%B9%D8%AF%D8%A9) `World & Region`
-46. هل ننام لساعات أطول في الشتاء بسبب قصر النهار؟ — [الجريدة](https://www.aljarida.com/article/154517) `Government & Politics`
-47. بشار عبدالله: إنجازات الراميين المضف وعبدالملك.. تعكس المكانة المتميزة للرماية الكويتية — [الرأي](https://www.alraimedia.com/article/10887034/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%B4%D8%A7%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D9%85%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B6%D9%81-%D9%88%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%AA%D8%B9%D9%83%D8%B3-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%8A%D8%B2%D8%A9-%D9%84%D9%84%D8%B1%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9) `Sport`
-48. الهدنة المؤقتة بين روسيا وأوكرانيا تصمد في يومها الثاني — [الرأي](https://www.alraimedia.com/article/10887032/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B5%D9%85%D8%AF-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A) `World & Region`
-49. دراسة: دماغ المصاب بالاكتئاب الشديد.. أكبر سناً من أقرانه — [الرأي](https://www.alraimedia.com/article/10887029/%D8%AA%D8%B1%D9%86%D8%AF%D9%86%D8%BA/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AF%D9%85%D8%A7%D8%BA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A3%D9%83%D8%A8%D8%B1-%D8%B3%D9%86%D8%A7-%D9%85%D9%86-%D8%A3%D9%82%D8%B1%D8%A7%D9%86%D9%87) `Government & Politics`
-50. «اتحاد اليد» يعلن عن قائمة «الأزرق» النهائية لكأس العالم — [الرأي](https://www.alraimedia.com/article/10887036/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%8A%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85) `Sport`
-51. اليابان: تسريب بيانات 300 ألف شخص إثر هجوم إلكتروني — [الرأي](https://www.alraimedia.com/article/10887035/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-300-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D8%A5%D8%AB%D8%B1-%D9%87%D8%AC%D9%88%D9%85-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A) `Government & Politics`
-52. سعر برميل النفط الكويتي ينخفض إلى 73.63 دولار — [الرأي](https://www.alraimedia.com/article/10887030/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D8%B3%D8%B9%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D9%86%D8%AE%D9%81%D8%B6-%D8%A5%D9%84%D9%89-7363-%D8%AF%D9%88%D9%84%D8%A7%D8%B1) `Economy & Business`
-53. «الشاباك» يعتقل مستوطناً خطط لاغتيال شخصية سياسية كبيرة — [الجريدة](https://www.aljarida.com/article/154526) `World & Region`
-54. مقبرة عمرها أكثر من 4600 عام تستقبل أشعة الشمس مع بداية الشتاء — [الأنباء](https://www.alanba.com.kw/1390710) `World & Region`
-55. تدفع 1000 يورو لتنام في «فريزر»؟.. فندق فنلندي يثير جدل المنصات — [الأنباء](https://www.alanba.com.kw/1390705) `World & Region`
-56. غضب الجمهور يغير عروض «أفنجرز: دومزداي» — [الأنباء](https://www.alanba.com.kw/1390703) `World & Region`
-57. متطوعون يُسابقون الزمن لإنقاذ عمل فني ضخم من الورق المقوى بعدما غمرته المياه — [الأنباء](https://www.alanba.com.kw/1390724) `World & Region`
-58. كرة نارية فائقة السطوع تظهر في سماء البرازيل رغم ضوء النهار — [الأنباء](https://www.alanba.com.kw/1390728) `World & Region`
-59. هاتفك الذكي يحتوي على ذهب.. فكم تبلغ قيمته؟ — [الأنباء](https://www.alanba.com.kw/1390853) `World & Region`
-60. بعد نحو 4 عقود من الشلل.. رجل يُحرِّك مفاصل ساقيه بإرادته — [الأنباء](https://www.alanba.com.kw/1390709) `World & Region`
-61. علماء يحولون خلايا سمكة زينة إلى مصادر ليزر مجهرية — [الأنباء](https://www.alanba.com.kw/1390876) `World & Region`
-62. على دراجة في صقيع سيبيريا.. مغامر فرنسي يسعى إلى قطع 50 ألف كيلومتر بلا محرك — [الأنباء](https://www.alanba.com.kw/1390869) `World & Region`
-63. Qatar turns to US gas as Iran conflict disrupts LNG exports — [Arab Times](https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/) `World & Region`
-64. Kuwait to blacklist companies violating ministry contracts — [Arab Times](https://www.arabtimesonline.com/news/kuwait-to-blacklist-companies-violating-ministry-contracts/) `Government & Politics`
-65. After UK Navy, Iranian Regime Designates Australian Navy as ‘Terrorist Organization’ — [Arab Times](https://www.arabtimesonline.com/news/after-uk-navy-iranian-regime-designates-australian-navy-as-terrorist-organization/) `Government & Politics`
-66. Al Jazeera condemns closure of Islamabad bureau, urges Pakistan to reverse decision — [Arab Times](https://www.arabtimesonline.com/news/al-jazeera-condemns-closure-of-islamabad-bureau-urges-pakistan-to-reverse-decision/) `Government & Politics`
-67. Kuwait launches online service to appeal traffic violations through Sahel app — [Arab Times](https://www.arabtimesonline.com/news/kuwait-launches-online-service-to-appeal-traffic-violations-through-sahel-app/) `Society & Services`
-68. Kuwait condemns drone attacks launched from Iraqi territory — [Arab Times](https://www.arabtimesonline.com/news/kuwait-condemns-drone-attacks-launched-from-iraqi-territory/) `Government & Politics`
-69. Iraqis Plan Protest Outside Iranian Embassy Over Attacks on Oil Tankers — [Arab Times](https://www.arabtimesonline.com/news/iraqis-plan-protest-outside-iranian-embassy-over-attacks-on-oil-tankers/) `Economy & Business`
-70. Iranian Militia Kataib Hezbollah from Iraq claims attack on US base in Kuwait — [Arab Times](https://www.arabtimesonline.com/news/iranian-militia-kataib-hezbollah-from-iraq-claims-attack-on-us-base-in-kuwait/) `World & Region`
-71. Christmas storm disrupts US travel, leaves hundreds of thousands without power — [Arab Times](https://www.arabtimesonline.com/news/christmas-storm-disrupts-us-travel-leaves-hundreds-of-thousands-without-power/) `Government & Politics`
-72. Gaza's Christians Mark Fourth Christmas Amid War as Community Shrinks to 537 — [Arab Times](https://www.arabtimesonline.com/news/gazas-christians-mark-fourth-christmas-amid-war-as-community-shrinks-to-537/) `World & Region`
-73. Italy Sees Sharp Rise in Flu and COVID-19 as Respiratory Infections Hit 5.5 Million — [Arab Times](https://www.arabtimesonline.com/news/italy-sees-sharp-rise-in-flu-and-covid-19-as-respiratory-infections-hit-55-million/) `Government & Politics`
+29. Kuwait Club earn first win at Arab water polo championship — [Kuwait Times](https://kuwaittimes.com/article/56188/sports/kuwait-club-earn-first-win-at-arab-water-polo-championship/) `Sport` *(+1: Arab Times)*
+30. Registration opens for fourth Kuwait Sports Day on Jaber Bridge — [Kuwait Times](https://kuwaittimes.com/article/56178/kuwait/registration-opens-for-fourth-kuwait-sports-day-on-jaber-bridge/) `Sport` *(+1: Arab Times)*
+31. السعودية: وفاة امرأتين وإصابة 24 بشظايا اعتراض صاروخ — [الرأي](https://www.alraimedia.com/article/10887081/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%85%D8%B1%D8%A3%D8%AA%D9%8A%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-24-%D8%A8%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE) `World & Region` *(+1: الجريدة)*
+32. القادسية يواصل تدريباته في الدوحة بقيادة الشطي — [الجريدة](https://www.aljarida.com/article/154601) `Sport` *(+1: الأنباء)*
+33. «أزرق اليد» يغادر إلى المحطة الأخيرة في أيسلندا قبل المونديال — [الجريدة](https://www.aljarida.com/article/154580) `Sport` *(+1: الأنباء)*
+34. Kuwait to experience fog and reduced visibility until Sunday morning — [Times Kuwait](https://timeskuwait.com/kuwait-to-experience-fog-and-reduced-visibility-until-sunday-morning/) `Government & Politics` *(+1: Arab Times)*
+35. البديوي يدين اعتداءات الميليشيات العراقية على الكويت: انتهاك سافر وخطير لسيادتها وحرمة أراضيها — [الأنباء](https://www.alanba.com.kw/1390914) `Government & Politics`
+36. رفع الاحتياطي القانوني للبنك الصناعي إلى 52.9 مليون دينار — [الرأي](https://www.alraimedia.com/article/10887165/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A-%D9%84%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D9%84%D9%89-529-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1) `Economy & Business`
+37. منظومة جديدة شاملة لتنظيم سكن العمال وحفظ حقوقهم — [الرأي](https://www.alraimedia.com/article/10887159/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84-%D9%88%D8%AD%D9%81%D8%B8-%D8%AD%D9%82%D9%88%D9%82%D9%87%D9%85) `Government & Politics`
+38. اليوسف: من يحتاج أي شيء... أنا حاضر على مدار الساعة — [الرأي](https://www.alraimedia.com/article/10887134/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%8A%D9%88%D8%B3%D9%81-%D9%85%D9%86-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D8%A3%D9%8A-%D8%B4%D9%8A%D8%A1-%D8%A3%D9%86%D8%A7-%D8%AD%D8%A7%D8%B6%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9) `Government & Politics`
+39. «تحدي مبارك الكبير»... مشاركة واسعة وحضور لكبار السن وذوي الإعاقة — [الرأي](https://www.alraimedia.com/article/10887137/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%AA%D8%AD%D8%AF%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D9%88%D8%AD%D8%B6%D9%88%D8%B1-%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D9%88%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9) `Government & Politics`
+40. الكويت تحتضن مؤتمر الجمعية الأميركية للعلاج الإشعاعي للأورام في الخليج — [الرأي](https://www.alraimedia.com/article/10887139/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%84%D8%A5%D8%B4%D8%B9%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC) `Government & Politics`
+41. السميط لـ «الراي»: قانون الأسرة مطلع العام المقبل — [الرأي](https://www.alraimedia.com/article/10887140/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D9%85%D9%8A%D8%B7-%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D8%B7%D9%84%D8%B9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84) `Government & Politics`
+42. كنائس الكويت احتفلت بعيد الميلاد — [الرأي](https://www.alraimedia.com/article/10887142/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%83%D9%86%D8%A7%D8%A6%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D8%AD%D8%AA%D9%81%D9%84%D8%AA-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF) `Government & Politics`
+43. كاميرات إلزامية في مركبات «تطبيقات نقل الركاب» — [الرأي](https://www.alraimedia.com/article/10887158/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D8%B2%D8%A7%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A8) `Government & Politics`
+44. أول ديوانية للجيولوجيين والمهتمين بـ «علوم الأرض» — [الرأي](https://www.alraimedia.com/article/10887138/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D9%88%D9%84-%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%87%D8%AA%D9%85%D9%8A%D9%86-%D8%A8-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6) `Government & Politics`
+45. رسائل تعيين المعلمين المتدربين عبر «سهل» — [الأنباء](https://www.alanba.com.kw/1390969) `Society & Services`
+46. الجامعة العربية تدين الاعتداء على الكويت من الأراضي العراقية: انتهاك صارخ لسيادتها وسلامة أراضيها — [الأنباء](https://www.alanba.com.kw/1390915) `Society & Services`
+47. «الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين أولوية قصوى — [الأنباء](https://www.alanba.com.kw/1390918) `Government & Politics`
+48. النائب الأول: تخريج 32 سفيراً سيبرانياً لمواجهة التحديات الرقمية — [الأنباء](https://www.alanba.com.kw/1390968) `Government & Politics`
+49. «الأنباء» تنشر الاشتراطات الصحية لأداء فريضة الحج لموسم 2027 — [الأنباء](https://www.alanba.com.kw/1390923) `Government & Politics`
+50. «البترول الوطنية» ترسي عقود خدمات التغذية بـ20.64 مليون دينار — [الجريدة](https://www.aljarida.com/article/154630) `Economy & Business`
+51. «الشؤون» تعتمد بطاقات الوصف الوظيفي للوظائف الإشرافية والتنفيذية بقطاع الوزير — [الأنباء](https://www.alanba.com.kw/1390999) `Government & Politics`
+52. «التجارة» تستحدث 3 أنشطة اقتصادية جديدة — [الأنباء](https://www.alanba.com.kw/1390997) `Economy & Business`
+53. «القوى العاملة»: 3 شرائح لبدل سكن العمال بنسب 10% و20% و30% من الأجر — [الأنباء](https://www.alanba.com.kw/1390998) `Government & Politics`
+54. «البلدية» تسمح بمطاعم تقدم الشيشة في مناطق السكن الاستثماري — [الأنباء](https://www.alanba.com.kw/1390996) `Government & Politics`
+55. «الشؤون» تعيد تنظيم الصندوق الاجتماعي للمقاهي الشعبية — [الأنباء](https://www.alanba.com.kw/1390994) `Government & Politics`
+56. «شؤون القصر» تكرم فائزتين في مسابقة الكويت الكبرى لحفظ القرآن الكريم وتجويده — [الأنباء](https://www.alanba.com.kw/1390976) `Government & Politics`
+57. 7.6 مليار دولار تستثمرها مصر في 8 مشاريع بصناعة الفوسفات — [الرأي](https://www.alraimedia.com/article/10887110/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/76-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AA%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%87%D8%A7-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-8-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A8%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B3%D9%81%D8%A7%D8%AA) `Economy & Business`
+58. «Ooredoo الكويت» تدعم شراكة القطاع الحكومي — [الرأي](https://www.alraimedia.com/article/10887111/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/ooredoo-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D8%B9%D9%85-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A) `Economy & Business`
+59. «التجاري» يعزّز تواصله المباشر مع العملاء — [الرأي](https://www.alraimedia.com/article/10887113/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1) `Economy & Business`
+60. هل يرفع الذكاء الاصطناعي ما تخفضه البنوك المركزية؟ — [الرأي](https://www.alraimedia.com/article/10887114/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%87%D9%84-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D8%A7-%D8%AA%D8%AE%D9%81%D8%B6%D9%87-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9) `Economy & Business`
+61. حملة بيئية لتنظيف شاطئ السلام بالشويخ — [الجريدة](https://www.aljarida.com/article/154585) `Government & Politics`
+62. النائب الأول في ختام حملة «سور» لـ«الأمن السيبراني»: ستحملون الراية في قيادة القطاع مستقبلاً — [الرأي](https://www.alraimedia.com/article/10887077/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%AD%D9%85%D9%84%D8%A9-%D8%B3%D9%88%D8%B1-%D9%84%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%B3%D8%AA%D8%AD%D9%85%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D8%A7) `Security & Courts`
+63. Thousands without heating in Kyiv as Russia resumes strikes — [Kuwait Times](https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/) `World & Region`
+64. الكنيسة الكاثوليكية تحيي «عيد الميلاد» في الكويت — [الجريدة](https://www.aljarida.com/article/154565) `Government & Politics`
+65. «الأشغال» تنفذ إغلاقات كلية وجزئية لعدد من الطرق حتى 31 ديسمبر — [الجريدة](https://www.aljarida.com/article/154545) `Government & Politics`
+66. مساعدات كويتية تغيث غزة لمواجهة الشتاء — [الجريدة](https://www.aljarida.com/article/154598) `World & Region`
+67. كتائب حزب الله تحذر من الاقتراب من السفارة الأميركية في بغداد — [الجريدة](https://www.aljarida.com/article/154547) `World & Region`
+68. البرميل الكويتي ينخفض 2.31 دولار ليبلغ 73.63 — [الجريدة](https://www.aljarida.com/article/154583) `Economy & Business`
+69. أسعار العقارات السكنية مرشحة لمزيد من التراجع في 2027 — [الجريدة](https://www.aljarida.com/article/154562) `Economy & Business`
+70. الشال: الحاجة إلى إصلاحات مالية واقتصادية جذرية غير قابلة للانتظار — [الجريدة](https://www.aljarida.com/article/154560) `Economy & Business`
+71. «برقان» يفتتح مقره الجديد بمبنى T1 في مطار الكويت الدولي — [الجريدة](https://www.aljarida.com/article/154551) `Economy & Business`
+72. أمين «التعاون» يدين الاعتداءات على الكويت: على الحكومة العراقية اتخاذ إجراءات حازمة وفاعلة لوقفها — [الرأي](https://www.alraimedia.com/article/10887075/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AD%D8%A7%D8%B2%D9%85%D8%A9-%D9%88%D9%81%D8%A7%D8%B9%D9%84%D8%A9-%D9%84%D9%88%D9%82%D9%81%D9%87%D8%A7) `World & Region`
+73. الحبس حتى 3 سنوات وغرامة تصل إلى 50 ألف دينار للاتجار بالكائنات المهددة بالانقراض — [الجريدة](https://www.aljarida.com/article/154542) `Economy & Business`
+74. البديوي يدين الاعتداءات على الكويت ويدعو بغداد إلى وقفها ومنع تكرارها — [الجريدة](https://www.aljarida.com/article/154541) `Government & Politics`
+75. «البترول الوطنية»: 1.8 مليون قدم مكعبة معدل اللقيم بمصنع إسالة الغاز — [الجريدة](https://www.aljarida.com/article/154576) `Economy & Business`
+76. Ooredoo الكويت تشارك في {إطلاق منظومة تقارير الاستدامة} — [الجريدة](https://www.aljarida.com/article/154567) `Economy & Business`
+77. «التجارة» تفتح باب التعديلات على رخص «الأعمال الحرة» وبياناتها... بلا مقار — [الجريدة](https://www.aljarida.com/article/154573) `Economy & Business`
+78. 51.89 مليار دينار أنفقت حتى نوفمبر من الكويتيين والمقيمين — [الجريدة](https://www.aljarida.com/article/154571) `Economy & Business`
+79. الشال: 3.7% نمو أرباح البنوك في 9 أشهر إلى 1.35 مليار دينار — [الجريدة](https://www.aljarida.com/article/154559) `Economy & Business`
+80. الشال: دول الخليج أمام فرصة لخلق مشروع مشترك في الذكاء الاصطناعي — [الجريدة](https://www.aljarida.com/article/154557) `Economy & Business`
+81. الشال: بنوك الخليج المركزية مطالبة بحساب تكلفة التبعية للدولار — [الجريدة](https://www.aljarida.com/article/154558) `Economy & Business`
+82. اتفاق على الرئاسة الدورية لمنظمة الأمن والتعاون الأوروبي لمدة 4 سنوات — [الجريدة](https://www.aljarida.com/article/154643) `World & Region`
+83. الرئيس الكوبي: لن نستسلم في مواجهة العدوان الأميركي — [الجريدة](https://www.aljarida.com/article/154642) `World & Region`
+84. «التعاون الخليجي» يدين الاعتداء الحوثي الآثم على الرياض ويطالب بتحرك دولي عاجل وحازم لمحاسبة مرتكبيه — [الأنباء](https://www.alanba.com.kw/1390986) `World & Region`
+85. السعودية: وفاتان و24 إصابة جراء شظايا صاروخ «حوثي» تجاه الرياض — [الأنباء](https://www.alanba.com.kw/1390932) `World & Region`
+86. «هيئة الاتصالات»: 21 ألف دينار شهرياً لكل 10 جيجابيت من سعات الإنترنت الدولية — [الرأي](https://www.alraimedia.com/article/10887163/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-21-%D8%A3%D9%84%D9%81-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7-%D9%84%D9%83%D9%84-10-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A%D8%AA-%D9%85%D9%86-%D8%B3%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9) `Economy & Business`
+87. «المالية» تحدّث قواعد زكاة الشركات المساهمة.. بطاقة ضريبية ومهل للتسجيل — [الرأي](https://www.alraimedia.com/article/10887162/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AF%D8%AB-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%B2%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%88%D9%85%D9%87%D9%84-%D9%84%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84) `Government & Politics`
+88. «المالية» تعدّل القواعد التنفيذية لضريبة الدخل.. وحجز 5% من قيمة العقود و15% على توزيعات الأرباح — [الرأي](https://www.alraimedia.com/article/10887160/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%84-%D9%88%D8%AD%D8%AC%D8%B2-5-%D9%85%D9%86-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D9%8815-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD) `Economy & Business`
 
 ---
 
@@ -858,113 +885,307 @@ Carried by fewer outlets, ranked by reach. Links go to the primary source.
 
 Every article collected in this window, grouped by outlet. This is the raw record behind the briefing above.
 
-### الرأي — 42 articles
+### الرأي — 89 articles
 
-- 00:48 `latest` [رابطة العالم الإسلامي تدين الاعتداءات بطائرات مسيرة على الكويت](https://www.alraimedia.com/article/10887057/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B1%D8%A7%D8%A8%D8%B7%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA)
-- 00:44 `latest` [الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي العراقية](https://www.alraimedia.com/article/10887056/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9)
-- 00:33 `latest` [الإمارات تدين استهداف الكويت بطائرات مسيرة قادمة من العراق](https://www.alraimedia.com/article/10887055/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82)
-- 19:58 `latest` [مصر تدين انتهاك الحدود الشرقية للسودان](https://www.alraimedia.com/article/10887045/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86)
-- 23:16 `latest` [السعودية تدين الاعتداءات الآثمة التي استهدفت الكويت بالطائرات المسيرة من الأراضي العراقية](https://www.alraimedia.com/article/10887052/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D8%AB%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9)
-- 19:18 `latest` [الكويت تدين الاعتداءات الآثمة التي شنتها الفصائل والميليشيات والجماعات المسلحة من الأراضي العراقية ضد البلاد](https://www.alraimedia.com/article/10887043/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A2%D8%AB%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B4%D9%86%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D9%88%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF)
-- 11:01 `latest` [التحالف: اعتراض وتدمير «مُسيّرة» أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض](https://www.alraimedia.com/article/10887031/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A3%D8%B7%D9%84%D9%82%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6)
-- 04:16 `latest` [البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي](https://www.alraimedia.com/article/10887063/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AC%D8%B2%D8%A1-%D9%84%D8%A7-%D9%8A%D8%AA%D8%AC%D8%B2%D8%A3-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A)
-- 20:56 `latest` [الكويت تدين وتستنكر بشدة التفجير الذي استهدف أحد الحواجز الأمنية في سوريا](https://www.alraimedia.com/article/10887049/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D9%88%D8%AA%D8%B3%D8%AA%D9%86%D9%83%D8%B1-%D8%A8%D8%B4%D8%AF%D8%A9-%D8%A7%D9%84%D8%AA%D9%81%D8%AC%D9%8A%D8%B1-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A3%D8%AD%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D8%AC%D8%B2-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7)
-- 19:01 `latest` [«الداخلية» تطلق خدمة الاعتراض على المخالفات المرورية عبر «سهل»](https://www.alraimedia.com/article/10887042/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%B3%D9%87%D9%84)
-- 12:24 `latest` [3 إصابات بحريق منزل في منطقة صباح الأحمد](https://www.alraimedia.com/article/10887033/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A3%D9%85%D9%86%D9%8A%D8%A9/3-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D9%86%D8%B2%D9%84-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%AF)
-- 20:14 `latest` [الجلاهمة يعلن فتح باب التسجيل للمشاركة في النسخة الـ 4 من يوم الكويت الرياضي](https://www.alraimedia.com/article/10887046/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D9%87%D9%85%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84-4-%D9%85%D9%86-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A)
-- 08:57 `latest` [وزيرة "الشؤون": لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و"هيئة الإعاقة" أو الإخلال بالتزاماتها](https://www.alraimedia.com/article/10887070/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D9%84%D8%A7-%D8%AA%D9%87%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%AA%D9%82%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D9%88%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA%D9%87%D8%A7)
-- 06:53 `latest` [أمطار غزيرة وفيضانات تودي بحياة 17 شخصا في الإكوادور](https://www.alraimedia.com/article/10887067/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-17-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1)
-- 08:08 `latest` [مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل](https://www.alraimedia.com/article/10887068/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%B5%D8%B1%D8%B9-13-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D8%AF%D8%A7%D8%B1-%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84)
-- 08:50 `latest` [كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية](https://www.alraimedia.com/article/10887069/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%BA%D9%88%D8%A7%D8%B5%D8%A9-%D8%AA%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9)
-- 02:32 `latest` [البحرين تعرب عن التضامن الكامل مع الكويت](https://www.alraimedia.com/article/10887061/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D8%AA%D8%B9%D8%B1%D8%A8-%D8%B9%D9%86-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA)
-- 02:24 `latest` [مصر تدين الاعتداءات على الكويت وتجدد التأكيد على التضامن الكامل معها](https://www.alraimedia.com/article/10887060/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%AA%D8%AC%D8%AF%D8%AF-%D8%A7%D9%84%D8%AA%D8%A3%D9%83%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%85%D8%B9%D9%87%D8%A7)
-- 05:45 `latest` [الملك تشارلز يحذر في رسالة الميلاد من أن تحجب التكنولوجيا الجديدة إنسانيتنا](https://www.alraimedia.com/article/10887065/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%AA%D8%B4%D8%A7%D8%B1%D9%84%D8%B2-%D9%8A%D8%AD%D8%B0%D8%B1-%D9%81%D9%8A-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%85%D9%86-%D8%A3%D9%86-%D8%AA%D8%AD%D8%AC%D8%A8-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%AA%D9%86%D8%A7)
-- 05:44 `latest` [تأسيس حزب معارض جديد في اليابان](https://www.alraimedia.com/article/10887066/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%AD%D8%B2%D8%A8-%D9%85%D8%B9%D8%A7%D8%B1%D8%B6-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86)
-- 01:47 `latest` [وفاة عبدالله المسلم.. رائد في المسرح والإذاعة](https://www.alraimedia.com/article/10887059/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D9%88%D9%81%D8%A7%D8%A9-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85-%D8%B1%D8%A7%D8%A6%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D9%88%D8%A7%D9%84%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9)
-- 01:13 `latest` [دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد»](https://www.alraimedia.com/article/10887058/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AF%D9%88%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%83%D9%8A%D9%8A%D9%81-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D9%86-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D8%B9-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF)
-- 00:10 `latest` [«دوري الفروسية» للرماية من على ظهر الخيل يختتم منافسات الجولة الثالثة](https://www.alraimedia.com/article/10887054/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%81%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D9%85%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%B9%D9%84%D9%89-%D8%B8%D9%87%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D9%84-%D9%8A%D8%AE%D8%AA%D8%AA%D9%85-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9)
-- 05:02 `latest` [زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري»](https://www.alraimedia.com/article/10887064/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B2%D8%B9%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%B5%D9%81-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D9%86%D8%AA%D8%AC%D8%B9-%D9%84%D9%84%D8%AA%D8%B2%D9%84%D8%AC-%D8%A8%D8%A3%D9%86%D9%87-%D9%86%D8%AC%D8%A7%D8%AD-%D8%AB%D9%88%D8%B1%D9%8A)
-- 03:58 `latest` [«التحالف» ينشر مشاهد من استهداف ورش تصنيع وتجميع مكونات الصواريخ والمسيرات التابعة للميليشيا الحوثية](https://www.alraimedia.com/article/10887062/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D9%86%D8%B4%D8%B1-%D9%85%D8%B4%D8%A7%D9%87%D8%AF-%D9%85%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%88%D8%B1%D8%B4-%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D9%88%D8%AA%D8%AC%D9%85%D9%8A%D8%B9-%D9%85%D9%83%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D8%A9)
-- 23:30 `latest` [نادي «الكويت» يحقق فوزه الأول في البطولة العربية للأندية الأبطال لكرة الماء بتونس](https://www.alraimedia.com/article/10887053/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%8A%D8%AD%D9%82%D9%82-%D9%81%D9%88%D8%B2%D9%87-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A1-%D8%A8%D8%AA%D9%88%D9%86%D8%B3)
-- 21:41 `latest` [التحالف: حساب «إسهام - بوابة بلاغات التحالف» على «فيسبوك» ليس له علاقة أو ارتباط بقيادة القوات المشتركة](https://www.alraimedia.com/article/10887050/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A5%D8%B3%D9%87%D8%A7%D9%85---%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%A8%D9%84%D8%A7%D8%BA%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%B9%D9%84%D9%89-%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83-%D9%84%D9%8A%D8%B3-%D9%84%D9%87-%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D8%A3%D9%88-%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9)
-- 20:52 `latest` [الكويت ترحب بإعلان الرئيس الأميركي الهدنة بين روسيا وأكرانيا](https://www.alraimedia.com/article/10887048/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B1%D8%AD%D8%A8-%D8%A8%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7)
-- 19:56 `latest` [حديقة الحيوانات بالرياض تعيد افتتاح أبوابها غدًا ضمن موسم الرياض 2026](https://www.alraimedia.com/article/10887044/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%AD%D8%AF%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%A3%D8%A8%D9%88%D8%A7%D8%A8%D9%87%D8%A7-%D8%BA%D8%AF%D8%A7-%D8%B6%D9%85%D9%86-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-2026)
-- 18:13 `latest` [الصين تحذّر من تداعيات القيود الأميركية الجديدة على صادرات الرقائق وتتوعّد بالرد](https://www.alraimedia.com/article/10887041/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%AA%D8%AF%D8%A7%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%88%D8%AA%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF)
-- 17:39 `latest` [فعالية «رمال القطيف» تنطلق بـ30 يوماً من المغامرات الصحراوية](https://www.alraimedia.com/article/10887040/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A9-%D8%B1%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B7%D9%8A%D9%81-%D8%AA%D9%86%D8%B7%D9%84%D9%82-%D8%A830-%D9%8A%D9%88%D9%85%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D9%85%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A%D8%A9)
-- 16:39 `latest` [«المركزي»: 51.89 مليار دينار.. إجمالي الإنفاق في الكويت خلال 11 شهراً عبر 1.53 مليار معاملة](https://www.alraimedia.com/article/10887038/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-5189-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%A5%D8%AC%D9%85%D8%A7%D9%84%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D9%81%D8%A7%D9%82-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AE%D9%84%D8%A7%D9%84-11-%D8%B4%D9%87%D8%B1%D8%A7-%D8%B9%D8%A8%D8%B1-153-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A9)
-- 22:35 `latest` [المملكة المتحدة تؤكد تضامنها مع فنلندا في أعقاب انتهاك مجالها الجوي](https://www.alraimedia.com/article/10887051/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D8%B6%D8%A7%D9%85%D9%86%D9%87%D8%A7-%D9%85%D8%B9-%D9%81%D9%86%D9%84%D9%86%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A3%D8%B9%D9%82%D8%A7%D8%A8-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D9%85%D8%AC%D8%A7%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%AC%D9%88%D9%8A)
-- 17:33 `latest` [روسيا: تركيب معدات جديدة في منشآت النفط لزيادة إمدادات الوقود](https://www.alraimedia.com/article/10887039/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D9%85%D8%B9%D8%AF%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A5%D9%85%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%AF)
-- 20:21 `latest` [وفيات الجمعة 25 ديسمبر 2026](https://www.alraimedia.com/article/10887047/%D9%88%D9%81%D9%8A%D8%A7%D8%AA/%D9%88%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-25-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026)
-- 15:40 `latest` [الجيش اليمني: تنفيذ 1257 عملية استهداف ضد الحوثيين في جبهات عدة](https://www.alraimedia.com/article/10887037/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-1257-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B6%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D8%B9%D8%AF%D8%A9)
-- 13:37 `latest` [بشار عبدالله: إنجازات الراميين المضف وعبدالملك.. تعكس المكانة المتميزة للرماية الكويتية](https://www.alraimedia.com/article/10887034/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%B4%D8%A7%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D9%85%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B6%D9%81-%D9%88%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%AA%D8%B9%D9%83%D8%B3-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%8A%D8%B2%D8%A9-%D9%84%D9%84%D8%B1%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9)
-- 11:42 `latest` [الهدنة المؤقتة بين روسيا وأوكرانيا تصمد في يومها الثاني](https://www.alraimedia.com/article/10887032/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D9%82%D8%AA%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B5%D9%85%D8%AF-%D9%81%D9%8A-%D9%8A%D9%88%D9%85%D9%87%D8%A7-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A)
-- 10:15 `latest` [دراسة: دماغ المصاب بالاكتئاب الشديد.. أكبر سناً من أقرانه](https://www.alraimedia.com/article/10887029/%D8%AA%D8%B1%D9%86%D8%AF%D9%86%D8%BA/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D8%AF%D9%85%D8%A7%D8%BA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A7%D9%84%D8%A7%D9%83%D8%AA%D8%A6%D8%A7%D8%A8-%D8%A7%D9%84%D8%B4%D8%AF%D9%8A%D8%AF-%D8%A3%D9%83%D8%A8%D8%B1-%D8%B3%D9%86%D8%A7-%D9%85%D9%86-%D8%A3%D9%82%D8%B1%D8%A7%D9%86%D9%87)
-- 15:37 `latest` [«اتحاد اليد» يعلن عن قائمة «الأزرق» النهائية لكأس العالم](https://www.alraimedia.com/article/10887036/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%8A%D8%AF-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D9%86-%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A9-%D9%84%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85)
-- 14:33 `latest` [اليابان: تسريب بيانات 300 ألف شخص إثر هجوم إلكتروني](https://www.alraimedia.com/article/10887035/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-300-%D8%A3%D9%84%D9%81-%D8%B4%D8%AE%D8%B5-%D8%A5%D8%AB%D8%B1-%D9%87%D8%AC%D9%88%D9%85-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A)
-- 10:39 `latest` [سعر برميل النفط الكويتي ينخفض إلى 73.63 دولار](https://www.alraimedia.com/article/10887030/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D8%B3%D8%B9%D8%B1-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A-%D9%8A%D9%86%D8%AE%D9%81%D8%B6-%D8%A5%D9%84%D9%89-7363-%D8%AF%D9%88%D9%84%D8%A7%D8%B1)
+- 23:38 `local` [سلطنة عمان تدين الاعتداءات على الكويت والسعودية](https://www.alraimedia.com/article/10887156/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+- 19:03 `local` [الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية](https://www.alraimedia.com/article/10887086/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9-%D9%84%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9)
+- 12:19 `world` [جامعة الدول العربية تدين الاعتداءات التي استهدفت الكويت: تهديد لأمن المنطقة واستقرارها](https://www.alraimedia.com/article/10887074/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D9%81%D8%AA-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1%D9%87%D8%A7)
+- 22:00 `local` [«AUM» تختتم مشاركتها في كأس السوبر السعودي](https://www.alraimedia.com/article/10887152/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/aum-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%AA%D9%87%D8%A7-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A)
+- 18:28 `world` [«التحالف» يعلن تدمير 4 سفن نقلت مصادر حيوية للحوثيين عبر ميناء رأس عيسى](https://www.alraimedia.com/article/10887085/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-4-%D8%B3%D9%81%D9%86-%D9%86%D9%82%D9%84%D8%AA-%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%B9%D8%A8%D8%B1-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89)
+- 22:00 `local` [«النجاة الخيرية» تكرّم خرّيجي برنامج «مساعد محامٍ»](https://www.alraimedia.com/article/10887136/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%A9-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AA%D9%83%D8%B1%D9%85-%D8%AE%D8%B1%D9%8A%D8%AC%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D9%85%D8%AD%D8%A7%D9%85)
+- 22:00 `local` [ربط بين «العدل» و«القوى العاملة» لتسريع إحالة الشكاوى العمالية](https://www.alraimedia.com/article/10887135/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%B1%D8%A8%D8%B7-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D9%88%D8%A7%D9%84%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A5%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D9%83%D8%A7%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D9%8A%D8%A9)
+- 14:56 `local` [«الصحة» تعزّز الوعي بصحة المرأة في ملتقى «ملاذ ورعاية»](https://www.alraimedia.com/article/10887076/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B9%D8%B2%D8%B2-%D8%A7%D9%84%D9%88%D8%B9%D9%8A-%D8%A8%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D9%81%D9%8A-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%85%D9%84%D8%A7%D8%B0-%D9%88%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9)
+- 17:27 `local` [«مكافحة الفساد»: انتهاء التسجيل في «مجلس شباب النزاهة»](https://www.alraimedia.com/article/10887080/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%81%D9%8A-%D9%85%D8%AC%D9%84%D8%B3-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D9%87%D8%A9)
+- 22:00 `local` [أوزبكستان تفتح فصولها الأربعة أمام السياح الكويتيين](https://www.alraimedia.com/article/10887143/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D9%88%D8%B2%D8%A8%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D9%81%D8%AA%D8%AD-%D9%81%D8%B5%D9%88%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AD-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D9%8A%D9%86)
+- 08:57 `local` [وزيرة «الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة الإعاقة» أو الإخلال بالتزاماتها](https://www.alraimedia.com/article/10887070/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D9%84%D8%A7-%D8%AA%D9%87%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%AA%D9%82%D8%B5%D9%8A%D8%B1-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D8%A7%D9%82%D8%AF%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D9%88%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9-%D8%A3%D9%88-%D8%A7%D9%84%D8%A5%D8%AE%D9%84%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D8%A7%D8%AA%D9%87%D8%A7)
+- 00:35 `local` [بطاقة «مُعيل نفسه» لـ «مسحوبات الثامنة»... بلا رسوم للمرة الأولى](https://www.alraimedia.com/article/10887157/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%B9%D9%8A%D9%84-%D9%86%D9%81%D8%B3%D9%87-%D9%84-%D9%85%D8%B3%D8%AD%D9%88%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86%D8%A9-%D8%A8%D9%84%D8%A7-%D8%B1%D8%B3%D9%88%D9%85-%D9%84%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89)
+- 22:00 `economy` [«لولو» تطلق «بهجة الموسم» و«مهرجان الشوكولاتة»](https://www.alraimedia.com/article/10887112/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%84%D9%88%D9%84%D9%88-%D8%AA%D8%B7%D9%84%D9%82-%D8%A8%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-%D9%88%D9%85%D9%87%D8%B1%D8%AC%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%88%D9%83%D9%88%D9%84%D8%A7%D8%AA%D8%A9)
+- 16:33 `local` [وزير الدفاع ينعى وكيل أول إبراهيم دخيل العنزي إثر وفاته بسكتة قلبية أثناء أداء واجبه](https://www.alraimedia.com/article/10887078/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%8A%D9%86%D8%B9%D9%89-%D9%88%D9%83%D9%8A%D9%84-%D8%A3%D9%88%D9%84-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%AF%D8%AE%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%86%D8%B2%D9%8A-%D8%A5%D8%AB%D8%B1-%D9%88%D9%81%D8%A7%D8%AA%D9%87-%D8%A8%D8%B3%D9%83%D8%AA%D8%A9-%D9%82%D9%84%D8%A8%D9%8A%D8%A9-%D8%A3%D8%AB%D9%86%D8%A7%D8%A1-%D8%A3%D8%AF%D8%A7%D8%A1-%D9%88%D8%A7%D8%AC%D8%A8%D9%87)
+- 22:00 `economy` [«بورصة الكويت» تحصد «العلامة التجارية للعام»](https://www.alraimedia.com/article/10887109/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%A7%D9%85)
+- 03:29 `latest` [الكويت تعتمد اللائحة الفنية الخليجية للمركبات الكهربائية إلزامياً.. اعتباراً من موديلات 2029 وما يليها](https://www.alraimedia.com/article/10887164/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A5%D9%84%D8%B2%D8%A7%D9%85%D9%8A%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86-%D9%85%D9%88%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-2029-%D9%88%D9%85%D8%A7-%D9%8A%D9%84%D9%8A%D9%87%D8%A7)
+- 22:48 `latest` [«الأرصاد»: ضباب وانخفاض في الرؤية الأفقية](https://www.alraimedia.com/article/10887154/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%B6%D8%A8%D8%A7%D8%A8-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D9%82%D9%8A%D8%A9)
+- 22:00 `latest` [«فيتش» تثبّت تصنيف «الأهلي» عند «A»](https://www.alraimedia.com/article/10887122/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D9%81%D9%8A%D8%AA%D8%B4-%D8%AA%D8%AB%D8%A8%D8%AA-%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B9%D9%86%D8%AF-a)
+- 22:00 `latest` [«بيت التمويل» يطرح حلولاً تمويلية للسيارات والقوارب والدرّاجات](https://www.alraimedia.com/article/10887120/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%8A%D8%B7%D8%B1%D8%AD-%D8%AD%D9%84%D9%88%D9%84%D8%A7-%D8%AA%D9%85%D9%88%D9%8A%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%AC%D8%A7%D8%AA)
+- 22:00 `latest` [«كامكو إنفست» باتت «برقان كابيتال»](https://www.alraimedia.com/article/10887119/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%83%D8%A7%D9%85%D9%83%D9%88-%D8%A5%D9%86%D9%81%D8%B3%D8%AA-%D8%A8%D8%A7%D8%AA%D8%AA-%D8%A8%D8%B1%D9%82%D8%A7%D9%86-%D9%83%D8%A7%D8%A8%D9%8A%D8%AA%D8%A7%D9%84)
+- 22:00 `latest` [أداء قوي لفروع «الوطني» الخارجية وشركاته التابعة](https://www.alraimedia.com/article/10887116/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A3%D8%AF%D8%A7%D8%A1-%D9%82%D9%88%D9%8A-%D9%84%D9%81%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%88%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9)
+- 22:00 `latest` [«نفط الكويت» تكرم الكفاءات الوطنية في «العملية للطاقة» بـ «جائزة فخر 2026»](https://www.alraimedia.com/article/10887118/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%86%D9%81%D8%B7/%D9%86%D9%81%D8%B7-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D9%83%D8%B1%D9%85-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A8-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D9%81%D8%AE%D8%B1-2026)
+- 17:35 `world` [السعودية: وفاة امرأتين وإصابة 24 بشظايا اعتراض صاروخ](https://www.alraimedia.com/article/10887081/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%85%D8%B1%D8%A3%D8%AA%D9%8A%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-24-%D8%A8%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE)
+- 07:10 `economy` [رفع الاحتياطي القانوني للبنك الصناعي إلى 52.9 مليون دينار](https://www.alraimedia.com/article/10887165/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%B7%D9%8A-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A-%D9%84%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D9%84%D9%89-529-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1)
+- 01:31 `local` [منظومة جديدة شاملة لتنظيم سكن العمال وحفظ حقوقهم](https://www.alraimedia.com/article/10887159/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84-%D9%88%D8%AD%D9%81%D8%B8-%D8%AD%D9%82%D9%88%D9%82%D9%87%D9%85)
+- 22:00 `local` [اليوسف: من يحتاج أي شيء... أنا حاضر على مدار الساعة](https://www.alraimedia.com/article/10887134/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%8A%D9%88%D8%B3%D9%81-%D9%85%D9%86-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC-%D8%A3%D9%8A-%D8%B4%D9%8A%D8%A1-%D8%A3%D9%86%D8%A7-%D8%AD%D8%A7%D8%B6%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9)
+- 22:00 `local` [«تحدي مبارك الكبير»... مشاركة واسعة وحضور لكبار السن وذوي الإعاقة](https://www.alraimedia.com/article/10887137/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%AA%D8%AD%D8%AF%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%88%D8%A7%D8%B3%D8%B9%D8%A9-%D9%88%D8%AD%D8%B6%D9%88%D8%B1-%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86-%D9%88%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A5%D8%B9%D8%A7%D9%82%D8%A9)
+- 22:00 `local` [الكويت تحتضن مؤتمر الجمعية الأميركية للعلاج الإشعاعي للأورام في الخليج](https://www.alraimedia.com/article/10887139/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%85%D8%A4%D8%AA%D9%85%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A7%D9%84%D8%A5%D8%B4%D8%B9%D8%A7%D8%B9%D9%8A-%D9%84%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC)
+- 22:00 `local` [السميط لـ «الراي»: قانون الأسرة مطلع العام المقبل](https://www.alraimedia.com/article/10887140/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D8%B3%D9%85%D9%8A%D8%B7-%D9%84-%D8%A7%D9%84%D8%B1%D8%A7%D9%8A-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D9%85%D8%B7%D9%84%D8%B9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)
+- 22:00 `local` [كنائس الكويت احتفلت بعيد الميلاد](https://www.alraimedia.com/article/10887142/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%83%D9%86%D8%A7%D8%A6%D8%B3-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%A7%D8%AD%D8%AA%D9%81%D9%84%D8%AA-%D8%A8%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF)
+- 00:50 `local` [كاميرات إلزامية في مركبات «تطبيقات نقل الركاب»](https://www.alraimedia.com/article/10887158/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A5%D9%84%D8%B2%D8%A7%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A8)
+- 22:00 `local` [أول ديوانية للجيولوجيين والمهتمين بـ «علوم الأرض»](https://www.alraimedia.com/article/10887138/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D9%88%D9%84-%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%85%D9%87%D8%AA%D9%85%D9%8A%D9%86-%D8%A8-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6)
+- 22:00 `economy` [7.6 مليار دولار تستثمرها مصر في 8 مشاريع بصناعة الفوسفات](https://www.alraimedia.com/article/10887110/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/76-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AA%D8%B3%D8%AA%D8%AB%D9%85%D8%B1%D9%87%D8%A7-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-8-%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A8%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%81%D9%88%D8%B3%D9%81%D8%A7%D8%AA)
+- 22:00 `economy` [«Ooredoo الكويت» تدعم شراكة القطاع الحكومي](https://www.alraimedia.com/article/10887111/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/ooredoo-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AF%D8%B9%D9%85-%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A)
+- 22:00 `economy` [«التجاري» يعزّز تواصله المباشر مع العملاء](https://www.alraimedia.com/article/10887113/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D9%8A%D8%B9%D8%B2%D8%B2-%D8%AA%D9%88%D8%A7%D8%B5%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1)
+- 22:00 `economy` [هل يرفع الذكاء الاصطناعي ما تخفضه البنوك المركزية؟](https://www.alraimedia.com/article/10887114/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%87%D9%84-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D8%A7-%D8%AA%D8%AE%D9%81%D8%B6%D9%87-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%D8%A9)
+- 15:37 `local` [النائب الأول في ختام حملة «سور» لـ«الأمن السيبراني»: ستحملون الراية في قيادة القطاع مستقبلاً](https://www.alraimedia.com/article/10887077/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%AD%D9%85%D9%84%D8%A9-%D8%B3%D9%88%D8%B1-%D9%84%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%B3%D8%AA%D8%AD%D9%85%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D9%8A%D8%A9-%D9%81%D9%8A-%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D8%A7)
+- 13:07 `local` [أمين «التعاون» يدين الاعتداءات على الكويت: على الحكومة العراقية اتخاذ إجراءات حازمة وفاعلة لوقفها](https://www.alraimedia.com/article/10887075/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AD%D8%A7%D8%B2%D9%85%D8%A9-%D9%88%D9%81%D8%A7%D8%B9%D9%84%D8%A9-%D9%84%D9%88%D9%82%D9%81%D9%87%D8%A7)
+- 03:11 `latest` [«هيئة الاتصالات»: 21 ألف دينار شهرياً لكل 10 جيجابيت من سعات الإنترنت الدولية](https://www.alraimedia.com/article/10887163/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-21-%D8%A3%D9%84%D9%81-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7-%D9%84%D9%83%D9%84-10-%D8%AC%D9%8A%D8%AC%D8%A7%D8%A8%D9%8A%D8%AA-%D9%85%D9%86-%D8%B3%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9)
+- 02:58 `latest` [«المالية» تحدّث قواعد زكاة الشركات المساهمة.. بطاقة ضريبية ومهل للتسجيل](https://www.alraimedia.com/article/10887162/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%AD%D8%AF%D8%AB-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%B2%D9%83%D8%A7%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%88%D9%85%D9%87%D9%84-%D9%84%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84)
+- 02:11 `latest` [«المالية» تعدّل القواعد التنفيذية لضريبة الدخل.. وحجز 5% من قيمة العقود و15% على توزيعات الأرباح](https://www.alraimedia.com/article/10887160/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AF%D9%84-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%AF%D8%AE%D9%84-%D9%88%D8%AD%D8%AC%D8%B2-5-%D9%85%D9%86-%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D9%8815-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD)
+- 22:00 `latest` [من بيليه إلى رونالدو أكثر من نصف قرن من ذاكرة الكرة العالمية في الكويت](https://www.alraimedia.com/article/10887153/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D9%85%D9%86-%D8%A8%D9%8A%D9%84%D9%8A%D9%87-%D8%A5%D9%84%D9%89-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D9%86%D8%B5%D9%81-%D9%82%D8%B1%D9%86-%D9%85%D9%86-%D8%B0%D8%A7%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA)
+- 22:00 `latest` [القمر العملاق... بعدسات كويتية](https://www.alraimedia.com/article/10887151/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D9%82%D9%85%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D9%82-%D8%A8%D8%B9%D8%AF%D8%B3%D8%A7%D8%AA-%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9)
+- 22:00 `latest` [«الصبية»... أقدم تجمّع بشري في البلاد](https://www.alraimedia.com/article/10887150/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A7%D9%84%D8%B5%D8%A8%D9%8A%D8%A9-%D8%A3%D9%82%D8%AF%D9%85-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A8%D8%B4%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%AF)
+- 22:00 `latest` [أبناء النوبة في الكويت ودّعوا محمد منير](https://www.alraimedia.com/article/10887149/%D9%81%D9%86%D9%88%D9%86/%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%86%D9%88%D8%A8%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%88%D8%AF%D8%B9%D9%88%D8%A7-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1)
+- 22:00 `latest` [صالح النواوي لـ«الراي»: جمهور الكويت يفهم المسرح... ويضحك من قلبه](https://www.alraimedia.com/article/10887148/%D9%81%D9%86%D9%88%D9%86/%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D9%88%D9%8A-%D9%84%D8%A7%D9%84%D8%B1%D8%A7%D9%8A-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D9%8A%D9%81%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%B3%D8%B1%D8%AD-%D9%88%D9%8A%D8%B6%D8%AD%D9%83-%D9%85%D9%86-%D9%82%D9%84%D8%A8%D9%87)
+- 22:00 `latest` [الكويت تحصد ثمار «السوبر» اقتصادياً](https://www.alraimedia.com/article/10887147/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%AB%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A7)
+- 22:00 `latest` [القادسية تدرب بقيادة الشطي ... ويبحث عن مدافع](https://www.alraimedia.com/article/10887146/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9/%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B3%D9%8A%D8%A9-%D8%AA%D8%AF%D8%B1%D8%A8-%D8%A8%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D8%B7%D9%8A-%D9%88%D9%8A%D8%A8%D8%AD%D8%AB-%D8%B9%D9%86-%D9%85%D8%AF%D8%A7%D9%81%D8%B9)
+- 22:00 `latest` [الكويت 42 عالمياً بـ «الازدهار» 2026 وتتجاوز متوسط المؤشر الدولي بفارق كبير](https://www.alraimedia.com/article/10887145/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-42-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7-%D8%A8-%D8%A7%D9%84%D8%A7%D8%B2%D8%AF%D9%87%D8%A7%D8%B1-2026-%D9%88%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D9%85%D8%A4%D8%B4%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D8%A8%D9%81%D8%A7%D8%B1%D9%82-%D9%83%D8%A8%D9%8A%D8%B1)
+- 22:00 `latest` [44.5 % قفزة في ودائع الجهات الحكومية بـ 11 شهراً](https://www.alraimedia.com/article/10887144/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/445-%D9%82%D9%81%D8%B2%D8%A9-%D9%81%D9%8A-%D9%88%D8%AF%D8%A7%D8%A6%D8%B9-%D8%A7%D9%84%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A8-11-%D8%B4%D9%87%D8%B1%D8%A7)
+- 22:00 `latest` [«المشروعات الصغيرة» ينظّم ورشتين تدريبيتين ضمن المرحلة الفضية من «أداء»](https://www.alraimedia.com/article/10887141/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%8A%D9%86%D8%B8%D9%85-%D9%88%D8%B1%D8%B4%D8%AA%D9%8A%D9%86-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%8A%D8%AA%D9%8A%D9%86-%D8%B6%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%81%D8%B6%D9%8A%D8%A9-%D9%85%D9%86-%D8%A3%D8%AF%D8%A7%D8%A1)
+- 22:00 `latest` [رامي صبري احتفل بعقدين من المشوار مع جمهور الكويت](https://www.alraimedia.com/article/10887133/%D9%81%D9%86%D9%88%D9%86/%D8%B1%D8%A7%D9%85%D9%8A-%D8%B5%D8%A8%D8%B1%D9%8A-%D8%A7%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%B9%D9%82%D8%AF%D9%8A%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D9%88%D8%A7%D8%B1-%D9%85%D8%B9-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA)
+- 22:00 `latest` [«آيتاش وحفيده»... حوار موسيقي «على أوتار جيلين»](https://www.alraimedia.com/article/10887132/%D9%81%D9%86%D9%88%D9%86/%D8%A2%D9%8A%D8%AA%D8%A7%D8%B4-%D9%88%D8%AD%D9%81%D9%8A%D8%AF%D9%87-%D8%AD%D9%88%D8%A7%D8%B1-%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D9%88%D8%AA%D8%A7%D8%B1-%D8%AC%D9%8A%D9%84%D9%8A%D9%86)
+- 22:00 `latest` [أحمد المطيري... الرابع عالمياً في مسار الألعاب والرياضات الإلكترونية](https://www.alraimedia.com/article/10887131/%D9%81%D9%86%D9%88%D9%86/%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)
+- 22:00 `latest` [7000 وفاة بإيبولا في الكونغو الديمقراطية](https://www.alraimedia.com/article/10887129/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/7000-%D9%88%D9%81%D8%A7%D8%A9-%D8%A8%D8%A5%D9%8A%D8%A8%D9%88%D9%84%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D9%88-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A%D8%A9)
+- 22:00 `latest` [اكتشاف مركز دماغي يتحكّم في ضغط الدم](https://www.alraimedia.com/article/10887128/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D9%85%D8%B1%D9%83%D8%B2-%D8%AF%D9%85%D8%A7%D8%BA%D9%8A-%D9%8A%D8%AA%D8%AD%D9%83%D9%85-%D9%81%D9%8A-%D8%B6%D8%BA%D8%B7-%D8%A7%D9%84%D8%AF%D9%85)
+- 22:00 `latest` [اكتشاف مسارين لمقاومة الشيخوخة البيولوجية](https://www.alraimedia.com/article/10887127/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-%D9%85%D8%B3%D8%A7%D8%B1%D9%8A%D9%86-%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D9%88%D8%AE%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9)
+- 22:00 `latest` [التوت الأزرق... يزيد تدفق الدم إلى الدماغ](https://www.alraimedia.com/article/10887126/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%AA%D9%88%D8%AA-%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82-%D9%8A%D8%B2%D9%8A%D8%AF-%D8%AA%D8%AF%D9%81%D9%82-%D8%A7%D9%84%D8%AF%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%BA)
+- 22:00 `latest` [تناول ثمرتي كيوي يومياً... يخفّف الإمساك](https://www.alraimedia.com/article/10887125/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%AB%D9%85%D8%B1%D8%AA%D9%8A-%D9%83%D9%8A%D9%88%D9%8A-%D9%8A%D9%88%D9%85%D9%8A%D8%A7-%D9%8A%D8%AE%D9%81%D9%81-%D8%A7%D9%84%D8%A5%D9%85%D8%B3%D8%A7%D9%83)
+- 22:00 `latest` [الشمس ليست فيتامين «د» فقط!](https://www.alraimedia.com/article/10887124/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A7%D9%84%D8%B4%D9%85%D8%B3-%D9%84%D9%8A%D8%B3%D8%AA-%D9%81%D9%8A%D8%AA%D8%A7%D9%85%D9%8A%D9%86-%D8%AF-%D9%81%D9%82%D8%B7)
+- 22:00 `latest` [تساقط الثلوج في اليابان يعطل الرحلات الجوية](https://www.alraimedia.com/article/10887123/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%AA%D8%B3%D8%A7%D9%82%D8%B7-%D8%A7%D9%84%D8%AB%D9%84%D9%88%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D8%A7%D8%A8%D8%A7%D9%86%D9%8A%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9)
+- 22:00 `latest` [«بيت التمويل» يرسخ ريادته رقمياً عبر «KFH Home»](https://www.alraimedia.com/article/10887121/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A8%D9%86%D9%88%D9%83/%D8%A8%D9%8A%D8%AA-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%8A%D8%B1%D8%B3%D8%AE-%D8%B1%D9%8A%D8%A7%D8%AF%D8%AA%D9%87-%D8%B1%D9%82%D9%85%D9%8A%D8%A7-%D8%B9%D8%A8%D8%B1-kfh-home)
+- 22:00 `latest` [الصين تجذب 42 مليار دولار استثمارات أجنبية بالتكنولوجيا](https://www.alraimedia.com/article/10887117/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AC%D8%B0%D8%A8-42-%D9%85%D9%84%D9%8A%D8%A7%D8%B1-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7)
+- 22:00 `latest` [سلطنة عُمان... جاهزة لقيود أوروبا](https://www.alraimedia.com/article/10887115/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%B3%D9%84%D8%B7%D9%86%D8%A9-%D8%B9%D9%85%D8%A7%D9%86-%D8%AC%D8%A7%D9%87%D8%B2%D8%A9-%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7)
+- 02:48 `latest` [تعديلات جديدة على قانون دعم العمالة.. بطاقة ضريبية وإجراءات أكثر تشدداً للإقرارات](https://www.alraimedia.com/article/10887161/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B9%D9%84%D9%89-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%A8%D8%B7%D8%A7%D9%82%D8%A9-%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9-%D9%88%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A3%D9%83%D8%AB%D8%B1-%D8%AA%D8%B4%D8%AF%D8%AF%D8%A7-%D9%84%D9%84%D8%A5%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA)
+- 23:26 `latest` [الجيش الإسرائيلي يعلن «استهداف» رئيس أركان «حزب الله» بغارة في جبل لبنان](https://www.alraimedia.com/article/10887155/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A8%D8%BA%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%AC%D8%A8%D9%84-%D9%84%D8%A8%D9%86%D8%A7%D9%86)
+- 22:00 `latest` [مكنسة «روبوتية» استنفرت الشرطة الألمانية](https://www.alraimedia.com/article/10887130/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D9%85%D9%83%D9%86%D8%B3%D8%A9-%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%B1%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9)
+- 22:00 `world` [إسرائيل تحدد 15 أبريل موعداً نهائياً لـ«تفكيك حماس»](https://www.alraimedia.com/article/10887098/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%AD%D8%AF%D8%AF-15-%D8%A3%D8%A8%D8%B1%D9%8A%D9%84-%D9%85%D9%88%D8%B9%D8%AF%D8%A7-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A7-%D9%84%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%AD%D9%85%D8%A7%D8%B3)
+- 22:00 `world` [«حزب الله» يحاصر مطار بيروت «بلا سقف زمني»... والدولة أمام التحدي الأكبر](https://www.alraimedia.com/article/10887099/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%A7%D8%B5%D8%B1-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A8%D9%84%D8%A7-%D8%B3%D9%82%D9%81-%D8%B2%D9%85%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%83%D8%A8%D8%B1)
+- 22:00 `world` [بغداد و«كتائب حزب الله»... معركة كسر عظم](https://www.alraimedia.com/article/10887100/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D9%83%D8%B3%D8%B1-%D8%B9%D8%B8%D9%85)
+- 22:00 `last-page` [هل يبطئ البلوتوث شبكة الواي فاي؟](https://www.alraimedia.com/article/10887101/%D8%AA%D8%B1%D9%86%D8%AF%D9%86%D8%BA/%D9%87%D9%84-%D9%8A%D8%A8%D8%B7%D8%A6-%D8%A7%D9%84%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB-%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%88%D8%A7%D9%8A-%D9%81%D8%A7%D9%8A)
+- 22:00 `world` [تأكيد مصري - أريتري على أمن البحر الأحمر وحرية الملاحة](https://www.alraimedia.com/article/10887097/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%AA%D8%A3%D9%83%D9%8A%D8%AF-%D9%85%D8%B5%D8%B1%D9%8A---%D8%A3%D8%B1%D9%8A%D8%AA%D8%B1%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D9%88%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%D8%A9)
+- 22:00 `opinion` [دكتور من Cardiff...!](https://www.alraimedia.com/article/10887102/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D9%85%D9%86-cardiff)
+- 22:00 `opinion` [«طقة الستاد... بألف»](https://www.alraimedia.com/article/10887103/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%AF-%D8%A8%D8%A3%D9%84%D9%81)
+- 22:00 `opinion` [هوليوود... والتأمين الصحي الأميركي](https://www.alraimedia.com/article/10887104/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%87%D9%88%D9%84%D9%8A%D9%88%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A)
+- 22:00 `opinion` [الكويت تستحم](https://www.alraimedia.com/article/10887106/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA-%D8%AA%D8%B3%D8%AA%D8%AD%D9%85)
+- 22:00 `opinion` [لا يولد مع الإنسان...!](https://www.alraimedia.com/article/10887107/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%84%D8%A7-%D9%8A%D9%88%D9%84%D8%AF-%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86)
+- 22:00 `opinion` [الطرق الرئيسية المحيطة بالقطع المختلفة في منطقة مشرف](https://www.alraimedia.com/article/10887108/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D9%84%D9%81%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%85%D8%B4%D8%B1%D9%81)
+- 20:45 `world` [البحرين: مرسوم ملكي بتعيين نائب أول لرئيس الوزراء](https://www.alraimedia.com/article/10887090/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D9%86-%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D9%85%D9%84%D9%83%D9%8A-%D8%A8%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D9%88%D9%84-%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1)
+- 20:31 `last-page` [إبدال مضخة تبريد.. ثاني مهمة خارج محطة الفضاء الدولية](https://www.alraimedia.com/article/10887089/%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%85%D9%86%D9%88%D8%B9%D8%A9/%D8%A5%D8%A8%D8%AF%D8%A7%D9%84-%D9%85%D8%B6%D8%AE%D8%A9-%D8%AA%D8%A8%D8%B1%D9%8A%D8%AF-%D8%AB%D8%A7%D9%86%D9%8A-%D9%85%D9%87%D9%85%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC-%D9%85%D8%AD%D8%B7%D8%A9-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9)
+- 18:19 `world` [8 شهداء بينهم طفل جراء اعتداءات الاحتلال الإسرائيلي على غزة](https://www.alraimedia.com/article/10887084/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/8-%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D8%BA%D8%B2%D8%A9)
+- 17:11 `world` [العراق يرفع التأهب الأمني إلى أقصى مستوياته ويؤكد التصدي لأي تهديد لسيادته واستقراره](https://www.alraimedia.com/article/10887079/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AA%D8%A3%D9%87%D8%A8-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D8%A5%D9%84%D9%89-%D8%A3%D9%82%D8%B5%D9%89-%D9%85%D8%B3%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A-%D9%84%D8%A3%D9%8A-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%AA%D9%87-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1%D9%87)
+- 22:00 `opinion` [«يا محرمين الحلال»!](https://www.alraimedia.com/article/10887105/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA/%D9%8A%D8%A7-%D9%85%D8%AD%D8%B1%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84)
+- 11:34 `world` [آلاف من أنصار الشيخة حسينة يتظاهرون في شوارع بنغلاديش](https://www.alraimedia.com/article/10887073/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D9%86-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D9%8A%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88%D9%86-%D9%81%D9%8A-%D8%B4%D9%88%D8%A7%D8%B1%D8%B9-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4)
+- 10:23 `world` [إندونيسيا تنفي خطط شراء منظومة «إس-400» من تركيا](https://www.alraimedia.com/article/10887071/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7-%D8%AA%D9%86%D9%81%D9%8A-%D8%AE%D8%B7%D8%B7-%D8%B4%D8%B1%D8%A7%D8%A1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D8%B3-400-%D9%85%D9%86-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7)
+- 06:53 `world` [أمطار غزيرة وفيضانات تودي بحياة 17 شخصا في الإكوادور](https://www.alraimedia.com/article/10887067/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%BA%D8%B2%D9%8A%D8%B1%D8%A9-%D9%88%D9%81%D9%8A%D8%B6%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-17-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1)
+- 08:08 `world` [مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل](https://www.alraimedia.com/article/10887068/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D8%B5%D8%B1%D8%B9-13-%D8%B4%D8%AE%D8%B5%D8%A7-%D9%81%D9%8A-%D8%AD%D8%B1%D9%8A%D9%82-%D8%A8%D8%AF%D8%A7%D8%B1-%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%86%D9%8A%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84)
+- 08:50 `world` [كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية](https://www.alraimedia.com/article/10887069/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%83%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%BA%D9%88%D8%A7%D8%B5%D8%A9-%D8%AA%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9)
+- 11:22 `world` [إثيوبيا: ملتزمون بتأمين حدودنا وضمان عدم استخدام أراضينا منطلقا لأي من طرفي النزاع بالسودان](https://www.alraimedia.com/article/10887072/%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A7%D8%AA/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%85%D9%84%D8%AA%D8%B2%D9%85%D9%88%D9%86-%D8%A8%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%AD%D8%AF%D9%88%D8%AF%D9%86%D8%A7-%D9%88%D8%B6%D9%85%D8%A7%D9%86-%D8%B9%D8%AF%D9%85-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A%D9%86%D8%A7-%D9%85%D9%86%D8%B7%D9%84%D9%82%D8%A7-%D9%84%D8%A3%D9%8A-%D9%85%D9%86-%D8%B7%D8%B1%D9%81%D9%8A-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D8%B9-%D8%A8%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86)
 
-### الأنباء — 26 articles
+### الجريدة — 77 articles
 
-- 22:34 `kuwait` [مصر تدين الاعتداءات على الكويت بطائرات مسيرة: انتهاك صارخ للقانون الدولي وتهديد مباشر لأمنها واستقرارها](https://www.alanba.com.kw/1390885)
-- 22:01 `kuwait` [البحرين تدين الاعتداءات الإرهابية على الكويت بطائرات مسيّرة أُطلقت من الأراضي العراقية: انتهاك صارخ لسيادتها](https://www.alanba.com.kw/1390883)
-- 21:37 `kuwait` [الأردن ورابطة العالم الإسلامي يدينان الاعتداءات على الكويت بطائرات مسيرة قادمة من العراق](https://www.alanba.com.kw/1390882)
-- 19:36 `kuwait` [الإمارات تدين بأشد العبارات الهجمات العدوانية على الكويت بطائرات مسيّرة قادمة من العراق](https://www.alanba.com.kw/1390875)
-- 20:18 `kuwait` [السعودية تدين الاعتداءات الآثمة لجماعات مسلحة على الكويت من الأراضي العراقية: تصعيد خطير](https://www.alanba.com.kw/1390880)
-- 19:11 `kuwait` [الكويت تُدين بأشد العبارات الاعتداءات الآثمة من الفصائل والميليشيات والجماعات المسلحة من الأراضي العراقية ضد البلاد](https://www.alanba.com.kw/1390863)
-- 08:23 `gulf` [التحالف: اعتراض وتدمير مسيرة أطلقتها الميليشيا الحوثية باتجاه الرياض](https://www.alanba.com.kw/1390843)
-- 22:25 `kuwait` [البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي العربي](https://www.alanba.com.kw/1390884)
-- 19:11 `kuwait` [الكويت تُدين تفجير أحد الحواجز الأمنية بالعاصمة السورية: موقفنا ثابت برفض كل أشكال العنف والإرهاب](https://www.alanba.com.kw/1390866)
-- 19:11 `sport` [الجلاهمة: فتح باب التسجيل للمشاركة في «يوم الكويت الرياضي»](https://www.alanba.com.kw/1390870)
-- 04:59 `kuwait` [«الأرصاد»: طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض في الرؤية الأفقية .. و«العظمى»: 21](https://www.alanba.com.kw/1390887)
-- 19:11 `kuwait` [«الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين أولوية قصوى](https://www.alanba.com.kw/1390855)
-- 20:06 `kuwait` [«المرور»: إغلاق كلي لمدخل ضاحية صباح الناصر من شارع 602 لمدة 8 أيام](https://www.alanba.com.kw/1390879)
-- 05:28 `world` [أم تتبرع بكليتها لشخص غريب لتمنح طفلها فرصة لحياة جديدة](https://www.alanba.com.kw/1390888)
-- 20:55 `world` [يوم كادت الرياح الشمسية تختفي: تفسير جديد بعد 27 عاماً](https://www.alanba.com.kw/1390881)
-- 18:49 `gulf` [تحالف دعم الشرعية في اليمن: حساب «إسهام» لا يتبع لنا ولا يمثل قنواتنا الرسمية](https://www.alanba.com.kw/1390871)
-- 16:53 `gulf` [ملك البحرين والرئيس اللبناني يبحثان سبل تعزيز العلاقات الثنائية](https://www.alanba.com.kw/1390865)
-- 16:04 `world` [مقبرة عمرها أكثر من 4600 عام تستقبل أشعة الشمس مع بداية الشتاء](https://www.alanba.com.kw/1390710)
-- 16:04 `world` [تدفع 1000 يورو لتنام في «فريزر»؟.. فندق فنلندي يثير جدل المنصات](https://www.alanba.com.kw/1390705)
-- 16:04 `world` [غضب الجمهور يغير عروض «أفنجرز: دومزداي»](https://www.alanba.com.kw/1390703)
-- 16:04 `world` [متطوعون يُسابقون الزمن لإنقاذ عمل فني ضخم من الورق المقوى بعدما غمرته المياه](https://www.alanba.com.kw/1390724)
-- 19:11 `world` [كرة نارية فائقة السطوع تظهر في سماء البرازيل رغم ضوء النهار](https://www.alanba.com.kw/1390728)
-- 19:11 `world` [هاتفك الذكي يحتوي على ذهب.. فكم تبلغ قيمته؟](https://www.alanba.com.kw/1390853)
-- 16:04 `world` [بعد نحو 4 عقود من الشلل.. رجل يُحرِّك مفاصل ساقيه بإرادته](https://www.alanba.com.kw/1390709)
-- 19:25 `world` [علماء يحولون خلايا سمكة زينة إلى مصادر ليزر مجهرية](https://www.alanba.com.kw/1390876)
-- 18:14 `world` [على دراجة في صقيع سيبيريا.. مغامر فرنسي يسعى إلى قطع 50 ألف كيلومتر بلا محرك](https://www.alanba.com.kw/1390869)
+- 19:03 `local` [الكويت تدين الاعتداءات الحوثية على السعودية وتجدد تضامنها المطلق معها](https://www.aljarida.com/article/154581)
+- 19:23 `local` [AUM تختتم مشاركتها في كأس السوبر السعودي 2026](https://www.aljarida.com/article/154584)
+- 17:45 `world` [التحالف: تعاملنا مع 4 سفن هرّبت مصادر حيوية إلى ميناء رأس عيسى لصالح الحوثيين](https://www.aljarida.com/article/154556)
+- 13:43 `local` [المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية](https://www.aljarida.com/article/154544)
+- 16:47 `local` [سفارة اليابان تعلن فتح باب التقديم لمنحة تدريب المعلمين لعام 2027](https://www.aljarida.com/article/154549)
+- 19:56 `local` [الكويت تستضيف المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج الإشعاعي بالخليج](https://www.aljarida.com/article/154586)
+- 16:24 `local` [«الدفاع» تنعى أحد منتسبي القوة البرية إثر وفاته بسكتة قلبية أثناء أداء واجبه](https://www.aljarida.com/article/154548)
+- 17:33 `economy` [«بورصة الكويت» تحصد لقب «العلامة التجارية للعام»](https://www.aljarida.com/article/154553)
+- 17:35 `economy` [«فيتش» تثبّت تصنيف «الأهلي» على المدى الطويل عند A](https://www.aljarida.com/article/154554)
+- 17:32 `economy` [«بيت التمويل»: حلول تمويلية مرنة للسيارات والقوارب والدراجات بضمان مالي](https://www.aljarida.com/article/154552)
+- 19:04 `economy` [«كامكو إنفست» تطلق هويتها الجديدة «برقان كابيتال» 4 يناير 2027](https://www.aljarida.com/article/154578)
+- 17:59 `economy` [«الوطني»: أداء قوي لمجموعة الفروع الخارجية والشركات التابعة خلال 2026 يعكس مرونتها التشغيلية](https://www.aljarida.com/article/154561)
+- 18:41 `economy` [«العملية للطاقة»: تكريم المهندس القلاف من «نفط الكويت»](https://www.aljarida.com/article/154566)
+- 20:27 `sport` [فتح باب التسجيل في «اليوم الرياضي»](https://www.aljarida.com/article/154597)
+- 20:23 `sport` [الجلاهمة يشيد بـ «تحدي مبارك الكبير الرياضي»](https://www.aljarida.com/article/154593)
+- 17:33 `world` [وفاة امرأتين وإصابة 24 آخرين إثر سقوط شظايا اعتراض صاروخ في الرياض](https://www.aljarida.com/article/154555)
+- 21:32 `sport` [القادسية يواصل تدريباته في الدوحة بقيادة الشطي](https://www.aljarida.com/article/154601)
+- 19:06 `sport` [«أزرق اليد» يغادر إلى المحطة الأخيرة في أيسلندا قبل المونديال](https://www.aljarida.com/article/154580)
+- 01:23 `economy` [«البترول الوطنية» ترسي عقود خدمات التغذية بـ20.64 مليون دينار](https://www.aljarida.com/article/154630)
+- 00:54 `economy` [«نفط الكويت» ترسي عقود خدمات نفطية بـ353 مليون دينار](https://www.aljarida.com/article/154624)
+- 19:47 `local` [حملة بيئية لتنظيف شاطئ السلام بالشويخ](https://www.aljarida.com/article/154585)
+- 18:15 `local` [الكنيسة الكاثوليكية تحيي «عيد الميلاد» في الكويت](https://www.aljarida.com/article/154565)
+- 14:13 `local` [«الأشغال» تنفذ إغلاقات كلية وجزئية لعدد من الطرق حتى 31 ديسمبر](https://www.aljarida.com/article/154545)
+- 20:28 `local` [مساعدات كويتية تغيث غزة لمواجهة الشتاء](https://www.aljarida.com/article/154598)
+- 06:42 `world` [كتائب حزب الله العراقي تتريث في استهداف السفارة الأميركية](https://www.aljarida.com/article/154644)
+- 15:39 `world` [كتائب حزب الله تحذر من الاقتراب من السفارة الأميركية في بغداد](https://www.aljarida.com/article/154547)
+- 19:08 `economy` [البرميل الكويتي ينخفض 2.31 دولار ليبلغ 73.63](https://www.aljarida.com/article/154583)
+- 18:05 `economy` [أسعار العقارات السكنية مرشحة لمزيد من التراجع في 2027](https://www.aljarida.com/article/154562)
+- 17:55 `economy` [الشال: الحاجة إلى إصلاحات مالية واقتصادية جذرية غير قابلة للانتظار](https://www.aljarida.com/article/154560)
+- 17:31 `economy` [«برقان» يفتتح مقره الجديد بمبنى T1 في مطار الكويت الدولي](https://www.aljarida.com/article/154551)
+- 12:32 `local` [الحبس حتى 3 سنوات وغرامة تصل إلى 50 ألف دينار للاتجار بالكائنات المهددة بالانقراض](https://www.aljarida.com/article/154542)
+- 11:48 `local` [البديوي يدين الاعتداءات على الكويت ويدعو بغداد إلى وقفها ومنع تكرارها](https://www.aljarida.com/article/154541)
+- 19:02 `economy` [«البترول الوطنية»: 1.8 مليون قدم مكعبة معدل اللقيم بمصنع إسالة الغاز](https://www.aljarida.com/article/154576)
+- 18:43 `economy` [Ooredoo الكويت تشارك في {إطلاق منظومة تقارير الاستدامة}](https://www.aljarida.com/article/154567)
+- 19:01 `economy` [«التجارة» تفتح باب التعديلات على رخص «الأعمال الحرة» وبياناتها... بلا مقار](https://www.aljarida.com/article/154573)
+- 19:00 `economy` [51.89 مليار دينار أنفقت حتى نوفمبر من الكويتيين والمقيمين](https://www.aljarida.com/article/154571)
+- 17:53 `economy` [الشال: 3.7% نمو أرباح البنوك في 9 أشهر إلى 1.35 مليار دينار](https://www.aljarida.com/article/154559)
+- 17:50 `economy` [الشال: دول الخليج أمام فرصة لخلق مشروع مشترك في الذكاء الاصطناعي](https://www.aljarida.com/article/154557)
+- 17:52 `economy` [الشال: بنوك الخليج المركزية مطالبة بحساب تكلفة التبعية للدولار](https://www.aljarida.com/article/154558)
+- 06:11 `world` [اتفاق على الرئاسة الدورية لمنظمة الأمن والتعاون الأوروبي لمدة 4 سنوات](https://www.aljarida.com/article/154643)
+- 04:40 `world` [الرئيس الكوبي: لن نستسلم في مواجهة العدوان الأميركي](https://www.aljarida.com/article/154642)
+- 03:37 `world` [مقتل 11 فلسطينيا بنيران إسرائيلية في غزة بينهم مسؤول بارز في حماس](https://www.aljarida.com/article/154640)
+- 02:52 `world` [أوكرانيا: هجوم روسي يؤدي لانقطاع الكهرباء عن دنيبرو ومناطق مجاورة](https://www.aljarida.com/article/154637)
+- 02:37 `world` [واشنطن تدعو إلى وقف فوري لإطلاق النار في السودان](https://www.aljarida.com/article/154636)
+- 03:02 `world` [اليمن: مقتل 7 نازحين وإصابة 60 آخرين بهجوم حوثي استهدف مدرسة تؤوي نازحين في تعز](https://www.aljarida.com/article/154638)
+- 03:21 `world` [السودان يطلب عقد جلسة طارئة لمجلس السلم والأمن الأفريقي بشأن هجوم انطلاقاً أثيوبيا](https://www.aljarida.com/article/154639)
+- 23:45 `world` [طيران الشرق الأوسط تلغي رحلاتها غداً بسبب منع المتظاهرين الموظفين من الوصول للمطار](https://www.aljarida.com/article/154617)
+- 23:30 `world` [جيش الاحتلال يستهدف رئيس أركان حزب الله بلال أبو عيسى في موقع سري ببيروت](https://www.aljarida.com/article/154616)
+- 21:19 `world` [تعيين الشيخ ناصر بن حمد آل خليفة نائباً أول لرئيس مجلس الوزراء البحريني ومستشاراً للأمن الوطني](https://www.aljarida.com/article/154611)
+- 20:11 `world` [السودان لإثيوبيا: العدوان على أراضينا إعلان حرب](https://www.aljarida.com/article/154589)
+- 20:07 `world` [طهران تتمسك باحتجاز اقتصاد العالم وتطالب واشنطن بحلحلة دبلوماسية](https://www.aljarida.com/article/154587)
+- 08:58 `latest` [«الشؤون»: سحب كراسات عقود مناقصات بعد ثبوت تلاعبات](https://www.aljarida.com/article/154536)
+- 08:40 `latest` [الملك تشارلز: لا تسمحوا للتكنولوجيا بحجب إنسانيتنا](https://www.aljarida.com/article/154535)
+- 10:00 `latest` [وزير خارجية إيران: لا يوجد مسار تفاوضي جاد مع أميركا حالياً](https://www.aljarida.com/article/154537)
+- 11:05 `world` [وفدٌ عراقي رفيع المستوى يصل إلى إيران](https://www.aljarida.com/article/154540)
+- 21:44 `opinion` [وجهة وطن: مقابلة عبدالله النفيسي](https://www.aljarida.com/article/154603)
+- 21:43 `opinion` [وقف «اللجان الخاصة» بالكليات والمصالح الأسرية](https://www.aljarida.com/article/154604)
+- 21:41 `opinion` [لسان المزمار... تفصيل صغير قد يغيّر تشخيص وعلاج الاختناق أثناء النوم](https://www.aljarida.com/article/154564)
+- 21:41 `opinion` [نجاح السوبر...وصناعة كرة القدم](https://www.aljarida.com/article/154579)
+- 21:40 `opinion` [من المشروع إلى الشركة: هل افتتاح فرع جديد دليل على نجاح الشركة؟](https://www.aljarida.com/article/154590)
+- 21:41 `opinion` [قراءة في مشروع إصلاح منظومة التعليم... تصوّر ينتظر قراراً (7 - 8)](https://www.aljarida.com/article/154563)
+- 21:45 `opinion` [حرية الضمير والأنظمة](https://www.aljarida.com/article/154602)
+- 20:31 `sport` [الشباب والصليبيخات يفوزان في دوري الطائرة](https://www.aljarida.com/article/154600)
+- 20:28 `sport` [التضامن يركز على لقاء كاظمة في «الممتاز»](https://www.aljarida.com/article/154599)
+- 20:26 `sport` [بشار يهنئ الراميين المضف وعبدالملك](https://www.aljarida.com/article/154595)
+- 20:25 `sport` [التونسي الشرقي يُتوَّج بلقب النخبة العربية للتنس](https://www.aljarida.com/article/154594)
+- 20:21 `sport` [اختتام الجولة الثالثة لدوري الرماية من على ظهر الخيل](https://www.aljarida.com/article/154592)
+- 20:20 `sport` [نادي «الكويت» يفوز على نظيره «البنزرتي» التونسي](https://www.aljarida.com/article/154591)
+- 19:07 `sport` [الخضر ينضم إلى جهاز منتخب البرازيل لليد](https://www.aljarida.com/article/154582)
+- 19:03 `sport` [أرسنال في ضيافة كريستال بالاس غداً](https://www.aljarida.com/article/154577)
+- 19:01 `sport` [تير شتيغن يصدّر أزمة جديدة لبرشلونة](https://www.aljarida.com/article/154574)
+- 19:00 `sport` [يوفنتوس يدخل المنافسة لضم شير ندور](https://www.aljarida.com/article/154572)
+- 18:59 `sport` [أندية أوروبية تراقب المغربي رضا بلحيان](https://www.aljarida.com/article/154570)
+- 18:55 `sport` [ليبرون يقود فيلادلفيا للفوز على ليكرز](https://www.aljarida.com/article/154568)
+- 19:02 `sport` [دي لا فوينتي: نريد البقاء بصدارة التصنيف](https://www.aljarida.com/article/154575)
+- 18:57 `sport` [باسكال يانسن مدرباً جديداً لفينوورد](https://www.aljarida.com/article/154569)
+- 13:40 `opinion` [ليلة عيد الميلاد تجمع أوكرانيا وبولندا وليتوانيا](https://www.aljarida.com/article/154543)
 
-### الجريدة — 13 articles
+### الأنباء — 49 articles
 
-- 19:23 `local` [الكويت تُدين اعتداءات لفصائل وميليشيات بمُسيرات من الأراضي العراقية: انتهاك صارخ](https://www.aljarida.com/article/154524)
-- 23:02 `local` [السعودية والإمارات تدينان الاعتداءات الآثمة على الكويت بمسيّرات من الأراضي العراقية](https://www.aljarida.com/article/154531)
-- 10:57 `world` [«التحالف»: اعتراض وتدمير مسيرة أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض](https://www.aljarida.com/article/154513)
-- 18:29 `local` [«الداخلية»: الاعتراض على المخالفات المرورية.. عبر «سهل»](https://www.aljarida.com/article/154523)
-- 12:16 `local` [«الإطفاء»: حريق منزل في «صباح الأحمد» يُسفر عن 3 إصابات](https://www.aljarida.com/article/154514)
-- 23:32 `local` [«المرور»: إغلاق مدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح حتى 2 يناير](https://www.aljarida.com/article/154532)
-- 19:39 `local` [‏الكويت تدين التفجير الذي استهدف حاجزاً أمنياً غرب دمشق وأسفر عن مقتل عدد من الأشخاص](https://www.aljarida.com/article/154525)
-- 12:14 `economy` [العراق: أكثر من 700 مليون دولار خسائر في أيام بسبب الهجمات على ناقلات النفط](https://www.aljarida.com/article/154515)
-- 20:28 `world` [القبض على طلال مصطفى طلاس نائب وزير الدفاع الأسبق في نظام الأسد](https://www.aljarida.com/article/154527)
-- 17:44 `world` [الجيش السوداني: صد هجمات من الدعم السريع انطلاقا من إثيوبياً](https://www.aljarida.com/article/154521)
-- 15:48 `latest` [الرئيس اللبناني: منفتح على أي حوار دون شروط والحكومة لن تتراجع عن قراراتها](https://www.aljarida.com/article/154519)
-- 13:54 `latest` [هل ننام لساعات أطول في الشتاء بسبب قصر النهار؟](https://www.aljarida.com/article/154517)
-- 20:22 `world` [«الشاباك» يعتقل مستوطناً خطط لاغتيال شخصية سياسية كبيرة](https://www.aljarida.com/article/154526)
+- 20:51 `kuwait` [عُمان تدين وتستنكر الاعتداءات على الكويت والسعودية وتؤكد تضامنها معهما](https://www.alanba.com.kw/1390991)
+- 20:11 `kuwait` [الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية: انتهاك صارخ لسيادة المملكة](https://www.alanba.com.kw/1390909)
+- 20:11 `kuwait` [AUM تختتم مشاركتها في كأس السوبر السعودي 2026](https://www.alanba.com.kw/1390922)
+- 14:53 `gulf` [قيادة القوات المشتركة للتحالف: تعاملنا مع 4 سفن هربت مصادر حيوية إلى ميناء رأس عيسى لصالح الميليشيا الحوثية](https://www.alanba.com.kw/1390907)
+- 20:11 `kuwait` [«النجاة الخيرية» تكرّم خريجي برنامج «مساعد محام» لتأهيل الغارمين الكويتيين لسوق العمل](https://www.alanba.com.kw/1390924)
+- 20:11 `kuwait` [المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو للدراية الإعلامية والمعلوماتية](https://www.alanba.com.kw/1390921)
+- 20:11 `kuwait` [«مكافحة الاتجار بالأشخاص» ناقشت الربط الإلكتروني مع «القوى العاملة» بشأن الشكاوى العمالية](https://www.alanba.com.kw/1390919)
+- 20:11 `kuwait` [ملتقى «ملاذ ورعاية» يعزز الوعي بصحة المرأة في مختلف مراحل حياتها](https://www.alanba.com.kw/1390975)
+- 20:11 `kuwait` [اليابان تفتح باب التقدم لمنحة تدريب المعلمين الكويتيين لعام 2027](https://www.alanba.com.kw/1390973)
+- 20:11 `kuwait` [انتهاء التسجيل في برنامج «مجلس شباب النزاهة» وبدء مرحلة تقييم واختيار المشاركين](https://www.alanba.com.kw/1390974)
+- 20:11 `kuwait` [سفير أوزبكستان: استقطاب مزيد من السياح الكويتيين](https://www.alanba.com.kw/1390971)
+- 20:11 `kuwait` [الكويت تستضيف للمرة الأولى المؤتمر الرابع للجمعية الأميركية للعلاج الإشعاعي 14 يناير](https://www.alanba.com.kw/1390972)
+- 20:11 `kuwait` [«الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة الإعاقة»](https://www.alanba.com.kw/1390970)
+- 21:46 `kuwait` [بطاقة مدنية بـ«معيل نفسه» لمن سُحبت منهم الجنسية وفق المادة الثامنة.. دون رسوم للمرة الأولى](https://www.alanba.com.kw/1390995)
+- 20:11 `kuwait` [«لولو هايبر» تحتفي بموسم الأعياد في الكويت بإطلاق حملتي «بهجة الموسم» و«مهرجان الشوكولاتة»](https://www.alanba.com.kw/1390925)
+- 22:19 `kuwait` [الكويت تعتمد اللائحة الفنية للمركبات الكهربائية اعتباراً من موديلات 2029](https://www.alanba.com.kw/1391000)
+- 20:11 `kuwait` ["الأرصاد": ضباب وانخفاض للرؤية الأفقية ليلاً حتى صباح الأحد](https://www.alanba.com.kw/1390977)
+- 20:11 `kuwait` [جامعة عبدالله السالم: فتح باب الالتحاق للفصل الدراسي الثاني 2027/2026 غداً الأحد حتى 30 ديسمبر](https://www.alanba.com.kw/1390979)
+- 20:11 `kuwait` [4 آلاف متسابق في تحدي «مبارك الكبير» الرياضي](https://www.alanba.com.kw/1390920)
+- 20:11 `sport` [الشطي قاد تدريبات القادسية في الدوحة](https://www.alanba.com.kw/1390954)
+- 20:11 `sport` [«أزرق اليد» إلى آيسلندا استعداداً للمونديال](https://www.alanba.com.kw/1390951)
+- 20:11 `official` [تنديد باعتداءات الميليشيات العراقية](https://www.alanba.com.kw/1390967)
+- 20:11 `kuwait` [البديوي يدين اعتداءات الميليشيات العراقية على الكويت: انتهاك سافر وخطير لسيادتها وحرمة أراضيها](https://www.alanba.com.kw/1390914)
+- 20:11 `kuwait` [رسائل تعيين المعلمين المتدربين عبر «سهل»](https://www.alanba.com.kw/1390969)
+- 20:11 `kuwait` [الجامعة العربية تدين الاعتداء على الكويت من الأراضي العراقية: انتهاك صارخ لسيادتها وسلامة أراضيها](https://www.alanba.com.kw/1390915)
+- 20:11 `kuwait` [«الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين أولوية قصوى](https://www.alanba.com.kw/1390918)
+- 20:11 `kuwait` [النائب الأول: تخريج 32 سفيراً سيبرانياً لمواجهة التحديات الرقمية](https://www.alanba.com.kw/1390968)
+- 20:11 `kuwait` [«الأنباء» تنشر الاشتراطات الصحية لأداء فريضة الحج لموسم 2027](https://www.alanba.com.kw/1390923)
+- 22:18 `kuwait` [«الشؤون» تعتمد بطاقات الوصف الوظيفي للوظائف الإشرافية والتنفيذية بقطاع الوزير](https://www.alanba.com.kw/1390999)
+- 22:14 `kuwait` [«التجارة» تستحدث 3 أنشطة اقتصادية جديدة](https://www.alanba.com.kw/1390997)
+- 22:13 `kuwait` [«القوى العاملة»: 3 شرائح لبدل سكن العمال بنسب 10% و20% و30% من الأجر](https://www.alanba.com.kw/1390998)
+- 22:02 `kuwait` [«البلدية» تسمح بمطاعم تقدم الشيشة في مناطق السكن الاستثماري](https://www.alanba.com.kw/1390996)
+- 21:32 `kuwait` [«الشؤون» تعيد تنظيم الصندوق الاجتماعي للمقاهي الشعبية](https://www.alanba.com.kw/1390994)
+- 20:11 `kuwait` [«شؤون القصر» تكرم فائزتين في مسابقة الكويت الكبرى لحفظ القرآن الكريم وتجويده](https://www.alanba.com.kw/1390976)
+- 20:11 `gulf` [«التعاون الخليجي» يدين الاعتداء الحوثي الآثم على الرياض ويطالب بتحرك دولي عاجل وحازم لمحاسبة مرتكبيه](https://www.alanba.com.kw/1390986)
+- 20:11 `gulf` [«التعاون الخليجي» يدين الاعتداء الحوثي الآثم على الرياض ويطالب بتحرك دولي عاجل وحازم لمحاسبة مرتكبيه](https://www.alanba.com.kw/1390978)
+- 20:11 `gulf` [السعودية: وفاتان و24 إصابة جراء شظايا صاروخ «حوثي» تجاه الرياض](https://www.alanba.com.kw/1390932)
+- 14:40 `gulf` [الدفاع المدني السعودي: وفاتان و24 إصابة وأضرار في أعيان مدنية بالرياض جراء شظايا اعتراض صاروخ حوثي](https://www.alanba.com.kw/1390906)
+- 20:11 `gulf` [الدوحة تدين بأشد العبارات الاعتداء الحوثي على الرياض: أمن السعودية جزء لا يتجزأ من أمن قطر ودول«التعاون»](https://www.alanba.com.kw/1390913)
+- 20:11 `world` [كرة نارية فائقة السطوع تظهر في سماء البرازيل رغم ضوء النهار](https://www.alanba.com.kw/1390728)
+- 20:11 `world` [بعد 6 أشهر من العلاج.. سلحفاة بحرية تستعيد بصرها وتعود إلى المحيط](https://www.alanba.com.kw/1390910)
+- 20:11 `world` [بقارب صنعه من نفايات البحر.. أسترالي يكمل رحلة ألف كيلومتر](https://www.alanba.com.kw/1390891)
+- 20:11 `world` [بذور لم تُزرع منذ 208 أعوام بقيت محفوظة بين صفحات رسالة](https://www.alanba.com.kw/1390890)
+- 20:11 `world` [أم تتبرع بكليتها لشخص غريب لتمنح طفلها فرصة لحياة جديدة](https://www.alanba.com.kw/1390888)
+- 20:11 `world` [تمساح بطول 130 سنتيمتراً يفاجئ صاحب منزل داخل مسبحه](https://www.alanba.com.kw/1390896)
+- 20:11 `sport` [مرزوق: التضامن أسعد «الفروانية» بالتأهل إلى نهائي كأس سمو الأمير](https://www.alanba.com.kw/1390957)
+- 20:11 `sport` [أحمد الجابر: بطولة النخبة العربية للتنس حققت نجاحاً فاق التوقعات](https://www.alanba.com.kw/1390953)
+- 20:11 `sport` [«التنس» يشارك في بطولة الخليج للأشبال](https://www.alanba.com.kw/1390952)
+- 20:11 `sport` [ختام دوري الفروسية للرماية من على ظهر الخيل](https://www.alanba.com.kw/1390955)
 
-### Arab Times — 11 articles
+### Arab Times — 36 articles
 
+- 19:48 `latest` [Mounted Shooting League completes third round](https://www.arabtimesonline.com/news/mounted-shooting-league-completes-third-round/)
+- 07:14 `latest` [Kuwait, Qatar, UAE, Jordan, Bahrain, Turkey and Pakistan Condemn Houthi Attack on Saudi Arabia](https://www.arabtimesonline.com/news/kuwait-qatar-uae-jordan-bahrain-turkey-and-pakistan-condemn-houthi-attack-on-saudi-arabia/)
+- 20:31 `latest` [More than 4,000 join Mubarak Al-Kabeer Sports Challenge](https://www.arabtimesonline.com/news/more-than-4000-join-mubarak-al-kabeer-sports-challenge/)
+- 19:51 `latest` [Kuwait Club claims first win at Arab Water Polo Championship](https://www.arabtimesonline.com/news/kuwait-club-claims-first-win-at-arab-water-polo-championship/)
+- 20:28 `latest` [Registration opens for the Fourth Kuwait Sports Day on January 9](https://www.arabtimesonline.com/news/registration-opens-for-the-fourth-kuwait-sports-day-on-january-9/)
+- 22:13 `latest` [Fog to reduce visibility in parts of Kuwait](https://www.arabtimesonline.com/news/fog-to-reduce-visibility-below-1000-metres-in-parts-of-kuwait/)
+- 07:02 `latest` [Iran-backed Houthis Say Saudi Strikes Hit Presidential Palace, Power Plant in Sanaa](https://www.arabtimesonline.com/news/iran-backed-houthis-say-saudi-strikes-hit-presidential-palace-power-plant-in-sanaa/)
+- 06:57 `latest` [Kuwait Makes GCC Electric Vehicle Standards Mandatory From 2029](https://www.arabtimesonline.com/news/kuwait-makes-gcc-electric-vehicle-standards-mandatory-from-2029/)
+- 00:22 `latest` [Kuwait sets new housing standards for private and oil sector workers](https://www.arabtimesonline.com/news/kuwait-sets-new-housing-standards-for-private-and-oil-sector-workers/)
+- 00:21 `latest` [Kuwait to Issue Free Civil IDs for Article 8 Citizenship Withdrawal Cases](https://www.arabtimesonline.com/news/kuwait-to-issue-free-civil-ids-for-article-8-citizenship-withdrawal-cases/)
+- 00:06 `latest` [Bahrain King appoints son Nasser as First Deputy Prime Minister](https://www.arabtimesonline.com/news/bahrain-king-appoints-son-nasser-as-first-deputy-prime-minister/)
+- 23:56 `latest` [KOC honors Action Energy manager at the Fakhr 2026](https://www.arabtimesonline.com/news/koc-honors-action-energy-manager-at-the-fakhr-2026/)
+- 23:51 `latest` [‘Kuwait led by Amir is a land of peace, love’](https://www.arabtimesonline.com/news/kuwait-led-by-amir-is-a-land-of-peace-love/)
+- 22:28 `latest` [Christmas in the land of blessings](https://www.arabtimesonline.com/news/christmas-in-the-land-of-blessings/)
+- 22:20 `latest` [Travel ban does not mean no travel: Kuwait allows applications for one-time travel permits](https://www.arabtimesonline.com/news/travel-ban-does-not-mean-no-travel-kuwait-allows-applications-for-one-time-travel-permits/)
+- 22:18 `latest` [Kuwait Ranks 42nd in Global Prosperity Index 2026](https://www.arabtimesonline.com/news/kuwait-ranks-42nd-in-global-prosperity-index-2026/)
+- 21:53 `latest` [The fate of those who plunder public funds](https://www.arabtimesonline.com/news/the-fate-of-those-who-plunder-public-funds/)
+- 01:29 `latest` [Kuwait Introduces Sweeping New Income Tax Rules](https://www.arabtimesonline.com/news/kuwait-introduces-sweeping-new-income-tax-rules/)
+- 00:35 `latest` [Montenegro arrests man from Kuwait over forged Passport](https://www.arabtimesonline.com/news/montenegro-arrests-man-from-kuwait-over-forged-article-17-travel-document/)
+- 00:20 `latest` [Kuwait now mandates cameras inside passenger transport vehicles, 45-day recording required](https://www.arabtimesonline.com/news/kuwait-now-mandates-cameras-inside-passenger-transport-vehicles-45-day-recording-required/)
+- 00:14 `latest` [Iran's economic failures are being paid for by ordinary people](https://www.arabtimesonline.com/news/irans-economic-failures-are-being-paid-for-by-ordinary-people/)
+- 23:43 `latest` [Japan Offers Scholarships to Kuwaiti Teachers – Find Out Who Can Apply and How](https://www.arabtimesonline.com/news/japan-offers-scholarships-to-kuwaiti-teachers-find-out-who-can-apply-and-how/)
+- 20:13 `latest` [Al-Shatti takes charge as Qadsia prepares for league restart in Doha](https://www.arabtimesonline.com/news/al-shatti-takes-charge-as-qadsia-prepares-for-league-restart-in-doha/)
+- 19:56 `latest` [Qadsia takes outright lead in volleyball league](https://www.arabtimesonline.com/news/qadsia-takes-outright-lead-in-volleyball-league/)
+- 21:42 `latest` [Court overturns travel ban on Kuwaiti citizen ... not necessary that debtor intends to flee](https://www.arabtimesonline.com/news/court-overturns-travel-ban-on-citizen-not-necessary-that-debtor-intends-to-flee/)
+- 21:34 `latest` [Eight business sectors in ‘concealment’ crosshairs](https://www.arabtimesonline.com/news/eight-business-sectors-in-concealment-crosshairs/)
+- 20:01 `latest` [Bashar hails Al-Mudhaf and Abdulmalik's Asian shooting achievements](https://www.arabtimesonline.com/news/bashar-hails-al-mudhaf-and-abdulmaliks-asian-shooting-achievements/)
+- 17:43 `latest` [Two women killed, 24 injured by falling shrapnel from intercepted Iran-backed Houthi missile in Riyadh](https://www.arabtimesonline.com/news/two-women-killed-24-injured-by-falling-shrapnel-from-intercepted-iran-backed-houthi-missile-in-riyadh/)
+- 17:21 `latest` [China conducts second maritime operation east of Taiwan amid Japan-Philippines tensions](https://www.arabtimesonline.com/news/china-conducts-second-maritime-operation-east-of-taiwan-amid-japan-philippines-tensions/)
+- 17:12 `latest` [Iraq vows ‘iron fist’ response after Iranian militia Kataib Hezbollah threats](https://www.arabtimesonline.com/news/iraq-vows-iron-fist-response-after-iranian-militia-kataib-hezbollah-threats/)
+- 20:05 `latest` [Sheikh Al-Jaber hails the outstanding success of Arab Tennis Masters](https://www.arabtimesonline.com/news/sheikh-al-jaber-hails-the-outstanding-success-of-arab-tennis-masters/)
+- 21:29 `latest` [27th Dec](https://www.arabtimesonline.com/news/27th-dec-114568/)
+- 09:55 `latest` [Saudi Arabia extends tourist visa stay to 90 days, removes job restrictions for GCC residents](https://www.arabtimesonline.com/news/saudi-arabia-extends-tourist-visa-stay-to-90-days-removes-job-restrictions-for-gcc-residents/)
 - 09:32 `latest` [Qatar turns to US gas as Iran conflict disrupts LNG exports](https://www.arabtimesonline.com/news/qatar-turns-to-us-gas-as-iran-conflict-disrupts-lng-exports/)
 - 09:17 `latest` [Kuwait to blacklist companies violating ministry contracts](https://www.arabtimesonline.com/news/kuwait-to-blacklist-companies-violating-ministry-contracts/)
-- 23:05 `latest` [After UK Navy, Iranian Regime Designates Australian Navy as ‘Terrorist Organization’](https://www.arabtimesonline.com/news/after-uk-navy-iranian-regime-designates-australian-navy-as-terrorist-organization/)
-- 22:41 `latest` [Al Jazeera condemns closure of Islamabad bureau, urges Pakistan to reverse decision](https://www.arabtimesonline.com/news/al-jazeera-condemns-closure-of-islamabad-bureau-urges-pakistan-to-reverse-decision/)
-- 22:31 `latest` [Kuwait launches online service to appeal traffic violations through Sahel app](https://www.arabtimesonline.com/news/kuwait-launches-online-service-to-appeal-traffic-violations-through-sahel-app/)
-- 22:26 `latest` [Kuwait condemns drone attacks launched from Iraqi territory](https://www.arabtimesonline.com/news/kuwait-condemns-drone-attacks-launched-from-iraqi-territory/)
-- 16:43 `latest` [Iraqis Plan Protest Outside Iranian Embassy Over Attacks on Oil Tankers](https://www.arabtimesonline.com/news/iraqis-plan-protest-outside-iranian-embassy-over-attacks-on-oil-tankers/)
-- 23:28 `latest` [Iranian Militia Kataib Hezbollah from Iraq claims attack on US base in Kuwait](https://www.arabtimesonline.com/news/iranian-militia-kataib-hezbollah-from-iraq-claims-attack-on-us-base-in-kuwait/)
-- 22:54 `latest` [Christmas storm disrupts US travel, leaves hundreds of thousands without power](https://www.arabtimesonline.com/news/christmas-storm-disrupts-us-travel-leaves-hundreds-of-thousands-without-power/)
-- 09:21 `latest` [Gaza's Christians Mark Fourth Christmas Amid War as Community Shrinks to 537](https://www.arabtimesonline.com/news/gazas-christians-mark-fourth-christmas-amid-war-as-community-shrinks-to-537/)
-- 09:08 `latest` [Italy Sees Sharp Rise in Flu and COVID-19 as Respiratory Infections Hit 5.5 Million](https://www.arabtimesonline.com/news/italy-sees-sharp-rise-in-flu-and-covid-19-as-respiratory-infections-hit-55-million/)
+- 10:14 `latest` [China recovers final volume of 2,300-year-old silk manuscripts from US](https://www.arabtimesonline.com/news/china-recovers-final-volume-of-2300-year-old-silk-manuscripts-from-us/)
 
-### Kuwait Times — 1 article
+### Kuwait Times — 27 articles
 
-- 12:47 `kuwait` [Today in Kuwait's history](https://kuwaittimes.com/article/56167/kuwait/today-in-kuwaits-history/)
+- 07:10 `latest` [Al-Shuwaie tops third round of horseback archery league](https://kuwaittimes.com/article/56177/sports/al-shuwaie-tops-third-round-of-horseback-archery-league/)
+- 09:18 `latest` [Bahrain condemns drone attacks on Kuwait](https://kuwaittimes.com/article/56183/kuwait/bahrain-condemns-drone-attacks-on-kuwait/)
+- 13:04 `latest` [Over 4,000 take part in third Mubarak Al-Kabeer Sports Challenge](https://kuwaittimes.com/article/56191/kuwait/over-4000-take-part-in-third-mubarak-al-kabeer-sports-challenge/)
+- 12:22 `latest` [Kuwait Club earn first win at Arab water polo championship](https://kuwaittimes.com/article/56188/sports/kuwait-club-earn-first-win-at-arab-water-polo-championship/)
+- 07:20 `latest` [Registration opens for fourth Kuwait Sports Day on Jaber Bridge](https://kuwaittimes.com/article/56178/kuwait/registration-opens-for-fourth-kuwait-sports-day-on-jaber-bridge/)
+- 21:45 `top-stories` [Thousands without heating in Kyiv as Russia resumes strikes](https://kuwaittimes.com/article/56229/top-stories/thousands-without-heating-in-kyiv-as-russia-resumes-strikes/)
+- 12:44 `latest` [Thousands protest in Bangladesh ahead of ousted PM Hasina's planned return](https://kuwaittimes.com/article/56190/world/thousands-protest-in-bangladesh-ahead-of-ousted-pm-hasinas-planned-return/)
+- 12:44 `top-stories` [Thousands protest in Bangladesh ahead of ousted PM Hasina's planned return](https://kuwaittimes.com/article/56190/top-stories/thousands-protest-in-bangladesh-ahead-of-ousted-pm-hasinas-planned-return/)
+- 12:31 `latest` [North Korea's Kim opens ski resort as daughter takes to slopes](https://kuwaittimes.com/article/56189/world/north-koreas-kim-opens-ski-resort-as-daughter-takes-to-slopes/)
+- 12:13 `latest` [Heavy snow forces cancellation of over 100 flights in Japan](https://kuwaittimes.com/article/56187/world/heavy-snow-forces-cancellation-of-over-100-flights-in-japan/)
+- 11:37 `latest` [Astronauts to make second spacewalk to replace ISS cooling pump](https://kuwaittimes.com/article/56185/world/astronauts-to-make-second-spacewalk-to-replace-iss-cooling-pump/)
+- 11:18 `latest` [Three road closures announced in Riqqa, Ishbiliya and Sabah Al-Nasser](https://kuwaittimes.com/article/56184/kuwait/three-road-closures-announced-in-riqqa-ishbiliya-and-sabah-al-nasser/)
+- 09:06 `latest` [Illegal coal mine blast kills eight in northeast India](https://kuwaittimes.com/article/56181/world/illegal-coal-mine-blast-kills-eight-in-northeast-india/)
+- 07:43 `latest` [Three killed as Sudan army says RSF attacked from Ethiopia](https://kuwaittimes.com/article/56180/world/three-killed-as-sudan-army-says-rsf-attacked-from-ethiopia/)
+- 06:58 `latest` [Sydney-Hobart yacht race starts with three-meter swells](https://kuwaittimes.com/article/56174/sports/sydney-hobart-yacht-race-starts-with-three-meter-swells/)
+- 06:54 `latest` [Brazil swelters through Christmas Day heat wave](https://kuwaittimes.com/article/56173/world/brazil-swelters-through-christmas-day-heat-wave/)
+- 06:46 `latest` [Rain halts New Zealand charge as Australia slump to 81-3 in third Test](https://kuwaittimes.com/article/56172/sports/cricket/rain-halts-new-zealand-charge-as-australia-slump-to-81-3-in-third-test/)
+- 06:42 `latest` [El Nino floods and landslides kill 17 in Ecuador's Esmeraldas](https://kuwaittimes.com/article/56171/world/el-nino-floods-and-landslides-kill-17-in-ecuadors-esmeraldas/)
+- 06:36 `latest` [Bills stun Broncos with late touchdown, Bears clinch NFL playoff berth](https://kuwaittimes.com/article/56170/sports/bills-stun-broncos-with-late-touchdown-bears-clinch-nfl-playoff-berth/)
+- 06:33 `latest` [Wembanyama leads Spurs past Knicks, LeBron faces Bronny in triumphant LA return](https://kuwaittimes.com/article/56169/sports/wembanyama-leads-spurs-past-knicks-lebron-faces-bronny-in-triumphant-la-return/)
+- 06:03 `latest` [Fog warning as mild weather brings rain chances next week](https://kuwaittimes.com/article/56168/kuwait/fog-warning-as-mild-weather-brings-rain-chances-next-week/)
+- 13:26 `latest` [Tunisia's Moez Al-Sharqi wins sixth Arab Tennis Elite tournament](https://kuwaittimes.com/article/56192/sports/tunisias-moez-al-sharqi-wins-sixth-arab-tennis-elite-tournament/)
+- 11:40 `latest` [Heavy snow and avalanche kill seven in Indian Kashmir](https://kuwaittimes.com/article/56186/world/heavy-snow-and-avalanche-kill-seven-in-indian-kashmir/)
+- 09:15 `latest` [Social affairs minister warns contractors over breaches](https://kuwaittimes.com/article/56182/kuwait/social-affairs-minister-warns-contractors-over-breaches/)
+- 07:06 `latest` [Retirement home fire kills 14 in southern Brazil](https://kuwaittimes.com/article/56176/world/retirement-home-fire-kills-14-in-southern-brazil/)
+- 07:03 `latest` [New Zealand wildfire destroys 19 homes, forces hundreds to evacuate on Christmas](https://kuwaittimes.com/article/56175/world/new-zealand-wildfire-destroys-19-homes-forces-hundreds-to-evacuate-on-christmas/)
+- 07:24 `latest` [Interior ministry launches traffic fine appeals on Sahel app](https://kuwaittimes.com/article/56179/kuwait/interior-ministry-launches-traffic-fine-appeals-on-sahel-app/)
+
+### Times Kuwait — 6 articles
+
+- 06:52 `latest` [The Equestrian League for mounted shooting concludes its third round of competitions](https://timeskuwait.com/the-equestrian-league-for-mounted-shooting-concludes-its-third-round-of-competitions/)
+- 19:32 `latest` [Kuwait to experience fog and reduced visibility until Sunday morning](https://timeskuwait.com/kuwait-to-experience-fog-and-reduced-visibility-until-sunday-morning/)
+- 18:52 `latest` [Kuwaiti schoolchildren become cybersecurity ambassadors to promote digital safety](https://timeskuwait.com/kuwaiti-schoolchildren-become-cybersecurity-ambassadors-to-promote-digital-safety/)
+- 11:25 `latest` [IMA Kuwait joins hands with Indian associations for blood donation drive](https://timeskuwait.com/ima-kuwait-joins-hands-with-indian-associations-for-blood-donation-drive/)
+- 17:35 `latest` [The Catholic Church in Kuwait Opens Its Diwan for Christmas](https://timeskuwait.com/the-catholic-church-in-kuwait-opens-its-diwan-for-christmas/)
+- 09:02 `latest` [LuLu Hypermarket Celebrates the Festive Season with ‘Seasonal Delights’ and ‘Choco Fest’ in Kuwait](https://timeskuwait.com/lulu-hypermarket-celebrates-the-festive-season-with-seasonal-delights-and-choco-fest-in-kuwait/)
 
 ---
 
@@ -980,50 +1201,50 @@ Every article collected in this window, grouped by outlet. This is the raw recor
 | القبس | 1 | 0 | 3/3 | ✅ |
 | Kuwait Times | 1 | 120 | 9/9 | ✅ |
 | Arab Times | 2 | 120 | 8/8 | ✅ |
-| Times Kuwait | 2 | 0 | 0/1 | ❌ failing |
+| Times Kuwait | 2 | 10 | 1/1 | ✅ |
 
 <details><summary>Run warnings</summary>
 
-- `S1 الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي…: batch S1: no provider available`
-- `S2 السعودية والإمارات تدينان الاعتداءات الآثمة على الكويت بمسيّرات من…: batch S2: no provider available`
-- `S3 التحالف: اعتراض وتدمير «مُسيّرة» أطلقتها الميليشيا الحوثية باتجاه…: batch S3: no provider available`
-- `S4 البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي: batch S4: no provider available`
-- `S5 الكويت تدين وتستنكر بشدة التفجير الذي استهدف أحد الحواجز الأمنية في…: batch S5: no provider available`
-- `S6 «الداخلية»: الاعتراض على المخالفات المرورية.. عبر «سهل»: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
-- `S7 3 إصابات بحريق منزل في منطقة صباح الأحمد: batch S7: no provider available`
-- `S8 الجلاهمة يعلن فتح باب التسجيل للمشاركة في النسخة الـ 4 من يوم الكويت…: batch S8: no provider available`
-- `S9 «الأرصاد»: طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض…: batch S9: no provider available`
-- `S10 «المرور»: إغلاق مدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح حتى…: batch S10: no provider available`
-- `S11 ‏الكويت تدين التفجير الذي استهدف حاجزاً أمنياً غرب دمشق وأسفر عن مقتل…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
-- `S12 «الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين…: batch S12: no provider available`
-- `S13 «المرور»: إغلاق كلي لمدخل ضاحية صباح الناصر من شارع 602 لمدة 8 أيام: batch S13: no provider available`
-- `S14 وزيرة "الشؤون": لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و"هيئة…: batch S14: no provider available`
-- `S15 أمطار غزيرة وفيضانات تودي بحياة 17 شخصا في الإكوادور: batch S15: no provider available`
-- `S16 مصرع 13 شخصا في حريق بدار لرعاية المسنين في البرازيل: batch S16: no provider available`
-- `S17 كوريا الجنوبية تعتزم بدء العمل على غواصة تعمل بالطاقة النووية: batch S17: no provider available`
-- `S18 البحرين تعرب عن التضامن الكامل مع الكويت: batch S18: no provider available`
-- `S19 Today in Kuwait's history: batch S19: no provider available`
-- `S20 أم تتبرع بكليتها لشخص غريب لتمنح طفلها فرصة لحياة جديدة: batch S20: no provider available`
-- `S21 الملك تشارلز يحذر في رسالة الميلاد من أن تحجب التكنولوجيا الجديدة…: batch S21: no provider available`
-- `S22 تأسيس حزب معارض جديد في اليابان: batch S22: no provider available`
-- `S23 وفاة عبدالله المسلم.. رائد في المسرح والإذاعة: batch S23: no provider available`
-- `S24 دوي انفجارات في كييف بعد تحذير من صواريخ مع انتهاء هدنة «الميلاد»: batch S24: no provider available`
-- `S25 «دوري الفروسية» للرماية من على ظهر الخيل يختتم منافسات الجولة الثالثة: batch S25: no provider available`
-- `S26 زعيم كوريا الشمالية يصف افتتاح منتجع للتزلج بأنه نجاح «ثوري»: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
-- `S27 «التحالف» ينشر مشاهد من استهداف ورش تصنيع وتجميع مكونات الصواريخ…: batch S27: no provider available`
-- `S28 العراق: أكثر من 700 مليون دولار خسائر في أيام بسبب الهجمات على ناقلات…: batch S28: no provider available`
-- `S1 الأردن يدين الاعتداءات على الكويت بطائرات مسيرة قادمة من الأراضي…: batch S1: no provider available`
-- `S2 السعودية والإمارات تدينان الاعتداءات الآثمة على الكويت بمسيّرات من…: batch S2: no provider available`
-- `S3 التحالف: اعتراض وتدمير «مُسيّرة» أطلقتها الميليشيا الحوثية باتجاه…: batch S3: no provider available`
-- `S4 البرلمان العربي: أمن الكويت جزء لا يتجزأ من الأمن القومي: batch S4: no provider available`
-- `S5 الكويت تدين وتستنكر بشدة التفجير الذي استهدف أحد الحواجز الأمنية في…: batch S5: no provider available`
-- `S6 «الداخلية»: الاعتراض على المخالفات المرورية.. عبر «سهل»: batch S6: no provider available`
-- `S7 3 إصابات بحريق منزل في منطقة صباح الأحمد: batch S7: no provider available`
-- `S8 الجلاهمة يعلن فتح باب التسجيل للمشاركة في النسخة الـ 4 من يوم الكويت…: batch S8: no provider available`
-- `S9 «الأرصاد»: طقس مائل للبرودة إلى معتدل و غائم جزئيا إلى غائم و إنخفاض…: batch S9: no provider available`
-- `S10 «المرور»: إغلاق مدخل ضاحية صباح الناصر من شارع حمود الجابر الصباح حتى…: batch S10: no provider available`
-- `S11 ‏الكويت تدين التفجير الذي استهدف حاجزاً أمنياً غرب دمشق وأسفر عن مقتل…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
-- `S12 «الأشغال»: لا مكان للارتجالية في صيانة الطرق.. وسلامة المواطنين…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S1 الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية: batch S1: no provider available`
+- `S2 AUM تختتم مشاركتها في كأس السوبر السعودي 2026: batch S2: no provider available`
+- `S3 «التحالف» يعلن تدمير 4 سفن نقلت مصادر حيوية للحوثيين عبر ميناء رأس…: batch S3: no provider available`
+- `S4 Al-Shuwaie tops third round of horseback archery league: batch S4: no provider available`
+- `S5 «النجاة الخيرية» تكرّم خرّيجي برنامج «مساعد محامٍ»: batch S5: no provider available`
+- `S6 المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S7 ربط بين «العدل» و«القوى العاملة» لتسريع إحالة الشكاوى العمالية: batch S7: no provider available`
+- `S8 «الصحة» تعزّز الوعي بصحة المرأة في ملتقى «ملاذ ورعاية»: batch S8: no provider available`
+- `S9 سفارة اليابان تعلن فتح باب التقديم لمنحة تدريب المعلمين لعام 2027: batch S9: no provider available`
+- `S10 «مكافحة الفساد»: انتهاء التسجيل في «مجلس شباب النزاهة»: batch S10: no provider available`
+- `S11 أوزبكستان تفتح فصولها الأربعة أمام السياح الكويتيين: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S12 الكويت تستضيف المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج…: batch S12: no provider available`
+- `S13 وزيرة «الشؤون»: لا تهاون مع تقصير الشركات المتعاقدة مع الوزارة و«هيئة…: batch S13: no provider available`
+- `S14 بطاقة «مُعيل نفسه» لـ «مسحوبات الثامنة»... بلا رسوم للمرة الأولى: batch S14: no provider available`
+- `S15 «لولو» تطلق «بهجة الموسم» و«مهرجان الشوكولاتة»: batch S15: no provider available`
+- `S16 «الدفاع» تنعى أحد منتسبي القوة البرية إثر وفاته بسكتة قلبية أثناء…: batch S16: no provider available`
+- `S17 «بورصة الكويت» تحصد «العلامة التجارية للعام»: batch S17: no provider available`
+- `S18 الكويت تعتمد اللائحة الفنية الخليجية للمركبات الكهربائية إلزامياً..…: batch S18: no provider available`
+- `S19 «الأرصاد»: ضباب وانخفاض في الرؤية الأفقية: batch S19: no provider available`
+- `S20 «فيتش» تثبّت تصنيف «الأهلي» عند «A»: batch S20: no provider available`
+- `S21 «بيت التمويل» يطرح حلولاً تمويلية للسيارات والقوارب والدرّاجات: batch S21: no provider available`
+- `S22 «كامكو إنفست» باتت «برقان كابيتال»: batch S22: no provider available`
+- `S23 «الوطني»: أداء قوي لمجموعة الفروع الخارجية والشركات التابعة خلال 2026…: batch S23: no provider available`
+- `S24 «نفط الكويت» تكرم الكفاءات الوطنية في «العملية للطاقة» بـ «جائزة فخر…: batch S24: no provider available`
+- `S25 فتح باب التسجيل في «اليوم الرياضي»: batch S25: no provider available`
+- `S26 الجلاهمة يشيد بـ «تحدي مبارك الكبير الرياضي»: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S27 Bahrain condemns drone attacks on Kuwait: batch S27: no provider available`
+- `S28 Over 4,000 take part in third Mubarak Al-Kabeer Sports Challenge: batch S28: no provider available`
+- `S1 الكويت تدين استمرار الاعتداءات الإرهابية لميليشيا الحوثي على السعودية: batch S1: no provider available`
+- `S2 AUM تختتم مشاركتها في كأس السوبر السعودي 2026: batch S2: no provider available`
+- `S3 «التحالف» يعلن تدمير 4 سفن نقلت مصادر حيوية للحوثيين عبر ميناء رأس…: batch S3: no provider available`
+- `S4 Al-Shuwaie tops third round of horseback archery league: batch S4: no provider available`
+- `S5 «النجاة الخيرية» تكرّم خرّيجي برنامج «مساعد محامٍ»: batch S5: no provider available`
+- `S6 المركز الدولي لمكافحة التضليل الإعلامي ينضم إلى تحالف اليونسكو…: batch S6: no provider available`
+- `S7 ربط بين «العدل» و«القوى العاملة» لتسريع إحالة الشكاوى العمالية: batch S7: no provider available`
+- `S8 «الصحة» تعزّز الوعي بصحة المرأة في ملتقى «ملاذ ورعاية»: batch S8: no provider available`
+- `S9 سفارة اليابان تعلن فتح باب التقديم لمنحة تدريب المعلمين لعام 2027: batch S9: no provider available`
+- `S10 «مكافحة الفساد»: انتهاء التسجيل في «مجلس شباب النزاهة»: batch S10: no provider available`
+- `S11 أوزبكستان تفتح فصولها الأربعة أمام السياح الكويتيين: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
+- `S12 الكويت تستضيف المؤتمر الرابع لمستجدات الجمعية الأميركية للعلاج…: https://api.llm7.io/v1/chat/completions: HTTP Error 429: Too Many Requests`
 
 </details>
 
