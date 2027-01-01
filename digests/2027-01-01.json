@@ -6863,5 +6863,1421 @@
    "category": "World & Region",
    "analysis": {}
   }
- ]
+ ],
+ "strategic": {
+  "date": "2027-01-01",
+  "disclaimer": "Provisional strategic outlook from coverage signals only. Probabilities are uncalibrated priors, not measured accuracy; they earn trust only as the prediction log resolves and scores them.",
+  "history_editions": 31,
+  "trend_velocity": {
+   "entities": [
+    {
+     "subject": "Cuba",
+     "kind": "entities",
+     "today": 0,
+     "recent_rate": 1.67,
+     "baseline_rate": 0.21,
+     "ratio": 4.13,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "New Year",
+     "kind": "entities",
+     "today": 2,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.07,
+     "ratio": 3.89,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Jahra",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 1.33,
+     "baseline_rate": 0.36,
+     "ratio": 2.61,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "United Nations",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.21,
+     "ratio": 2.69,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Chinese",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.07,
+     "ratio": 2.85,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Trump",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 1.33,
+     "baseline_rate": 0.5,
+     "ratio": 2.11,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Ukraine",
+     "kind": "entities",
+     "today": 0,
+     "recent_rate": 1.33,
+     "baseline_rate": 0.5,
+     "ratio": 2.11,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Airport",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.14,
+     "ratio": 2.33,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Prosecution",
+     "kind": "entities",
+     "today": 2,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "United States",
+     "kind": "entities",
+     "today": 3,
+     "recent_rate": 6.0,
+     "baseline_rate": 4.21,
+     "ratio": 1.4,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Municipality",
+     "kind": "entities",
+     "today": 2,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.43,
+     "ratio": 1.84,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "PLAY BIG",
+     "kind": "entities",
+     "today": 2,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Civil Defense",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Hasina",
+     "kind": "entities",
+     "today": 1,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Wafra",
+     "kind": "entities",
+     "today": 0,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    }
+   ],
+   "categories": [
+    {
+     "subject": "World & Region",
+     "kind": "categories",
+     "today": 43,
+     "recent_rate": 56.33,
+     "baseline_rate": 49.5,
+     "ratio": 1.14,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Economy & Business",
+     "kind": "categories",
+     "today": 28,
+     "recent_rate": 35.67,
+     "baseline_rate": 41.86,
+     "ratio": 0.85,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Opinion & Analysis",
+     "kind": "categories",
+     "today": 27,
+     "recent_rate": 17.33,
+     "baseline_rate": 14.57,
+     "ratio": 1.19,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Security & Courts",
+     "kind": "categories",
+     "today": 16,
+     "recent_rate": 10.67,
+     "baseline_rate": 12.14,
+     "ratio": 0.88,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Government & Politics",
+     "kind": "categories",
+     "today": 78,
+     "recent_rate": 71.0,
+     "baseline_rate": 68.5,
+     "ratio": 1.04,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Sport",
+     "kind": "categories",
+     "today": 21,
+     "recent_rate": 20.33,
+     "baseline_rate": 19.07,
+     "ratio": 1.07,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Culture & Entertainment",
+     "kind": "categories",
+     "today": 3,
+     "recent_rate": 1.33,
+     "baseline_rate": 1.64,
+     "ratio": 0.84,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "Society & Services",
+     "kind": "categories",
+     "today": 16,
+     "recent_rate": 15.0,
+     "baseline_rate": 15.43,
+     "ratio": 0.97,
+     "direction": "stable",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    }
+   ],
+   "topics": [
+    {
+     "subject": "كوبا",
+     "kind": "topics",
+     "today": 0,
+     "recent_rate": 5.33,
+     "baseline_rate": 1.07,
+     "ratio": 4.23,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "يشيد",
+     "kind": "topics",
+     "today": 3,
+     "recent_rate": 2.67,
+     "baseline_rate": 0.29,
+     "ratio": 5.44,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "cuba",
+     "kind": "topics",
+     "today": 0,
+     "recent_rate": 2.33,
+     "baseline_rate": 0.21,
+     "ratio": 5.56,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "راس",
+     "kind": "topics",
+     "today": 3,
+     "recent_rate": 2.0,
+     "baseline_rate": 0.14,
+     "ratio": 5.73,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "play",
+     "kind": "topics",
+     "today": 3,
+     "recent_rate": 1.67,
+     "baseline_rate": 0.14,
+     "ratio": 4.88,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "لبنان",
+     "kind": "topics",
+     "today": 0,
+     "recent_rate": 2.67,
+     "baseline_rate": 0.5,
+     "ratio": 3.89,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "تركيا",
+     "kind": "topics",
+     "today": 4,
+     "recent_rate": 2.0,
+     "baseline_rate": 0.29,
+     "ratio": 4.2,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    },
+    {
+     "subject": "عام",
+     "kind": "topics",
+     "today": 4,
+     "recent_rate": 4.0,
+     "baseline_rate": 1.07,
+     "ratio": 3.22,
+     "direction": "rising",
+     "baseline_editions": 14,
+     "recent_editions": 3
+    }
+   ]
+  },
+  "signals": [
+   {
+    "type": "velocity_spike",
+    "subject": "New Year",
+    "strength": 0.96,
+    "evidence": "New Year: 1.0/edition recent vs 0.07/edition baseline (x3.89, 2 stories today)",
+    "implication": "Coverage is accelerating; follow-up developments are more likely to be reported in coming editions."
+   }
+  ],
+  "scenarios": [
+   {
+    "title": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "category": "Government & Politics",
+    "horizon_days": 14,
+    "provisional": true,
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    },
+    "scenarios": [
+     {
+      "branch": "base",
+      "probability": 0.516,
+      "description": "Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+      "trigger": "Ministry of Justice keeps appearing at a similar rate with no decisive development",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "upside",
+      "probability": 0.208,
+      "description": "A concrete decision, milestone or resolution is reported and corroboration broadens across outlets.",
+      "trigger": "an official decision/milestone on Ministry of Justice is reported by 3+ outlets",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "downside",
+      "probability": 0.276,
+      "description": "The story stalls, is contradicted, or escalates adversely; coverage turns critical or drops away.",
+      "trigger": "contradictory reporting, criticism or silence on Ministry of Justice for 3+ editions",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     }
+    ],
+    "second_order_effects": [
+     "public services",
+     "regulation",
+     "public trust"
+    ],
+    "second_order_note": "Heuristic domain map, not a causal claim.",
+    "ach": {
+     "hypotheses": [
+      {
+       "hypothesis": "base",
+       "probability": 0.516,
+       "consistent": [
+        "corroboration 0.30",
+        "3 outlets carrying it"
+       ],
+       "inconsistent": [
+        "a decisive development would break the steady path"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "upside",
+       "probability": 0.208,
+       "consistent": [
+        "no strong momentum signal yet"
+       ],
+       "inconsistent": [
+        "framing alarm/urgency 0.00"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "downside",
+       "probability": 0.276,
+       "consistent": [
+        "framing uncertainty 0.00",
+        "framing alarm/urgency 0.00"
+       ],
+       "inconsistent": [
+        "corroboration 0.30 argues against collapse"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      }
+     ],
+     "leading": "base",
+     "runner_up": "downside",
+     "note": "Evidence is coverage-derived; the runner-up is the alternative to keep testing against new editions."
+    },
+    "takeaway_en": "Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+    "takeaway_ar": "الأرجح (🟡 احتمال متقارب، 52%): مسار «base» خلال 14 يوماً. هذا توقع أولي عن التغطية والتطورات، وليس يقيناً."
+   },
+   {
+    "title": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "category": "Government & Politics",
+    "horizon_days": 14,
+    "provisional": true,
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    },
+    "scenarios": [
+     {
+      "branch": "base",
+      "probability": 0.516,
+      "description": "Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+      "trigger": "Mubarak Al-Kabeer Port keeps appearing at a similar rate with no decisive development",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "upside",
+      "probability": 0.208,
+      "description": "A concrete decision, milestone or resolution is reported and corroboration broadens across outlets.",
+      "trigger": "an official decision/milestone on Mubarak Al-Kabeer Port is reported by 3+ outlets",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "downside",
+      "probability": 0.276,
+      "description": "The story stalls, is contradicted, or escalates adversely; coverage turns critical or drops away.",
+      "trigger": "contradictory reporting, criticism or silence on Mubarak Al-Kabeer Port for 3+ editions",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     }
+    ],
+    "second_order_effects": [
+     "public services",
+     "regulation",
+     "public trust"
+    ],
+    "second_order_note": "Heuristic domain map, not a causal claim.",
+    "ach": {
+     "hypotheses": [
+      {
+       "hypothesis": "base",
+       "probability": 0.516,
+       "consistent": [
+        "corroboration 0.30",
+        "3 outlets carrying it"
+       ],
+       "inconsistent": [
+        "a decisive development would break the steady path"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "upside",
+       "probability": 0.208,
+       "consistent": [
+        "no strong momentum signal yet"
+       ],
+       "inconsistent": [
+        "framing alarm/urgency 0.00"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "downside",
+       "probability": 0.276,
+       "consistent": [
+        "framing uncertainty 0.00",
+        "framing alarm/urgency 0.00"
+       ],
+       "inconsistent": [
+        "corroboration 0.30 argues against collapse"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      }
+     ],
+     "leading": "base",
+     "runner_up": "downside",
+     "note": "Evidence is coverage-derived; the runner-up is the alternative to keep testing against new editions."
+    },
+    "takeaway_en": "Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+    "takeaway_ar": "الأرجح (🟡 احتمال متقارب، 52%): مسار «base» خلال 14 يوماً. هذا توقع أولي عن التغطية والتطورات، وليس يقيناً."
+   },
+   {
+    "title": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "category": "Society & Services",
+    "horizon_days": 14,
+    "provisional": true,
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    },
+    "scenarios": [
+     {
+      "branch": "base",
+      "probability": 0.516,
+      "description": "Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+      "trigger": "Kuwait University keeps appearing at a similar rate with no decisive development",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "upside",
+      "probability": 0.208,
+      "description": "A concrete decision, milestone or resolution is reported and corroboration broadens across outlets.",
+      "trigger": "an official decision/milestone on Kuwait University is reported by 3+ outlets",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "downside",
+      "probability": 0.276,
+      "description": "The story stalls, is contradicted, or escalates adversely; coverage turns critical or drops away.",
+      "trigger": "contradictory reporting, criticism or silence on Kuwait University for 3+ editions",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     }
+    ],
+    "second_order_effects": [
+     "public debate",
+     "media agenda",
+     "policy attention"
+    ],
+    "second_order_note": "Heuristic domain map, not a causal claim.",
+    "ach": {
+     "hypotheses": [
+      {
+       "hypothesis": "base",
+       "probability": 0.516,
+       "consistent": [
+        "corroboration 0.30",
+        "3 outlets carrying it"
+       ],
+       "inconsistent": [
+        "a decisive development would break the steady path"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "upside",
+       "probability": 0.208,
+       "consistent": [
+        "no strong momentum signal yet"
+       ],
+       "inconsistent": [
+        "framing alarm/urgency 0.00"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "downside",
+       "probability": 0.276,
+       "consistent": [
+        "framing uncertainty 0.00",
+        "framing alarm/urgency 0.00"
+       ],
+       "inconsistent": [
+        "corroboration 0.30 argues against collapse"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      }
+     ],
+     "leading": "base",
+     "runner_up": "downside",
+     "note": "Evidence is coverage-derived; the runner-up is the alternative to keep testing against new editions."
+    },
+    "takeaway_en": "Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+    "takeaway_ar": "الأرجح (🟡 احتمال متقارب، 52%): مسار «base» خلال 14 يوماً. هذا توقع أولي عن التغطية والتطورات، وليس يقيناً."
+   },
+   {
+    "title": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "category": "Security & Courts",
+    "horizon_days": 14,
+    "provisional": true,
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    },
+    "scenarios": [
+     {
+      "branch": "base",
+      "probability": 0.516,
+      "description": "Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+      "trigger": "Ministry of Education keeps appearing at a similar rate with no decisive development",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "upside",
+      "probability": 0.208,
+      "description": "A concrete decision, milestone or resolution is reported and corroboration broadens across outlets.",
+      "trigger": "an official decision/milestone on Ministry of Education is reported by 3+ outlets",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "downside",
+      "probability": 0.276,
+      "description": "The story stalls, is contradicted, or escalates adversely; coverage turns critical or drops away.",
+      "trigger": "contradictory reporting, criticism or silence on Ministry of Education for 3+ editions",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     }
+    ],
+    "second_order_effects": [
+     "public debate",
+     "media agenda",
+     "policy attention"
+    ],
+    "second_order_note": "Heuristic domain map, not a causal claim.",
+    "ach": {
+     "hypotheses": [
+      {
+       "hypothesis": "base",
+       "probability": 0.516,
+       "consistent": [
+        "corroboration 0.30",
+        "3 outlets carrying it"
+       ],
+       "inconsistent": [
+        "a decisive development would break the steady path"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "upside",
+       "probability": 0.208,
+       "consistent": [
+        "no strong momentum signal yet"
+       ],
+       "inconsistent": [
+        "framing alarm/urgency 0.00"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "downside",
+       "probability": 0.276,
+       "consistent": [
+        "framing uncertainty 0.00",
+        "framing alarm/urgency 0.00"
+       ],
+       "inconsistent": [
+        "corroboration 0.30 argues against collapse"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      }
+     ],
+     "leading": "base",
+     "runner_up": "downside",
+     "note": "Evidence is coverage-derived; the runner-up is the alternative to keep testing against new editions."
+    },
+    "takeaway_en": "Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+    "takeaway_ar": "الأرجح (🟡 احتمال متقارب، 52%): مسار «base» خلال 14 يوماً. هذا توقع أولي عن التغطية والتطورات، وليس يقيناً."
+   },
+   {
+    "title": "الأمير: عام خير على كل الدول والشعوب",
+    "category": "Government & Politics",
+    "horizon_days": 14,
+    "provisional": true,
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    },
+    "scenarios": [
+     {
+      "branch": "base",
+      "probability": 0.516,
+      "description": "Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+      "trigger": "Amir keeps appearing at a similar rate with no decisive development",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "upside",
+      "probability": 0.208,
+      "description": "A concrete decision, milestone or resolution is reported and corroboration broadens across outlets.",
+      "trigger": "an official decision/milestone on Amir is reported by 3+ outlets",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     },
+     {
+      "branch": "downside",
+      "probability": 0.276,
+      "description": "The story stalls, is contradicted, or escalates adversely; coverage turns critical or drops away.",
+      "trigger": "contradictory reporting, criticism or silence on Amir for 3+ editions",
+      "falsifier": "the opposite trigger fires first within 14 days"
+     }
+    ],
+    "second_order_effects": [
+     "public services",
+     "regulation",
+     "public trust"
+    ],
+    "second_order_note": "Heuristic domain map, not a causal claim.",
+    "ach": {
+     "hypotheses": [
+      {
+       "hypothesis": "base",
+       "probability": 0.516,
+       "consistent": [
+        "corroboration 0.30",
+        "3 outlets carrying it"
+       ],
+       "inconsistent": [
+        "a decisive development would break the steady path"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "upside",
+       "probability": 0.208,
+       "consistent": [
+        "no strong momentum signal yet"
+       ],
+       "inconsistent": [
+        "framing alarm/urgency 0.00"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      },
+      {
+       "hypothesis": "downside",
+       "probability": 0.276,
+       "consistent": [
+        "framing uncertainty 0.00",
+        "framing alarm/urgency 0.00"
+       ],
+       "inconsistent": [
+        "corroboration 0.30 argues against collapse"
+       ],
+       "falsifier": "the opposite trigger fires first within 14 days"
+      }
+     ],
+     "leading": "base",
+     "runner_up": "downside",
+     "note": "Evidence is coverage-derived; the runner-up is the alternative to keep testing against new editions."
+    },
+    "takeaway_en": "Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.",
+    "takeaway_ar": "الأرجح (🟡 احتمال متقارب، 52%): مسار «base» خلال 14 يوماً. هذا توقع أولي عن التغطية والتطورات، وليس يقيناً."
+   }
+  ],
+  "watchlist": [
+   {
+    "subject": "New Year",
+    "kind": "entities",
+    "reason": "rising (recent 1.0/edition vs baseline 0.07/edition)",
+    "trigger": ">= 3 stories in one edition, or 3+ outlets on one New Year story",
+    "threshold_stories": 3,
+    "check_by": "2027-01-08"
+   },
+   {
+    "subject": "Prosecution",
+    "kind": "entities",
+    "reason": "new (recent 1.0/edition vs baseline 0.0/edition)",
+    "trigger": ">= 3 stories in one edition, or 3+ outlets on one Prosecution story",
+    "threshold_stories": 3,
+    "check_by": "2027-01-08"
+   },
+   {
+    "subject": "Municipality",
+    "kind": "entities",
+    "reason": "rising (recent 1.0/edition vs baseline 0.43/edition)",
+    "trigger": ">= 3 stories in one edition, or 3+ outlets on one Municipality story",
+    "threshold_stories": 3,
+    "check_by": "2027-01-08"
+   },
+   {
+    "subject": "PLAY BIG",
+    "kind": "entities",
+    "reason": "new (recent 0.67/edition vs baseline 0.0/edition)",
+    "trigger": ">= 3 stories in one edition, or 3+ outlets on one PLAY BIG story",
+    "threshold_stories": 3,
+    "check_by": "2027-01-08"
+   }
+  ],
+  "predictions_made": [
+   {
+    "id": "465f7cfe9eac32e0",
+    "made_on": "2027-01-01",
+    "subject": "New Year",
+    "kind": "entity_coverage",
+    "statement": "New Year appears in >= 5 stories over the next 7 days",
+    "probability": 0.662,
+    "threshold_stories": 5,
+    "horizon_days": 7,
+    "resolve_after": "2027-01-08",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage",
+    "plain_en": "New Year will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+    "plain_ar": "سيستمر النشر عن New Year (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+    "basis": {
+     "base_rate_anchor": 0.605,
+     "velocity_probability": 0.719,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.07,
+     "ratio": 3.89,
+     "direction": "rising"
+    }
+   },
+   {
+    "id": "206f0bc1ca7821ef",
+    "made_on": "2027-01-01",
+    "subject": "Prosecution",
+    "kind": "entity_coverage",
+    "statement": "Prosecution appears in >= 5 stories over the next 7 days",
+    "probability": 0.627,
+    "threshold_stories": 5,
+    "horizon_days": 7,
+    "resolve_after": "2027-01-08",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage",
+    "plain_en": "Prosecution will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+    "plain_ar": "سيستمر النشر عن Prosecution (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+    "basis": {
+     "base_rate_anchor": 0.605,
+     "velocity_probability": 0.65,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new"
+    }
+   },
+   {
+    "id": "b3a18d9395a60a46",
+    "made_on": "2027-01-01",
+    "subject": "United States",
+    "kind": "entity_coverage",
+    "statement": "United States appears in >= 26 stories over the next 7 days",
+    "probability": 0.631,
+    "threshold_stories": 26,
+    "horizon_days": 7,
+    "resolve_after": "2027-01-08",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage",
+    "plain_en": "United States will keep being reported (at least 26 stories in 7 days). This is about news coverage, not a promise about events.",
+    "plain_ar": "سيستمر النشر عن United States (على الأقل 26 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+    "basis": {
+     "base_rate_anchor": 0.68,
+     "velocity_probability": 0.581,
+     "recent_rate": 6.0,
+     "baseline_rate": 4.21,
+     "ratio": 1.4,
+     "direction": "stable"
+    }
+   },
+   {
+    "id": "01cbedf13dd5c13c",
+    "made_on": "2027-01-01",
+    "subject": "Municipality",
+    "kind": "entity_coverage",
+    "statement": "Municipality appears in >= 5 stories over the next 7 days",
+    "probability": 0.62,
+    "threshold_stories": 5,
+    "horizon_days": 7,
+    "resolve_after": "2027-01-08",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage",
+    "plain_en": "Municipality will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+    "plain_ar": "سيستمر النشر عن Municipality (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+    "basis": {
+     "base_rate_anchor": 0.605,
+     "velocity_probability": 0.636,
+     "recent_rate": 1.0,
+     "baseline_rate": 0.43,
+     "ratio": 1.84,
+     "direction": "rising"
+    }
+   },
+   {
+    "id": "2062b46e9fbfc91c",
+    "made_on": "2027-01-01",
+    "subject": "PLAY BIG",
+    "kind": "entity_coverage",
+    "statement": "PLAY BIG appears in >= 3 stories over the next 7 days",
+    "probability": 0.627,
+    "threshold_stories": 3,
+    "horizon_days": 7,
+    "resolve_after": "2027-01-08",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage",
+    "plain_en": "PLAY BIG will keep being reported (at least 3 stories in 7 days). This is about news coverage, not a promise about events.",
+    "plain_ar": "سيستمر النشر عن PLAY BIG (على الأقل 3 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+    "basis": {
+     "base_rate_anchor": 0.605,
+     "velocity_probability": 0.65,
+     "recent_rate": 0.67,
+     "baseline_rate": 0.0,
+     "ratio": null,
+     "direction": "new"
+    }
+   },
+   {
+    "id": "b50e52e44c6b410e",
+    "made_on": "2027-01-01",
+    "subject": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "kind": "scenario_branch",
+    "branch": "base",
+    "statement": "Scenario 'base' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "probability": 0.516,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "1c154d68eb92dd11",
+    "made_on": "2027-01-01",
+    "subject": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "kind": "scenario_branch",
+    "branch": "upside",
+    "statement": "Scenario 'upside' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "probability": 0.208,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "1aaca6a8f7c17040",
+    "made_on": "2027-01-01",
+    "subject": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "kind": "scenario_branch",
+    "branch": "downside",
+    "statement": "Scenario 'downside' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+    "probability": 0.276,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "3e07f6aa0950997e",
+    "made_on": "2027-01-01",
+    "subject": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "kind": "scenario_branch",
+    "branch": "base",
+    "statement": "Scenario 'base' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "probability": 0.516,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "27d5376fea67493a",
+    "made_on": "2027-01-01",
+    "subject": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "kind": "scenario_branch",
+    "branch": "upside",
+    "statement": "Scenario 'upside' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "probability": 0.208,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "b4f35aa10523c340",
+    "made_on": "2027-01-01",
+    "subject": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "kind": "scenario_branch",
+    "branch": "downside",
+    "statement": "Scenario 'downside' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+    "probability": 0.276,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "ab438c1252d7c69e",
+    "made_on": "2027-01-01",
+    "subject": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "kind": "scenario_branch",
+    "branch": "base",
+    "statement": "Scenario 'base' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "probability": 0.516,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "9361000d17eb09b4",
+    "made_on": "2027-01-01",
+    "subject": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "kind": "scenario_branch",
+    "branch": "upside",
+    "statement": "Scenario 'upside' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "probability": 0.208,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "39b2691472b36ba0",
+    "made_on": "2027-01-01",
+    "subject": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "kind": "scenario_branch",
+    "branch": "downside",
+    "statement": "Scenario 'downside' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+    "probability": 0.276,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "0d694791818106ec",
+    "made_on": "2027-01-01",
+    "subject": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "kind": "scenario_branch",
+    "branch": "base",
+    "statement": "Scenario 'base' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "probability": 0.516,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "916423c4914a77a8",
+    "made_on": "2027-01-01",
+    "subject": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "kind": "scenario_branch",
+    "branch": "upside",
+    "statement": "Scenario 'upside' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "probability": 0.208,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "4b6a7a7fef970b4a",
+    "made_on": "2027-01-01",
+    "subject": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "kind": "scenario_branch",
+    "branch": "downside",
+    "statement": "Scenario 'downside' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+    "probability": 0.276,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "89bec0f7709c1e00",
+    "made_on": "2027-01-01",
+    "subject": "الأمير: عام خير على كل الدول والشعوب",
+    "kind": "scenario_branch",
+    "branch": "base",
+    "statement": "Scenario 'base' for: الأمير: عام خير على كل الدول والشعوب",
+    "probability": 0.516,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "574295be4afabddc",
+    "made_on": "2027-01-01",
+    "subject": "الأمير: عام خير على كل الدول والشعوب",
+    "kind": "scenario_branch",
+    "branch": "upside",
+    "statement": "Scenario 'upside' for: الأمير: عام خير على كل الدول والشعوب",
+    "probability": 0.208,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   },
+   {
+    "id": "2346634e82304534",
+    "made_on": "2027-01-01",
+    "subject": "الأمير: عام خير على كل الدول والشعوب",
+    "kind": "scenario_branch",
+    "branch": "downside",
+    "statement": "Scenario 'downside' for: الأمير: عام خير على كل الدول والشعوب",
+    "probability": 0.276,
+    "threshold_stories": 0,
+    "horizon_days": 14,
+    "resolve_after": "2027-01-15",
+    "status": "open",
+    "outcome": null,
+    "brier": null,
+    "prediction_type": "coverage_proxy",
+    "basis": {
+     "drivers": {
+      "corroboration": 0.3,
+      "corroboration_known": false,
+      "outlet_breadth": 0.6,
+      "entity_velocity_ratio": 1.0,
+      "framing_uncertainty": 0,
+      "framing_alarm_urgency": 0
+     }
+    }
+   }
+  ],
+  "base_rates": {
+   "overall": 0.68,
+   "samples": 438,
+   "rising": 0.605,
+   "rising_samples": 309,
+   "definition": "subjects with >=2 stories in an edition that reached >=4 stories over the next 7 editions"
+  },
+  "backtest": {
+   "rising_sustain_rate": 0.605,
+   "rising_samples": 309,
+   "overall_sustain_rate": 0.68,
+   "samples": 438,
+   "note": "Velocity is only useful if rising subjects sustain more often than average; compare the two rates."
+  },
+  "premortem": [
+   "89% of today's stories are single-source; early framing there may not survive corroboration.",
+   "Only 23% of stories carry a recognised entity; subjects outside the vocabulary are invisible to velocity and predictions.",
+   "Coverage predictions measure reporting, not events: a subject can matter greatly while coverage fades, and vice versa.",
+   "Framing signals are word counts, not verified sentiment or intent."
+  ],
+  "glossary": {
+   "coverage prediction": {
+    "en": "A prediction about future news coverage (how much outlets will report a subject), not a guarantee about real-world events.",
+    "ar": "توقع عن التغطية الإخبارية المقبلة (كم ستغطي الصحف موضوعاً ما)، وليس ضماناً لما سيحدث في الواقع."
+   },
+   "base rate": {
+    "en": "How often this happened in the past. We start from that history before adjusting for today.",
+    "ar": "كم مرة حدث هذا في الماضي. نبدأ من هذا السجل قبل التعديل بناءً على اليوم."
+   },
+   "corroboration": {
+    "en": "How many independent outlets report the same story. More outlets usually means the facts are firmer.",
+    "ar": "كم صحيفة مستقلة تنشر الخبر نفسه. كلما زاد العدد كانت الحقائق أثبت عادة."
+   },
+   "trend velocity": {
+    "en": "Whether a subject is being reported more or less than usual.",
+    "ar": "هل يُنشر عن موضوع ما أكثر من المعتاد أم أقل."
+   },
+   "scenario": {
+    "en": "One possible way a story could develop. We show three: steady, better, and worse.",
+    "ar": "أحد الاحتمالات لتطور الخبر. نعرض ثلاثة: مستقر، وأفضل، وأسوأ."
+   },
+   "trigger": {
+    "en": "A clear sign to watch for that tells us which scenario is happening.",
+    "ar": "علامة واضحة نراقبها لمعرفة أي سيناريو يتحقق."
+   },
+   "watchlist": {
+    "en": "Subjects we are keeping an eye on, with the exact sign that would make them important.",
+    "ar": "مواضيع نراقبها، مع العلامة الدقيقة التي تجعلها مهمة."
+   },
+   "Brier score": {
+    "en": "Our report card for predictions: 0 is perfect, 0.25 is like guessing. Lower is better.",
+    "ar": "درجة تقييم توقعاتنا: صفر ممتاز، و0.25 مثل التخمين. الأقل أفضل."
+   }
+  },
+  "plain_summary_en": "Being reported more than usual: Cuba, New Year, Jahra. Strongest early signal: New Year: 1.0/edition recent vs 0.07/edition baseline (x3.89, 2 stories today). Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change. All outlooks are provisional and will be scored.",
+  "plain_summary_ar": "يُنشر أكثر من المعتاد عن: Cuba، New Year، Jahra. كل التوقعات أولية وستُقيَّم لاحقاً مقابل ما يحدث فعلاً في التغطية.",
+  "calibration": {
+   "logged": 20,
+   "open": 20,
+   "resolved": 0,
+   "brier": null,
+   "hit_rate": null,
+   "buckets": [],
+   "verdict": "No resolved predictions yet — accuracy is unproven."
+  }
+ }
 }
