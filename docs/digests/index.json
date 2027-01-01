@@ -1,6 +1,11 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "href": "digests/2027-01-01.html",
+      "stats": "300 articles · 5 outlets · 250 stories · 6 major · generated 08:50 Kuwait"
+    },
+    {
       "date": "2026-12-31",
       "href": "digests/2026-12-31.html",
       "stats": "265 articles · 5 outlets · 205 stories · 8 major · generated 10:35 Kuwait"
