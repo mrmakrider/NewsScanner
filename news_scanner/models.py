@@ -176,6 +176,7 @@ class Digest:
     stories: list[Story] = field(default_factory=list)
     analyses: list[dict[str, Any]] = field(default_factory=list)
     synthesis: dict[str, Any] = field(default_factory=dict)
+    strategic: dict[str, Any] = field(default_factory=dict)
     source_health: list[dict[str, Any]] = field(default_factory=list)
     stats: dict[str, Any] = field(default_factory=dict)
     llm_provider: str = "none"

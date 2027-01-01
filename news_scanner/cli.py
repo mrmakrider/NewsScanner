@@ -528,6 +528,27 @@ def cmd_run(args: argparse.Namespace) -> int:
         Counter(categorize(s) for s in digest.stories)
     )
 
+    # -- 4a. strategic outlook (provisional, scored) ----------------------
+    try:
+        from datetime import date as _date
+        from . import strategy as _strategy
+        _hist = _strategy.load_history(DEFAULT_OUTPUT, before=digest_date)
+        _current = _strategy.snapshot_from_stories(
+            digest.stories, digest_date,
+            [categorize(s) for s in digest.stories])
+        _log_path = REPO_ROOT / "state" / "predictions.json"
+        digest.strategic = _strategy.strategic_brief(
+            _current, _hist, today=_date.fromisoformat(digest_date),
+            prediction_log=_strategy.load_prediction_log(_log_path))
+        if not (args.dry_run or args.no_cache):
+            _strategy.save_prediction_log(
+                _log_path, digest.strategic.pop("_prediction_log", []))
+        else:
+            digest.strategic.pop("_prediction_log", None)
+    except Exception as exc:  # outlook must never sink the edition
+        log.warning("strategic outlook failed: %s", exc)
+        digest.strategic = {}
+
     markdown = render_markdown(digest)
     html = render_html(digest)
     payload = render_json(digest)

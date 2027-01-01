@@ -232,6 +232,11 @@ def render_markdown(digest: Digest) -> str:
             out.append(strategic)
             out.append("")
 
+    # -- strategic outlook (provisional, scored) ---------------------------
+    if digest.strategic:
+        from .strategy import render_strategic_markdown
+        out.extend(render_strategic_markdown(digest.strategic))
+
     # -- at a glance ------------------------------------------------------
     by_category = _group_by_category(stories)
     out.append("## 📊 Today at a glance")
@@ -632,6 +637,16 @@ def render_html(digest: Digest) -> str:
                 f"{_para(strategic)}</div>"
             )
 
+    if digest.strategic:
+        b = digest.strategic
+        parts.append(
+            '<h2 style="font-size:17px;color:#0b6b4f;margin:24px 0 8px;">'
+            '🎯 Strategic outlook (provisional)</h2>'
+            f'<div style="background:#eef4ff;border-radius:8px;padding:12px 14px;">'
+            f'{_para(b.get("plain_summary_en", ""))}'
+            f'<div dir="rtl">{_para(b.get("plain_summary_ar", ""))}</div>'
+            f'<div style="font-size:12px;color:#65676b;">{_h(b.get("disclaimer", ""))}</div></div>')
+
     parts.append('<hr style="border:none;border-top:2px solid #e4e6eb;margin:26px 0 18px;">')
     parts.append('<h2 style="font-size:19px;color:#0b6b4f;margin:0 0 4px;">📰 The stories</h2>')
 
@@ -772,6 +787,8 @@ def render_json(digest: Digest) -> dict[str, Any]:
         "provider": digest.llm_provider,
         "stats": digest.stats,
         "synthesis": digest.synthesis,
+        "strategic": {k: v for k, v in (digest.strategic or {}).items()
+                      if not k.startswith("_")},
         "source_health": digest.source_health,
         "errors": digest.errors,
         "stories": [

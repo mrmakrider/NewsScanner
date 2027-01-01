@@ -410,6 +410,25 @@ Requires **Python 3.11+** (for `tomllib`). Nothing to `pip install`.
 
 ---
 
+## Strategic outlook (provisional)
+
+Each edition carries a plain-language (EN + AR) strategic outlook:
+trend velocity (reported more/less than usual), early signals, three
+scenarios per major story (steady / better / worse) with simple
+probability words and traffic lights alongside percentages, a watchlist
+with exact triggers, and a glossary. Predictions are about **future news
+coverage**, not guarantees about real-world events, and are labelled as
+such. They are anchored on historical base rates, logged in
+`state/predictions.json`, revised daily, resolved against later editions
+and scored (Brier score + calibration + skill vs the base-rate baseline).
+Accuracy is unproven until at least 30 predictions resolve.
+
+Backtest on stored editions (2027-01-01): subjects with >=2 stories
+sustained coverage (>=4 stories in the next 7 editions) 68% of the time
+(n=438); "rising" subjects sustained 60.5% (n=309) — i.e. velocity alone
+has **not** beaten the base rate so far, which is why probabilities are
+anchored on the base rate and shrunk toward even.
+
 ## Honest limitations
 
 - **Clustering is lexical, not semantic.** Two stories can stay separate when

@@ -298,6 +298,58 @@ def _links_section(links: list[dict[str, str]], story_titles: dict[str, str]) ->
     return _section("How today's stories connect", intro + "".join(groups), cls="links")
 
 
+def _strategic_html(brief: dict) -> str:
+    """Plain-language strategic outlook: traffic lights, simple words,
+    glossary tooltips (title=), EN + AR. Provisional, scored."""
+    if not brief:
+        return ""
+    from .strategy import DIRECTION_ICON, plain_probability
+    parts = [f'<p class="section-intro">{_h(brief.get("disclaimer", ""))}</p>']
+    if brief.get("plain_summary_en"):
+        parts.append(f'<div class="callout">{_para_html(brief["plain_summary_en"])}</div>')
+    if brief.get("plain_summary_ar"):
+        parts.append(f'<div class="callout plain" dir="rtl">{_para_html(brief["plain_summary_ar"])}</div>')
+    trends = [t for t in (brief.get("trend_velocity") or {}).get("entities", [])
+              if t.get("direction") in ("rising", "fading", "new")][:8]
+    if trends:
+        items = "".join(
+            f'<li>{DIRECTION_ICON.get(t["direction"], "●")} <b>{_h(t["subject"])}</b> '
+            f'{_h(t["direction"])} — {t["recent_rate"]} vs {t["baseline_rate"]} '
+            f'stories/edition, {t["today"]} today</li>' for t in trends)
+        parts.append(f'<h3>Trend velocity</h3><ul>{items}</ul>')
+    if brief.get("signals"):
+        items = "".join(f'<li>{_h(sg["evidence"])} — {_h(sg["implication"])}</li>'
+                        for sg in brief["signals"][:6])
+        parts.append(f'<h3>Early signals</h3><ul>{items}</ul>')
+    if brief.get("scenarios"):
+        items = ""
+        for sc in brief["scenarios"]:
+            probs = " · ".join(
+                f'{_h(b["branch"])} {_h(plain_probability(b["probability"]))}'
+                for b in sc["scenarios"])
+            items += (f'<li><b>{_h(sc["title"])}</b><br>{_h(sc.get("takeaway_en", ""))}'
+                      f'<br>{probs}</li>')
+        parts.append(f'<h3>Scenarios for major stories</h3><ul>{items}</ul>')
+    if brief.get("watchlist"):
+        items = "".join(
+            f'<li><b>{_h(w["subject"])}</b>: {_h(w["trigger"])} '
+            f'(check by {_h(w["check_by"])})</li>' for w in brief["watchlist"][:8])
+        parts.append(f'<h3>Watchlist</h3><ul>{items}</ul>')
+    if brief.get("premortem"):
+        items = "".join(f'<li>{_h(x)}</li>' for x in brief["premortem"])
+        parts.append(f'<h3>What would make this outlook wrong</h3><ul>{items}</ul>')
+    if brief.get("glossary"):
+        items = "".join(
+            f'<li><abbr title="{_h(d["en"])}">{_h(term)}</abbr>: {_h(d["en"])} '
+            f'<span dir="rtl">{_h(d["ar"])}</span></li>'
+            for term, d in brief["glossary"].items())
+        parts.append(f'<h3>Words we use</h3><ul>{items}</ul>')
+    cal = brief.get("calibration") or {}
+    if cal.get("verdict"):
+        parts.append(f'<p><b>Prediction report card:</b> {_h(cal["verdict"])}</p>')
+    return _section("🎯 Strategic outlook (provisional)", "".join(parts))
+
+
 def _themes_html(themes: list[Any]) -> str:
     items = []
     for theme in themes:
@@ -856,7 +908,7 @@ def render_web(digest: Digest) -> str:
     }
     parts.append(_links_section(links, story_titles))
 
-    # Tactical and strategic sections removed — NewsThread focuses on connections, not inference
+    parts.append(_strategic_html(digest.strategic or {}))
 
     # -- stories ----------------------------------------------------------
     parts.append('<hr style="border:none;border-top:2px solid var(--rule);margin:30px 0 16px;">')
