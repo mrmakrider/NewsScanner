@@ -16,6 +16,7 @@ import urllib.request
 import zlib
 
 from .resilience import parse_retry_after
+from .util import safe_http_url
 
 log = logging.getLogger(__name__)
 
@@ -59,6 +60,12 @@ RETRYABLE_CODES = frozenset({408, 425, 429, 500, 502, 503, 504, 522, 524, 599})
 # different provider or shrink the request instead of sleeping.
 MAX_RETRY_AFTER = 30.0
 
+# A feed or article page is never tens of megabytes. Cap both the wire body
+# and the decompressed body so a hostile/broken outlet (or a gzip bomb)
+# cannot exhaust memory in the unattended daily run.
+MAX_BODY_BYTES = 16 * 1024 * 1024
+MAX_DECOMPRESSED_BYTES = 32 * 1024 * 1024
+
 
 class FetchError(RuntimeError):
     """A request that could not be completed.
@@ -87,15 +94,19 @@ def _decompress(raw: bytes, encoding: str) -> bytes:
     encoding = (encoding or "").lower()
     try:
         if "gzip" in encoding:
-            return gzip.GzipFile(fileobj=io.BytesIO(raw)).read()
-        if "deflate" in encoding:
+            out = gzip.GzipFile(fileobj=io.BytesIO(raw)).read(MAX_DECOMPRESSED_BYTES + 1)
+        elif "deflate" in encoding:
             try:
-                return zlib.decompress(raw)
+                out = zlib.decompress(raw, bufsize=MAX_DECOMPRESSED_BYTES + 1)
             except zlib.error:
-                return zlib.decompress(raw, -zlib.MAX_WBITS)
+                out = zlib.decompress(raw, -zlib.MAX_WBITS, MAX_DECOMPRESSED_BYTES + 1)
+        else:
+            return raw
     except Exception:
         return raw
-    return raw
+    if len(out) > MAX_DECOMPRESSED_BYTES:
+        raise FetchError(f"decompressed body exceeds {MAX_DECOMPRESSED_BYTES} bytes")
+    return out
 
 
 def fetch(
@@ -120,6 +131,8 @@ def fetch(
     again two seconds later — retrying there only delays the failover that
     actually helps.
     """
+    if not safe_http_url(url):
+        raise FetchError(f"refusing non-http(s) URL: {url!r}", url=str(url))
     hdrs = dict(BASE_HEADERS)
     if headers:
         hdrs.update(headers)
@@ -142,7 +155,11 @@ def fetch(
         )
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
-                raw = resp.read()
+                raw = resp.read(MAX_BODY_BYTES + 1)
+                if len(raw) > MAX_BODY_BYTES:
+                    raise FetchError(
+                        f"{url}: body exceeds {MAX_BODY_BYTES} bytes", url=url
+                    )
                 raw = _decompress(raw, resp.headers.get("Content-Encoding", ""))
                 ctype = resp.headers.get("Content-Type", "")
                 if not data:

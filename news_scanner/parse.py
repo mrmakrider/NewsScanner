@@ -14,7 +14,7 @@ from urllib.parse import urljoin, urlparse
 
 from .http import FetchError, decode, fetch, guess_encoding_from_meta
 from .models import Article
-from .util import extract_links, html_to_text, normalize_text, strip_cdata, truncate
+from .util import extract_links, html_to_text, normalize_text, safe_http_url, strip_cdata, truncate
 
 log = logging.getLogger(__name__)
 
@@ -150,6 +150,7 @@ def parse_feed(
         url = _link_from_entry(node)
         if base_url and url and not url.startswith("http"):
             url = urljoin(base_url, url)
+        url = safe_http_url(url)
         if not title or not url:
             continue
 
@@ -222,6 +223,9 @@ def scrape_html_list(
     for abs_url, text in extract_links(markup, url):
         if len(articles) >= max_items:
             break
+        abs_url = safe_http_url(abs_url)
+        if not abs_url:
+            continue
         parsed = urlparse(abs_url)
         if parsed.netloc and parsed.netloc != base_host:
             continue
