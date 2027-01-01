@@ -9,3 +9,10 @@ venv/
 .env
 *.local.toml
 /scratch/
+
+# Logs
+*.log
+logs/
+
+# NOTE: digests/ and state/ are generated data published via GitHub Pages
+# by design - do not ignore them.
