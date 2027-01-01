@@ -462,3 +462,15 @@ anchored on the base rate and shrunk toward even.
 NewsScanner reads publicly available RSS feeds and web pages and stores only
 headlines, links and short excerpts for personal briefing use. It does not
 republish article bodies. All content belongs to its original publishers.
+
+
+## Optional AI agent (Gemini / NVIDIA NIM)
+
+With `GEMINI_API_KEY` or `NVIDIA_API_KEY` set as a GitHub Actions secret
+(Settings → Secrets and variables → Actions), each edition adds one batched
+AI-agent section for the top major stories: summary, why it matters,
+scenarios with provisional probabilities, and a red-team challenge, in
+plain English and Arabic. Only public headlines are sent. No key, or any
+provider failure, and the edition renders exactly as before. Set
+`NEWSCANNER_AI_AGENT=0` to disable. Keys are read from the environment
+only and are never committed.

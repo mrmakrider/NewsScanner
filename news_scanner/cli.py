@@ -549,6 +549,16 @@ def cmd_run(args: argparse.Namespace) -> int:
         log.warning("strategic outlook failed: %s", exc)
         digest.strategic = {}
 
+    # -- 4a2. optional free AI agent (Gemini/NIM, public headlines) -----
+    try:
+        from . import ai_agent as _ai
+        digest.ai_agent = _ai.analyse(
+            digest.stories,
+            cache_path=None if (args.dry_run or args.no_cache) else REPO_ROOT / "state" / "ai-cache.json")
+    except Exception as exc:  # AI must never sink the edition
+        log.warning("AI agent failed: %s", exc)
+        digest.ai_agent = {}
+
     markdown = render_markdown(digest)
     html = render_html(digest)
     payload = render_json(digest)

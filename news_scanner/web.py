@@ -997,6 +997,9 @@ def render_web(digest: Digest) -> str:
     parts.append(_links_section(links, story_titles))
 
     parts.append(_strategic_html(digest.strategic or {}))
+    if getattr(digest, 'ai_agent', None):
+        from .ai_agent import render_html as _ai_html
+        parts.append(_ai_html(digest.ai_agent))
 
     # -- stories ----------------------------------------------------------
     parts.append('<hr style="border:none;border-top:2px solid var(--rule);margin:30px 0 16px;">')
