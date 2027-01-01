@@ -118,6 +118,13 @@
     .archive-link { display: grid; gap: 6px; }
     .archive-meta { max-width: none; justify-content: space-between; text-align: left; }
   }
+  .archive-tools{display:flex;gap:8px;align-items:center;margin:0 0 14px;flex-wrap:wrap}
+  .archive-tools input{flex:1;min-width:200px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
+  .archive-tools button{font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);cursor:pointer}
+  #archive-status{color:var(--muted);font-size:12px}
+  html[data-theme="dark"]{color-scheme:dark;--ink:#e8f0ea;--muted:#a7b5ad;--line:#2c3a33;--paper:#1b2620;--canvas:#121a16}
+  html[data-theme="dark"] body{background:var(--canvas)}
+  html[data-theme="dark"] .archive-link{background:rgba(255,255,255,.04)}
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
   }
@@ -149,6 +156,11 @@
   <div class="hero-bottom"><span class="hero-cta">Open today's briefing</span><span class="hero-arrow" aria-hidden="true">↗</span></div>
 </a>
     <section class="archive-section" id="archive" aria-labelledby="archive-title">
+      <div class="archive-tools">
+        <input id="archive-q" type="search" placeholder="Search editions by date or stats…  ( / )" aria-label="Search editions">
+        <button type="button" id="theme" aria-label="Toggle dark mode">☾ Dark</button>
+        <span id="archive-status" role="status"></span>
+      </div>
       <div class="section-heading">
         <div><p class="eyebrow">THE BACK CATALOGUE</p><h2 id="archive-title">Previous editions</h2></div>
         <span class="edition-count">92 editions</span>
@@ -254,5 +266,20 @@
     <span>Source: <a href="https://github.com/mrmakrider/NewsScanner">github.com/mrmakrider/NewsScanner</a></span>
   </footer>
 </div>
+<script>
+(function(){var q=document.getElementById('archive-q'),st=document.getElementById('archive-status');
+var rows=[].slice.call(document.querySelectorAll('.archive-list li'));
+function apply(){var v=(q?q.value:'').trim().toLowerCase(),n=0;
+ rows.forEach(function(r){var show=!v||r.textContent.toLowerCase().indexOf(v)>-1;r.hidden=!show;if(show)n++;});
+ if(st)st.textContent=v?n+' of '+rows.length+' editions':'';}
+if(q)q.addEventListener('input',apply);
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}});
+var btn=document.getElementById('theme');
+try{var t=localStorage.getItem('ns-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}
+if(btn)btn.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
+ var t=d?'light':'dark';document.documentElement.setAttribute('data-theme',t);
+ try{localStorage.setItem('ns-theme',JSON.stringify(t));}catch(e){} btn.textContent=d?'☾ Dark':'☀ Light';});
+})();
+</script>
 </body>
 </html>

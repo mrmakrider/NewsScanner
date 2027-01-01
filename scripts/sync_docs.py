@@ -208,6 +208,13 @@ INDEX_TEMPLATE = Template("""<!DOCTYPE html>
     .archive-link { display: grid; gap: 6px; }
     .archive-meta { max-width: none; justify-content: space-between; text-align: left; }
   }
+  .archive-tools{display:flex;gap:8px;align-items:center;margin:0 0 14px;flex-wrap:wrap}
+  .archive-tools input{flex:1;min-width:200px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink)}
+  .archive-tools button{font:inherit;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);cursor:pointer}
+  #archive-status{color:var(--muted);font-size:12px}
+  html[data-theme="dark"]{color-scheme:dark;--ink:#e8f0ea;--muted:#a7b5ad;--line:#2c3a33;--paper:#1b2620;--canvas:#121a16}
+  html[data-theme="dark"] body{background:var(--canvas)}
+  html[data-theme="dark"] .archive-link{background:rgba(255,255,255,.04)}
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
   }
@@ -231,6 +238,11 @@ INDEX_TEMPLATE = Template("""<!DOCTYPE html>
     </section>
     $hero
     <section class="archive-section" id="archive" aria-labelledby="archive-title">
+      <div class="archive-tools">
+        <input id="archive-q" type="search" placeholder="Search editions by date or stats…  ( / )" aria-label="Search editions">
+        <button type="button" id="theme" aria-label="Toggle dark mode">☾ Dark</button>
+        <span id="archive-status" role="status"></span>
+      </div>
       <div class="section-heading">
         <div><p class="eyebrow">THE BACK CATALOGUE</p><h2 id="archive-title">Previous editions</h2></div>
         <span class="edition-count">$edition_count editions</span>
@@ -243,6 +255,21 @@ INDEX_TEMPLATE = Template("""<!DOCTYPE html>
     <span>Source: <a href="https://github.com/$repo">github.com/$repo</a></span>
   </footer>
 </div>
+<script>
+(function(){var q=document.getElementById('archive-q'),st=document.getElementById('archive-status');
+var rows=[].slice.call(document.querySelectorAll('.archive-list li'));
+function apply(){var v=(q?q.value:'').trim().toLowerCase(),n=0;
+ rows.forEach(function(r){var show=!v||r.textContent.toLowerCase().indexOf(v)>-1;r.hidden=!show;if(show)n++;});
+ if(st)st.textContent=v?n+' of '+rows.length+' editions':'';}
+if(q)q.addEventListener('input',apply);
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}});
+var btn=document.getElementById('theme');
+try{var t=localStorage.getItem('ns-theme');if(t)document.documentElement.setAttribute('data-theme',JSON.parse(t));}catch(e){}
+if(btn)btn.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark';
+ var t=d?'light':'dark';document.documentElement.setAttribute('data-theme',t);
+ try{localStorage.setItem('ns-theme',JSON.stringify(t));}catch(e){} btn.textContent=d?'☾ Dark':'☀ Light';});
+})();
+</script>
 </body>
 </html>
 """)
@@ -262,6 +289,36 @@ HERO_TEMPLATE = Template(
 ROW_TEMPLATE = Template(
     """<li><a class="archive-link" href="$href" aria-label="Read the edition from $weekday_en $long_en"><span class="archive-date"><time datetime="$date">$weekday_en · $long_en</time><small lang="ar" dir="rtl">$weekday_ar</small></span><span class="archive-meta">$stats <span class="archive-arrow" aria-hidden="true">↗</span></span></a></li>"""
 )
+
+
+def build_search_index(digests_dir: Path, editions: list[dict]) -> dict:
+    """Structured story index for frontend search across all editions.
+
+    Reads the dated digest JSONs (already the system of record); malformed
+    or missing JSON is skipped, never fatal — the site must still publish.
+    """
+    stories = []
+    for edition in editions[:30]:  # recent month keeps index <1MB
+        path = digests_dir / f"{edition['date']}.json"
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for idx, story in enumerate((data.get("stories") or [])[:40]):
+            articles = story.get("articles") or []
+            if not articles:
+                continue
+            analysis = story.get("analysis") or {}
+            stories.append({
+                "date": edition["date"],
+                "href": f"{edition['href']}#story-S{idx + 1}",
+                "title": articles[0].get("title", ""),
+                "category": story.get("category", ""),
+                "outlets": story.get("sources") or [],
+                "outlet_count": story.get("outlet_count", len(story.get("sources") or [])),
+                "summary": (analysis.get("summary_en") or analysis.get("summary_ar") or "")[:280],
+            })
+    return {"generated_from": "digests/*.json", "count": len(stories), "stories": stories}
 
 
 def render_index(editions: list[dict], repo: str) -> str:
@@ -314,6 +371,12 @@ def sync(digests_dir: Path = DEFAULT_DIGESTS, docs_dir: Path = DEFAULT_DOCS,
     ) + "\n"
     if _write_if_changed(docs_dir / "digests" / "index.json", index_json):
         changed.append("docs/digests/index.json")
+
+    search_json = json.dumps(
+        build_search_index(digests_dir, editions), ensure_ascii=False, indent=1
+    ) + "\n"
+    if _write_if_changed(docs_dir / "search-index.json", search_json):
+        changed.append("docs/search-index.json")
 
     if _write_if_changed(docs_dir / "index.html", render_index(editions, repo)):
         changed.append("docs/index.html")

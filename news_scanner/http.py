@@ -27,6 +27,17 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36 NewsScanner/1.0"
 )
 
+# In-process conditional-request cache: feeds are re-polled within a run
+# (retry crons, source health + fetch), so remember ETag/Last-Modified and
+# serve the previous body on 304 instead of re-downloading megabytes.
+_COND_CACHE: dict[str, tuple[bytes, str, str, str]] = {}
+_COND_CACHE_MAX = 256
+
+
+def clear_http_cache() -> None:
+    _COND_CACHE.clear()
+
+
 BASE_HEADERS = {
     "User-Agent": USER_AGENT,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
@@ -112,6 +123,12 @@ def fetch(
     hdrs = dict(BASE_HEADERS)
     if headers:
         hdrs.update(headers)
+    cached = _COND_CACHE.get(url) if not data else None
+    if cached:
+        if cached[2]:
+            hdrs.setdefault("If-None-Match", cached[2])
+        if cached[3]:
+            hdrs.setdefault("If-Modified-Since", cached[3])
 
     last_err: Exception | None = None
     last_code: int | None = None
@@ -128,8 +145,18 @@ def fetch(
                 raw = resp.read()
                 raw = _decompress(raw, resp.headers.get("Content-Encoding", ""))
                 ctype = resp.headers.get("Content-Type", "")
+                if not data:
+                    if len(_COND_CACHE) >= _COND_CACHE_MAX:
+                        _COND_CACHE.pop(next(iter(_COND_CACHE)), None)
+                    _COND_CACHE[url] = (
+                        raw, ctype,
+                        resp.headers.get("ETag", "") or "",
+                        resp.headers.get("Last-Modified", "") or "",
+                    )
                 return raw, ctype
         except urllib.error.HTTPError as exc:
+            if exc.code == 304 and cached:
+                return cached[0], cached[1]
             last_err = exc
             last_code = exc.code
             last_retry_after = parse_retry_after(
