@@ -1,0 +1,519 @@
+{
+ "predictions": [
+  {
+   "id": "01cbedf13dd5c13c",
+   "made_on": "2027-01-01",
+   "subject": "Municipality",
+   "kind": "entity_coverage",
+   "statement": "Municipality appears in >= 5 stories over the next 7 days",
+   "probability": 0.62,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-08",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Municipality will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Municipality (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.605,
+    "velocity_probability": 0.636,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.43,
+    "ratio": 1.84,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "0d694791818106ec",
+   "made_on": "2027-01-01",
+   "subject": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+   "probability": 0.516,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "1aaca6a8f7c17040",
+   "made_on": "2027-01-01",
+   "subject": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "probability": 0.276,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "1c154d68eb92dd11",
+   "made_on": "2027-01-01",
+   "subject": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "probability": 0.208,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "2062b46e9fbfc91c",
+   "made_on": "2027-01-01",
+   "subject": "PLAY BIG",
+   "kind": "entity_coverage",
+   "statement": "PLAY BIG appears in >= 3 stories over the next 7 days",
+   "probability": 0.627,
+   "threshold_stories": 3,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-08",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "PLAY BIG will keep being reported (at least 3 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن PLAY BIG (على الأقل 3 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.605,
+    "velocity_probability": 0.65,
+    "recent_rate": 0.67,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
+   }
+  },
+  {
+   "id": "206f0bc1ca7821ef",
+   "made_on": "2027-01-01",
+   "subject": "Prosecution",
+   "kind": "entity_coverage",
+   "statement": "Prosecution appears in >= 5 stories over the next 7 days",
+   "probability": 0.627,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-08",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Prosecution will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Prosecution (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.605,
+    "velocity_probability": 0.65,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
+   }
+  },
+  {
+   "id": "2346634e82304534",
+   "made_on": "2027-01-01",
+   "subject": "الأمير: عام خير على كل الدول والشعوب",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: الأمير: عام خير على كل الدول والشعوب",
+   "probability": 0.276,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "27d5376fea67493a",
+   "made_on": "2027-01-01",
+   "subject": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+   "probability": 0.208,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "39b2691472b36ba0",
+   "made_on": "2027-01-01",
+   "subject": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+   "probability": 0.276,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "3e07f6aa0950997e",
+   "made_on": "2027-01-01",
+   "subject": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+   "probability": 0.516,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "465f7cfe9eac32e0",
+   "made_on": "2027-01-01",
+   "subject": "New Year",
+   "kind": "entity_coverage",
+   "statement": "New Year appears in >= 5 stories over the next 7 days",
+   "probability": 0.662,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-08",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "New Year will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن New Year (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.605,
+    "velocity_probability": 0.719,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.07,
+    "ratio": 3.89,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "4b6a7a7fef970b4a",
+   "made_on": "2027-01-01",
+   "subject": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+   "probability": 0.276,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "574295be4afabddc",
+   "made_on": "2027-01-01",
+   "subject": "الأمير: عام خير على كل الدول والشعوب",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: الأمير: عام خير على كل الدول والشعوب",
+   "probability": 0.208,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "89bec0f7709c1e00",
+   "made_on": "2027-01-01",
+   "subject": "الأمير: عام خير على كل الدول والشعوب",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: الأمير: عام خير على كل الدول والشعوب",
+   "probability": 0.516,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "916423c4914a77a8",
+   "made_on": "2027-01-01",
+   "subject": "«التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول",
+   "probability": 0.208,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "9361000d17eb09b4",
+   "made_on": "2027-01-01",
+   "subject": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+   "probability": 0.208,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "ab438c1252d7c69e",
+   "made_on": "2027-01-01",
+   "subject": "جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية",
+   "probability": 0.516,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "b3a18d9395a60a46",
+   "made_on": "2027-01-01",
+   "subject": "United States",
+   "kind": "entity_coverage",
+   "statement": "United States appears in >= 26 stories over the next 7 days",
+   "probability": 0.631,
+   "threshold_stories": 26,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-08",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "United States will keep being reported (at least 26 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن United States (على الأقل 26 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.68,
+    "velocity_probability": 0.581,
+    "recent_rate": 6.0,
+    "baseline_rate": 4.21,
+    "ratio": 1.4,
+    "direction": "stable"
+   }
+  },
+  {
+   "id": "b4f35aa10523c340",
+   "made_on": "2027-01-01",
+   "subject": "المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ",
+   "probability": 0.276,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "b50e52e44c6b410e",
+   "made_on": "2027-01-01",
+   "subject": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "probability": 0.516,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-15",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.3,
+     "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  }
+ ]
+}

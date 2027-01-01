@@ -51,6 +51,105 @@ This deterministic fallback cannot determine whether today's coverage continues,
 
 ---
 
+## 🎯 Strategic outlook (provisional)
+
+> Provisional strategic outlook from coverage signals only. Probabilities are uncalibrated priors, not measured accuracy; they earn trust only as the prediction log resolves and scores them.
+
+**In short:** Being reported more than usual: Cuba, New Year, Jahra. Strongest early signal: New Year: 1.0/edition recent vs 0.07/edition baseline (x3.89, 2 stories today). Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change. All outlooks are provisional and will be scored.
+
+يُنشر أكثر من المعتاد عن: Cuba، New Year، Jahra. كل التوقعات أولية وستُقيَّم لاحقاً مقابل ما يحدث فعلاً في التغطية.
+
+**Trend velocity** (recent vs baseline, stories/edition)
+
+- ▲ Cuba: being reported more than usual — 1.67 vs 0.21 (x4.13), 0 today
+- ▲ New Year: being reported more than usual — 1.0 vs 0.07 (x3.89), 2 today
+- ▲ Jahra: being reported more than usual — 1.33 vs 0.36 (x2.61), 1 today
+- ▲ United Nations: being reported more than usual — 1.0 vs 0.21 (x2.69), 1 today
+- ▲ Chinese: being reported more than usual — 0.67 vs 0.07 (x2.85), 1 today
+- ▲ Trump: being reported more than usual — 1.33 vs 0.5 (x2.11), 1 today
+- ▲ Ukraine: being reported more than usual — 1.33 vs 0.5 (x2.11), 0 today
+- ▲ Airport: being reported more than usual — 0.67 vs 0.14 (x2.33), 1 today
+
+**Leading-indicator signals**
+
+- [velocity_spike] New Year: 1.0/edition recent vs 0.07/edition baseline (x3.89, 2 stories today) — Coverage is accelerating; follow-up developments are more likely to be reported in coming editions.
+
+**Scenarios for major stories** (provisional probabilities)
+
+- Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.
+- السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته — base 🟡 about even (52%) · احتمال متقارب · upside 🔴 unlikely (21%) · غير مرجح · downside 🔴 unlikely (28%) · غير مرجح (14d horizon; second-order: public services, regulation, public trust)
+  - base: trigger — Ministry of Justice keeps appearing at a similar rate with no decisive development
+  - upside: trigger — an official decision/milestone on Ministry of Justice is reported by 3+ outlets
+  - downside: trigger — contradictory reporting, criticism or silence on Ministry of Justice for 3+ editions
+- Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.
+- المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ — base 🟡 about even (52%) · احتمال متقارب · upside 🔴 unlikely (21%) · غير مرجح · downside 🔴 unlikely (28%) · غير مرجح (14d horizon; second-order: public services, regulation, public trust)
+  - base: trigger — Mubarak Al-Kabeer Port keeps appearing at a similar rate with no decisive development
+  - upside: trigger — an official decision/milestone on Mubarak Al-Kabeer Port is reported by 3+ outlets
+  - downside: trigger — contradictory reporting, criticism or silence on Mubarak Al-Kabeer Port for 3+ editions
+- Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.
+- جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية — base 🟡 about even (52%) · احتمال متقارب · upside 🔴 unlikely (21%) · غير مرجح · downside 🔴 unlikely (28%) · غير مرجح (14d horizon; second-order: public debate, media agenda, policy attention)
+  - base: trigger — Kuwait University keeps appearing at a similar rate with no decisive development
+  - upside: trigger — an official decision/milestone on Kuwait University is reported by 3+ outlets
+  - downside: trigger — contradictory reporting, criticism or silence on Kuwait University for 3+ editions
+- Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.
+- «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول — base 🟡 about even (52%) · احتمال متقارب · upside 🔴 unlikely (21%) · غير مرجح · downside 🔴 unlikely (28%) · غير مرجح (14d horizon; second-order: public debate, media agenda, policy attention)
+  - base: trigger — Ministry of Education keeps appearing at a similar rate with no decisive development
+  - upside: trigger — an official decision/milestone on Ministry of Education is reported by 3+ outlets
+  - downside: trigger — contradictory reporting, criticism or silence on Ministry of Education for 3+ editions
+- Most likely (🟡 about even, 52%): the base path — Follow-through reporting continues at a similar pace; the story develops incrementally without a step-change.
+- الأمير: عام خير على كل الدول والشعوب — base 🟡 about even (52%) · احتمال متقارب · upside 🔴 unlikely (21%) · غير مرجح · downside 🔴 unlikely (28%) · غير مرجح (14d horizon; second-order: public services, regulation, public trust)
+  - base: trigger — Amir keeps appearing at a similar rate with no decisive development
+  - upside: trigger — an official decision/milestone on Amir is reported by 3+ outlets
+  - downside: trigger — contradictory reporting, criticism or silence on Amir for 3+ editions
+
+**Watchlist**
+
+- New Year: rising (recent 1.0/edition vs baseline 0.07/edition); trigger: >= 3 stories in one edition, or 3+ outlets on one New Year story (check by 2027-01-08)
+- Prosecution: new (recent 1.0/edition vs baseline 0.0/edition); trigger: >= 3 stories in one edition, or 3+ outlets on one Prosecution story (check by 2027-01-08)
+- Municipality: rising (recent 1.0/edition vs baseline 0.43/edition); trigger: >= 3 stories in one edition, or 3+ outlets on one Municipality story (check by 2027-01-08)
+- PLAY BIG: new (recent 0.67/edition vs baseline 0.0/edition); trigger: >= 3 stories in one edition, or 3+ outlets on one PLAY BIG story (check by 2027-01-08)
+
+**Predictions logged today** (scored after their horizon)
+
+- [coverage] New Year will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events. — 🟢 likely (66%) · مرجح
+- [coverage] Prosecution will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events. — 🟢 likely (63%) · مرجح
+- [coverage] United States will keep being reported (at least 26 stories in 7 days). This is about news coverage, not a promise about events. — 🟢 likely (63%) · مرجح
+- [coverage] Municipality will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events. — 🟢 likely (62%) · مرجح
+- [coverage] PLAY BIG will keep being reported (at least 3 stories in 7 days). This is about news coverage, not a promise about events. — 🟢 likely (63%) · مرجح
+- [coverage_proxy] Scenario 'base' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته — 🟡 about even (52%) · احتمال متقارب
+- [coverage_proxy] Scenario 'upside' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته — 🔴 unlikely (21%) · غير مرجح
+- [coverage_proxy] Scenario 'downside' for: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته — 🔴 unlikely (28%) · غير مرجح
+- [coverage_proxy] Scenario 'base' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ — 🟡 about even (52%) · احتمال متقارب
+- [coverage_proxy] Scenario 'upside' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ — 🔴 unlikely (21%) · غير مرجح
+- [coverage_proxy] Scenario 'downside' for: المشعان تتفقد مشروع ميناء مبارك الكبير وتطلع على مستجدات التنفيذ — 🔴 unlikely (28%) · غير مرجح
+- [coverage_proxy] Scenario 'base' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية — 🟡 about even (52%) · احتمال متقارب
+- [coverage_proxy] Scenario 'upside' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية — 🔴 unlikely (21%) · غير مرجح
+- [coverage_proxy] Scenario 'downside' for: جامعة الكويت: 10 يناير بدء التسجيل الإلكتروني لاختبارات القدرات.. الفرصة الثانية — 🔴 unlikely (28%) · غير مرجح
+- [coverage_proxy] Scenario 'base' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول — 🟡 about even (52%) · احتمال متقارب
+- [coverage_proxy] Scenario 'upside' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول — 🔴 unlikely (21%) · غير مرجح
+- [coverage_proxy] Scenario 'downside' for: «التربية» تشكّل لجنة تحقيق في خلل إصدار نتائج الفصل الأول — 🔴 unlikely (28%) · غير مرجح
+- [coverage_proxy] Scenario 'base' for: الأمير: عام خير على كل الدول والشعوب — 🟡 about even (52%) · احتمال متقارب
+- [coverage_proxy] Scenario 'upside' for: الأمير: عام خير على كل الدول والشعوب — 🔴 unlikely (21%) · غير مرجح
+- [coverage_proxy] Scenario 'downside' for: الأمير: عام خير على كل الدول والشعوب — 🔴 unlikely (28%) · غير مرجح
+
+**What would make this outlook wrong**
+
+- 89% of today's stories are single-source; early framing there may not survive corroboration.
+- Only 23% of stories carry a recognised entity; subjects outside the vocabulary are invisible to velocity and predictions.
+- Coverage predictions measure reporting, not events: a subject can matter greatly while coverage fades, and vice versa.
+- Framing signals are word counts, not verified sentiment or intent.
+
+**Words we use**
+
+- **coverage prediction**: A prediction about future news coverage (how much outlets will report a subject), not a guarantee about real-world events.
+- **base rate**: How often this happened in the past. We start from that history before adjusting for today.
+- **corroboration**: How many independent outlets report the same story. More outlets usually means the facts are firmer.
+- **trend velocity**: Whether a subject is being reported more or less than usual.
+- **scenario**: One possible way a story could develop. We show three: steady, better, and worse.
+- **trigger**: A clear sign to watch for that tells us which scenario is happening.
+- **watchlist**: Subjects we are keeping an eye on, with the exact sign that would make them important.
+- **Brier score**: Our report card for predictions: 0 is perfect, 0.25 is like guessing. Lower is better.
+
 ## 📰 The stories
 
 The 28 most widely carried stories this window, each with its sources. Full analysis where a model was available.
