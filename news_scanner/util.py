@@ -12,10 +12,36 @@ import re
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
+from urllib.parse import urlparse
 from typing import Iterable
 from zoneinfo import ZoneInfo
 
 KUWAIT_TZ = ZoneInfo("Asia/Kuwait")
+
+
+def safe_http_url(url: str) -> str:
+    """Return ``url`` only if it is a plain http(s) link, else ``""``.
+
+    Article URLs come from third-party feeds and are rendered into hrefs
+    (web + email) and Markdown. HTML-escaping does not neutralise a
+    ``javascript:``/``data:`` scheme, and browsers strip ASCII whitespace
+    and control characters inside schemes, so ``java\tscript:`` must be
+    rejected too. Embedded credentials (``https://bank.example@evil/``)
+    are refused: a news link never needs them and they only serve phishing.
+    """
+    cleaned = "".join(ch for ch in str(url or "").strip() if ord(ch) > 0x20 and ord(ch) != 0x7F)
+    if not cleaned:
+        return ""
+    try:
+        parsed = urlparse(cleaned)
+        _ = parsed.port  # raises on a malformed port
+    except ValueError:
+        return ""
+    if parsed.scheme.lower() not in ("http", "https") or not parsed.hostname:
+        return ""
+    if parsed.username or parsed.password:
+        return ""
+    return cleaned
 
 # --------------------------------------------------------------------------
 # Arabic normalisation

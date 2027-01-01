@@ -9,7 +9,7 @@ from typing import Any
 
 from .dedupe import CATEGORY_ORDER, categorize
 from .models import Article, Digest, Story
-from .util import humanize_age, normalize_text, truncate
+from .util import humanize_age, normalize_text, safe_http_url, truncate
 
 WEEKDAYS = [
     "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday",
@@ -29,6 +29,17 @@ _AR_MONTHS = [
 # --------------------------------------------------------------------------
 # Helpers
 # --------------------------------------------------------------------------
+
+
+def _md_link(label: str, url: str) -> str:
+    """Markdown link, or plain label when the feed URL is not http(s).
+
+    The URL is angle-bracketed so parentheses/spaces in a real article URL
+    cannot break out of the link destination.
+    """
+    safe = safe_http_url(url).replace("<", "%3C").replace(">", "%3E")
+    label = _md_escape(label)
+    return f"[{label}](<{safe}>)" if safe else label
 
 
 def _md_escape(text: str) -> str:
@@ -99,7 +110,7 @@ def _refs_lines(story: Story) -> list[str]:
         when = art.published.strftime("%H:%M") if art.published else "--:--"
         lines.append(
             f"- **{_md_escape(art.source_name)}** ({art.lang}) — "
-            f"[{_md_escape(art.title)}]({art.url}) · {when}"
+            f"{_md_link(art.title, art.url)} · {when}"
         )
     return lines
 
@@ -385,7 +396,7 @@ def render_markdown(digest: Digest) -> str:
             more = f" *(+{len(others)}: {', '.join(_md_escape(o) for o in others[:3])})*" if others else ""
             out.append(
                 f"{idx}. {_md_escape(primary.title)} — "
-                f"[{_md_escape(primary.source_name)}]({primary.url}) "
+                f"{_md_link(primary.source_name, primary.url)} "
                 f"`{categorize(story)}`{more}"
             )
         out.append("")
@@ -407,7 +418,7 @@ def render_markdown(digest: Digest) -> str:
         for art in articles:
             when = art.published.strftime("%H:%M") if art.published else "--:--"
             section = f" `{art.section}`" if art.section else ""
-            out.append(f"- {when}{section} [{_md_escape(art.title)}]({art.url})")
+            out.append(f"- {when}{section} {_md_link(art.title, art.url)}")
         out.append("")
 
     # -- footer -----------------------------------------------------------
@@ -752,13 +763,20 @@ def render_html(digest: Digest) -> str:
                 f"<b>Watch next.</b> {_h(nxt)}</div>"
             )
 
-        refs = "".join(
-            f'<li style="margin-bottom:4px;">'
-            f'<a href="{_h(a.url)}" style="color:#0b6b4f;text-decoration:none;">{_h(a.title)}</a>'
-            f' <span style="color:#8a8d91;font-size:11px;">— {_h(a.source_name)}'
-            f'{", " + a.published.strftime("%H:%M") if a.published else ""}</span></li>'
-            for a in sorted(story.articles, key=lambda a: a.tier)
-        )
+        def _ref(a):
+            safe = safe_http_url(a.url)
+            title = (
+                f'<a href="{_h(safe)}" rel="noopener noreferrer" '
+                f'style="color:#0b6b4f;text-decoration:none;">{_h(a.title)}</a>'
+                if safe else _h(a.title)
+            )
+            return (
+                f'<li style="margin-bottom:4px;">{title}'
+                f' <span style="color:#8a8d91;font-size:11px;">— {_h(a.source_name)}'
+                f'{", " + a.published.strftime("%H:%M") if a.published else ""}</span></li>'
+            )
+
+        refs = "".join(_ref(a) for a in sorted(story.articles, key=lambda a: a.tier))
         parts.append(
             '<details style="font-size:12px;color:#65676b;margin-top:6px;">'
             f"<summary style=\"cursor:pointer;\">References ({len(story.articles)})</summary>"

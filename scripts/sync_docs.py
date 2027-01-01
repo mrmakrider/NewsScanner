@@ -41,7 +41,9 @@ DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\.html$")
 # 00:52 Kuwait") sits in a known meta div of every rendered digest. If a
 # future digest format changes, extract_stats() returns "" and cards simply
 # lose their stats line — nothing breaks.
-STATS_RE = re.compile(r'font-size:12px;margin-top:6px;">([^<]+)</div>')
+STATS_RE = re.compile(
+    r'(?:font-size:12px;margin-top:6px;"|class="stats")>([^<]+)</div>'
+)
 TAG_RE = re.compile(r"<[^>]+>")
 
 AR_WEEKDAY = {

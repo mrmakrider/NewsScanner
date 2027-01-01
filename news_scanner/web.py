@@ -33,7 +33,7 @@ from .render import (
     _has_arabic,
     _renderable_links,
 )
-from .util import humanize_age, normalize_text
+from .util import humanize_age, normalize_text, safe_http_url
 
 # Ink and accent, shared with the email so the two read as one publication.
 INK = "#1c1e21"
@@ -106,9 +106,13 @@ def _refs_html(story: Story) -> str:
     rows = []
     for art in sorted(story.articles, key=lambda a: (a.tier, a.source_name, a.title)):
         when = art.published.strftime("%H:%M") if art.published else "--:--"
+        safe = safe_http_url(art.url)
+        title = (
+            f'<a href="{_h(safe)}" rel="noopener noreferrer" target="_blank">'
+            f"{_h(art.title)}</a>" if safe else _h(art.title)
+        )
         rows.append(
-            f'<li><a href="{_h(art.url)}" rel="noopener" target="_blank">'
-            f"{_h(art.title)}</a>"
+            f"<li>{title}"
             f'<span class="ref-meta">{_h(art.source_name)} · {when}</span></li>'
         )
     if not rows:
@@ -161,7 +165,8 @@ def _card_html(
     summary = _bilingual(analysis.get("summary_en", ""), analysis.get("summary_ar", ""))
     why = _bilingual(analysis.get("why_it_matters_en", ""), analysis.get("why_it_matters_ar", ""))
     btl = _bilingual(
-        "", ""
+        analysis.get("between_the_lines_en", ""),
+        analysis.get("between_the_lines_ar", ""),
     )
     watch = _bilingual(analysis.get("watch_next_en", ""), analysis.get("watch_next_ar", ""))
 
@@ -383,6 +388,33 @@ def _themes_html(themes: list[Any]) -> str:
     return _section("Themes", f'<ul class="themes">{"".join(items)}</ul>')
 
 
+def _coverage_html(digest: Digest, listed: list[Story]) -> str:
+    """Coverage boundaries, stated on the page (research-synthesis practice).
+
+    A reader cannot judge a brief without knowing what was searched, over
+    what window, and how much of it rests on a single outlet. All figures
+    are computed from the digest itself, never asserted.
+    """
+    stories = digest.stories
+    if not stories:
+        return ""
+    single = sum(1 for s in stories if s.outlet_count <= 1)
+    single_pct = round(100 * single / len(stories))
+    outlets = digest.stats.get("outlets_reporting", 0)
+    body = (
+        f"<p>Built from <b>{digest.stats.get('total_articles', 0)} articles</b> "
+        f"from <b>{outlets} outlet{'s' if outlets != 1 else ''}</b> over the last "
+        f"<b>{digest.window_hours} hours</b>, clustered into <b>{len(stories)} stories</b>; "
+        f"the {len(listed)} most widely carried are listed in full below.</p>"
+        f"<p><b>{single} of {len(stories)} stories ({single_pct}%) rest on a single outlet</b> "
+        "and are labelled as such by their corroboration score — treat those as "
+        "unconfirmed until another outlet carries them. Strategic outlooks are "
+        "provisional predictions about coverage, scored against later editions, "
+        "not established facts.</p>"
+    )
+    return _section("How to read this brief — coverage & limits", body)
+
+
 def _glance_html(digest: Digest, listed: list[Story]) -> str:
     """At-a-glance tiles: the day's shape before any prose.
 
@@ -418,19 +450,23 @@ def _glance_html(digest: Digest, listed: list[Story]) -> str:
     )
 
     bars = []
+    total_articles = sum(busiest.values())
     for name in sorted(busiest, key=lambda n: (-busiest[n], n))[:8]:
         count = busiest[name]
         pct = round(100 * count / top) if top else 0
+        share = round(100 * count / total_articles) if total_articles else 0
         bars.append(
             f'<li><span class="bar-label">{_h(name)}</span>'
-            f'<span class="bar"><span class="bar-fill" style="width:{pct}%"></span></span>'
-            f'<span class="bar-n">{count}</span></li>'
+            f'<span class="bar" role="img" aria-label="{_h(name)}: {count} articles, '
+            f'{share}% of all articles">'
+            f'<span class="bar-fill" style="width:{pct}%"></span></span>'
+            f'<span class="bar-n">{count} · {share}%</span></li>'
         )
 
     # Every tile here is a button, so a reader can go straight from "how many"
     # to "which ones" without scrolling back to the control at the top.
     cat_tiles = "".join(
-        f'<button type="button" class="cat-tile" data-filter="{_h(_slug(name))}">'
+        f'<button type="button" class="cat-tile" data-filter="{_h(_slug(name))}" aria-pressed="false">'
         f'<span class="tile-n">{categories.get(name, 0)}</span>'
         f'<span class="tile-l">{_h(name)}</span></button>'
         for name in CATEGORY_ORDER
@@ -470,6 +506,14 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 a { color: var(--accent); }
+.visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.skip-link { position:absolute; left:12px; top:-48px; z-index:60; background:var(--card); color:var(--accent); padding:8px 14px; border:1px solid var(--accent); border-radius:8px; }
+.skip-link:focus { top:12px; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  * { transition:none !important; animation:none !important; }
+}
 .wrap { max-width: 780px; margin: 0 auto; padding: 0 18px 80px; }
 
 /* masthead */
@@ -822,12 +866,19 @@ def render_web(digest: Digest) -> str:
         f'<html lang="en" dir="ltr">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
         '<meta name="color-scheme" content="light dark">\n'
+        '<meta name="referrer" content="no-referrer">\n'
+        # Inline script/style are the page's own; everything else is denied,
+        # so injected markup could not load or exfiltrate to a third party.
+        '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; '
+        "script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; "
+        'base-uri \'none\'; form-action \'none\'">\n'
         f"<title>{_h(title)}</title>\n"
         f"<style>{_CSS}</style>\n</head>\n<body>\n"
         # The measure wrapper: without it every block sits flush against the
         # viewport edge on a phone, because the masthead and controls carry
         # their own padding but the body content does not.
-        '<div id="progress"></div><div class="wrap">'
+        '<a class="skip-link" href="#stories">Skip to stories</a>'
+        '<div id="progress" aria-hidden="true"></div><div class="wrap"><main>'
     )
 
     # -- masthead ---------------------------------------------------------
@@ -865,7 +916,7 @@ def render_web(digest: Digest) -> str:
     parts.append(
         '<div class="controls"><div class="controls-in">'
         '<div class="search-row">'
-        '<label class="visually-hidden" for="q" hidden>Search stories</label>'
+        '<label class="visually-hidden" for="q">Search stories</label>'
         '<input class="search" id="q" type="search" autocomplete="off" '
         'placeholder="Search headlines, outlets, summaries  (press /)">'
         '<button type="button" class="chip" id="clear" hidden>Clear</button>'
@@ -899,6 +950,7 @@ def render_web(digest: Digest) -> str:
             )
         )
 
+    parts.append(_coverage_html(digest, shown_stories))
     parts.append(_glance_html(digest, shown_stories))
     parts.append(_themes_html(synth.get("top_themes") or []))
 
@@ -913,7 +965,7 @@ def render_web(digest: Digest) -> str:
     # -- stories ----------------------------------------------------------
     parts.append('<hr style="border:none;border-top:2px solid var(--rule);margin:30px 0 16px;">')
     parts.append(
-        '<div class="stories-head"><h2 class="section-title" style="margin:0;">The stories</h2>'
+        '<div class="stories-head" id="stories"><h2 class="section-title" style="margin:0;">The stories</h2>'
         '<button type="button" class="chip" id="expand-refs" aria-pressed="false">'
         "Expand references</button></div>"
     )
@@ -942,7 +994,7 @@ def render_web(digest: Digest) -> str:
         '<footer class="site">Compiled automatically by NewsScanner from public RSS feeds. '
         "Headlines and links belong to the original publishers. Anything framed as "
         "inference is machine-generated and should be verified before being acted on."
-        "</footer></div>"
+        "</footer></main></div>"
         '<button type="button" class="to-top" id="to-top">↑ Top</button>'
         '<dialog id="help"><h3>Keyboard shortcuts</h3><p><kbd>/</kbd> search · <kbd>j</kbd>/<kbd>k</kbd> next/previous story · '
         '<kbd>t</kbd> dark/light · <kbd>Esc</kbd> clear search</p>'

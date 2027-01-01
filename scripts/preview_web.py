@@ -45,6 +45,10 @@ def load_digest(path: Path) -> Digest:
                 key=item.get("key", ""),
                 score=float(item.get("score") or 0.0),
                 articles=[Article.from_dict(a) for a in item.get("articles") or []],
+                score_components=item.get("score_components") or {},
+                corroboration=item.get("corroboration") or {},
+                entities=item.get("entities") or [],
+                framing=item.get("framing") or {},
             )
         )
         analyses.append(item.get("analysis") or {})
@@ -62,6 +66,7 @@ def load_digest(path: Path) -> Digest:
         stories=stories,
         analyses=analyses,
         synthesis=raw.get("synthesis") or {},
+        strategic=raw.get("strategic") or {},
         source_health=raw.get("source_health") or [],
         stats=raw.get("stats") or {},
         llm_provider=raw.get("provider", "none"),
