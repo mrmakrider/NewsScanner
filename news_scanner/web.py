@@ -24,6 +24,7 @@ import re
 from typing import Any
 
 from .dedupe import CATEGORY_ORDER, categorize
+from .insights import corroboration as _corroboration
 from .models import Digest, Story
 from .render import (
     _LINK_STYLES,
@@ -140,6 +141,7 @@ def _card_html(
             str(analysis.get("summary_ar", "")),
             " ".join(story.sources),
             category,
+            " ".join(str(e.get("name", "")) for e in story.entities),
         ]
     ).lower()
 
@@ -176,6 +178,14 @@ def _card_html(
 
     meta = [f"{category} · carried by {story.outlet_count} outlet"
             f"{'s' if story.outlet_count != 1 else ''}: {', '.join(story.sources)}"]
+    corr = story.corroboration or _corroboration(story)
+    if corr.get("label"):
+        meta.append(
+            f"corroboration: {corr['label']} ({corr.get('score', 0):.2f})"
+        )
+    if story.entities:
+        meta.append("entities: " + ", ".join(
+            str(e.get("name", "")) for e in story.entities[:4]))
     if story.latest:
         meta.append(humanize_age(story.latest))
     parts.append(f'<p class="story-meta">{_h(" · ".join(meta))}</p>')
