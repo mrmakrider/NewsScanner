@@ -72,6 +72,13 @@ class Story:
     articles: list[Article] = field(default_factory=list)
     key: str = ""
     score: float = 0.0
+    # Explainability, filled by dedupe.rank_stories / insights.enrich_stories.
+    # Empty dicts/lists mean "not computed" (e.g. a story rebuilt from an
+    # old digest), never a claim that the value is zero.
+    score_components: dict[str, Any] = field(default_factory=dict)
+    corroboration: dict[str, Any] = field(default_factory=dict)
+    entities: list[dict[str, Any]] = field(default_factory=list)
+    framing: dict[str, Any] = field(default_factory=dict)
 
     def add(self, article: Article) -> None:
         # Guard against duplicates: cluster merging can legitimately offer the
@@ -140,13 +147,23 @@ class Story:
         return best
 
     def to_dict(self) -> dict[str, Any]:
-        return {
+        data: dict[str, Any] = {
             "key": self.key,
             "score": round(self.score, 3),
             "sources": self.sources,
             "outlet_count": self.outlet_count,
             "articles": [a.to_dict() for a in self.articles],
         }
+        # Additive only: old readers ignore these, old digests lack them.
+        if self.score_components:
+            data["score_components"] = self.score_components
+        if self.corroboration:
+            data["corroboration"] = self.corroboration
+        if self.entities:
+            data["entities"] = self.entities
+        if self.framing:
+            data["framing"] = self.framing
+        return data
 
 
 @dataclass

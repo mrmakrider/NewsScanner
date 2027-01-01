@@ -20,6 +20,11 @@ from pathlib import Path
 from typing import Any
 
 from .http import FetchError, fetch_json
+from .insights import corroboration as _corroboration
+from .insights import edition_topics as _edition_topics
+from .insights import extract_entities as _extract_entities
+from .insights import extractive_summary as _ranked_summary
+from .insights import framing_signals as _framing_signals
 from .models import Story
 from .resilience import (
     CircuitBreaker,
@@ -1747,13 +1752,14 @@ def _validate_links(payload: dict, story_count: int) -> dict:
 # --------------------------------------------------------------------------
 
 
-def _first_sentences(text: str, count: int = 3, limit: int = 420) -> str:
-    text = re.sub(r"\s+", " ", (text or "").strip())
-    if not text:
+def _first_sentences(text: str, count: int = 3, limit: int = 420,
+                     title: str = "") -> str:
+    """Extractive summary: sentences ranked by position, title overlap,
+    entities and figures (insights.rank_sentences), not merely the first
+    ones — boilerplate openers no longer crowd out the substance."""
+    if not (text or "").strip():
         return ""
-    parts = re.split(r"(?<=[.!?؟])\s+", text)
-    out = " ".join(parts[:count])
-    return truncate(out or text, limit)
+    return _ranked_summary(text, title=title, count=count, limit=limit)
 
 
 def _coverage_evidence(story: Story) -> tuple[str, str]:
@@ -2012,7 +2018,7 @@ def extractive_analysis(story: Story, language: str) -> dict[str, Any]:
         primary,
     )
     text = best_copy.body or best_copy.summary or ""
-    summary = _first_sentences(text)
+    summary = _first_sentences(text, title=primary.title)
     summary = summary or primary.title
     evidence_en, evidence_ar = _coverage_evidence(story)
     category = _category_of(story)
@@ -2022,12 +2028,21 @@ def extractive_analysis(story: Story, language: str) -> dict[str, Any]:
         f"{', '.join(story.sources)}, but does not infer causes, motives, or subtext."
     )
 
+    entity_details = story.entities or _extract_entities(
+        "\n".join(a.title + " " + (a.summary or "") for a in story.articles))
     item: dict[str, Any] = {
         "headline_en": primary.title if primary.lang == "en" else "",
         "headline_ar": primary.title if primary.lang == "ar" else "",
         "confidence": "low",
         "confidence_reason": "Evidence-only fallback; no model evaluated interpretation.",
-        "entities": [],
+        # Names stay plain strings: build_entity_graph and memory expect
+        # that shape. The scored detail rides alongside.
+        "entities": [e["name"] for e in entity_details],
+        "entity_details": entity_details,
+        "corroboration": story.corroboration or _corroboration(story),
+        "framing": story.framing or _framing_signals(
+            " ".join(a.title for a in story.articles)),
+        "score_components": story.score_components,
         "tags": list(dict.fromkeys([category, *story.sections]))[:5],
         "coverage_evidence_en": evidence_en,
         "coverage_evidence_ar": evidence_ar,
@@ -2298,9 +2313,16 @@ def extractive_synthesis(
     else:
         watchlist_ar = ""
 
+    corr_labels: dict[str, int] = {}
+    for story in stories:
+        label = (story.corroboration or _corroboration(story)).get("label", "")
+        if label:
+            corr_labels[label] = corr_labels.get(label, 0) + 1
     payload: dict[str, Any] = {
         "story_of_the_day": f"S{top_index + 1}" if top else "",
         "top_themes": top_themes,
+        "edition_topics": _edition_topics(stories),
+        "corroboration_counts": corr_labels,
         "links": [],
         "_source": "extractive",
     }

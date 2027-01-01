@@ -317,6 +317,15 @@ def build_search_index(digests_dir: Path, editions: list[dict]) -> dict:
                 "outlets": story.get("sources") or [],
                 "outlet_count": story.get("outlet_count", len(story.get("sources") or [])),
                 "summary": (analysis.get("summary_en") or analysis.get("summary_ar") or "")[:280],
+                # Additive insight fields; absent in older digests.
+                **({"score": story["score"]} if "score" in story else {}),
+                **({"score_components": story["score_components"]}
+                   if story.get("score_components") else {}),
+                **({"corroboration": story["corroboration"]}
+                   if story.get("corroboration") else {}),
+                **({"entities": [e.get("name", "") if isinstance(e, dict) else str(e)
+                                  for e in story["entities"]]}
+                   if story.get("entities") else {}),
             })
     return {"generated_from": "digests/*.json", "count": len(stories), "stories": stories}
 

@@ -232,7 +232,10 @@ agree on at least two *distinctive* tokens, which is what stops
 "oil prices rise" from swallowing "gold prices rise". A second pass pairs up
 clusters that only overlap through that entity vocabulary, restricted to
 clusters that share no language — so it can never loosen same-language
-precision.
+precision. Headlines that disagree on a typed figure (money, percent, date)
+or name different places are vetoed from merging, however similar the
+wording — "KD 2 million tender in Jahra" is not "KD 9 million tender in
+Farwaniya".
 
 **3. Enrich.** The full article text is fetched for the stories about to be
 analysed. Headlines alone produce shallow analysis.
@@ -249,6 +252,18 @@ entities; the memory store keeps up to 30 daily records. If no model is
 available, the deterministic fallback carries that history forward, checks
 for direct recurring-entity name matches in today's supplied stories, and
 labels both as context rather than proof of continuity or causation.
+
+**4b. Insights (deterministic, stdlib-only).** `news_scanner/insights.py`
+adds explainable signals that need no model: alias-aware EN/AR entity
+extraction (مجلس الوزراء and "the cabinet" resolve to one entity), TF-IDF
+edition topics, a corroboration score per story (independent outlets, tier
+and language diversity, headline independence, time spread — each component
+stored, with reasons), cautious framing-lexicon hit counts, ranked-sentence
+extractive summaries, and recurring-entity timelines over memory or the
+search index. Ranking scores are likewise decomposed into
+`score_components` that sum exactly to the score. These fields ride along in
+the digest JSON and `docs/search-index.json`; older digests without them
+still render.
 
 **5. Render & deliver.** Bilingual Markdown, HTML email, and JSON. Results are
 cached in `state/analysis_cache.json` so a re-run never pays twice.

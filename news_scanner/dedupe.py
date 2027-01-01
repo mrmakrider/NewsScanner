@@ -21,6 +21,7 @@ import re
 import logging
 from collections import Counter, defaultdict
 
+from .insights import enrich_stories, headline_conflict, idf_weighted_similarity
 from .models import Article, Story
 from .util import (
     canonical_tokens,
@@ -303,7 +304,17 @@ def cluster_articles(
 
     clusters: list[Story] = []
     cluster_tokens: list[list[set[str]]] = []
+    cluster_titles: list[list[str]] = []
     cluster_distinct: list[set[str]] = []
+    # IDF over this edition's headlines: sharing a rare token is stronger
+    # evidence than sharing boilerplate. Used only to choose *between*
+    # clusters that already clear the threshold, never to lower it.
+    _df: Counter[str] = Counter()
+    for _art, _toks, _dist in prepared:
+        _df.update(_toks)
+    import math as _math
+    _idf = {t: _math.log((len(prepared) + 1) / (c + 1)) + 1.0
+            for t, c in _df.items()}
     token_index: dict[str, set[int]] = defaultdict(set)
 
     for art, toks, dist in prepared:
@@ -318,16 +329,25 @@ def cluster_articles(
                 continue
             if len(dist & cluster_distinct[ci]) < MIN_SHARED_DISTINCTIVE:
                 continue
-            for member in cluster_tokens[ci]:
+            for member, member_title in zip(cluster_tokens[ci],
+                                            cluster_titles[ci]):
                 if _casualty_conflict(toks, member):
                     continue
+                # Typed-figure / place veto: "KD 2m tender in Jahra" and
+                # "KD 9m tender in Farwaniya" are not one story however
+                # much boilerplate they share (see insights.headline_conflict).
+                if headline_conflict(art.title, member_title):
+                    continue
                 score = _similarity(toks, member)
+                if score >= threshold:
+                    score += 0.05 * idf_weighted_similarity(toks, member, _idf)
                 if score > best_score:
                     best_ci, best_score = ci, score
 
         if best_ci >= 0 and best_score >= threshold:
             clusters[best_ci].add(art)
             cluster_tokens[best_ci].append(toks)
+            cluster_titles[best_ci].append(art.title)
             cluster_distinct[best_ci] |= dist
             for tok in toks:
                 token_index[tok].add(best_ci)
@@ -337,6 +357,7 @@ def cluster_articles(
             ci = len(clusters)
             clusters.append(story)
             cluster_tokens.append([toks])
+            cluster_titles.append([art.title])
             cluster_distinct.append(set(dist))
             for tok in toks:
                 token_index[tok].add(ci)
@@ -395,6 +416,9 @@ def bridge_languages(
                 continue
             # Strictly across languages — this is the whole point of the pass.
             if not info["langs"].isdisjoint(other["langs"]):
+                continue
+            if headline_conflict(info["story"].primary.title,
+                                 other["story"].primary.title):
                 continue
             smaller = min(len(info["toks"]), len(other["toks"])) or 1
             score = shared / float(smaller)
@@ -457,8 +481,9 @@ def _recency_bonus(story: Story) -> float:
     return 0.0
 
 
-def score_story(story: Story) -> float:
-    """Rank by how much of the Kuwaiti press is carrying the story."""
+def score_components(story: Story) -> dict[str, float]:
+    """The ranking score, decomposed. ``score_story`` is exactly its sum,
+    so the explanation can never drift from the number it explains."""
     base = 0.0
     seen_sources: set[str] = set()
     for art in story.articles:
@@ -473,10 +498,18 @@ def score_story(story: Story) -> float:
 
     breadth = (story.outlet_count - 1) * 2.6
     detail = min(len(story.primary.body or story.primary.summary or "") / 2500.0, 1.0)
-    score = base + breadth + _recency_bonus(story) + detail * 0.8
-    if any(a.tier == 1 for a in story.articles):
-        score += 1.5
-    return score
+    return {
+        "outlet_weight": round(base, 4),
+        "breadth": round(breadth, 4),
+        "recency": round(_recency_bonus(story), 4),
+        "detail": round(detail * 0.8, 4),
+        "tier1_presence": 1.5 if any(a.tier == 1 for a in story.articles) else 0.0,
+    }
+
+
+def score_story(story: Story) -> float:
+    """Rank by how much of the Kuwaiti press is carrying the story."""
+    return sum(score_components(story).values())
 
 
 # Importance of an outlet's own section label when ranking stories.
@@ -497,7 +530,8 @@ SECTION_WEIGHT = {
 
 def rank_stories(stories: list[Story]) -> list[Story]:
     for story in stories:
-        story.score = score_story(story)
+        story.score_components = score_components(story)
+        story.score = sum(story.score_components.values())
     stories.sort(key=lambda s: (s.score, s.outlet_count), reverse=True)
     return stories
 
@@ -507,6 +541,7 @@ def build_stories(articles: list[Article], *, major_threshold: int = 3) -> list[
     stories = cluster_articles(articles)
     stories = bridge_languages(stories)
     stories = rank_stories(stories)
+    enrich_stories(stories)
     for story in stories:
         story.key = title_fingerprint(story.primary.title)
     log.info(
