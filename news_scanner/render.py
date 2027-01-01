@@ -310,6 +310,9 @@ def render_markdown(digest: Digest) -> str:
     if digest.strategic:
         from .strategy import render_strategic_markdown
         out.extend(render_strategic_markdown(digest.strategic))
+    if getattr(digest, "ai_agent", None):
+        from .ai_agent import render_markdown as _ai_md
+        out.extend(_ai_md(digest.ai_agent))
 
     # -- at a glance ------------------------------------------------------
     by_category = _group_by_category(stories)
@@ -726,6 +729,9 @@ def render_html(digest: Digest) -> str:
             f'<div dir="rtl">{_para(b.get("plain_summary_ar", ""))}</div>'
             f'<div style="font-size:12px;color:#65676b;">{_h(b.get("disclaimer", ""))}</div></div>')
 
+    if getattr(digest, "ai_agent", None):
+        from .ai_agent import render_html as _ai_html
+        parts.append(_ai_html(digest.ai_agent))
     parts.append('<hr style="border:none;border-top:2px solid #e4e6eb;margin:26px 0 18px;">')
     parts.append('<h2 style="font-size:19px;color:#0b6b4f;margin:0 0 4px;">📰 The stories</h2>')
     if any(_is_extractive(a) for a in analyses[:analysed_count]):
@@ -882,6 +888,7 @@ def render_json(digest: Digest) -> dict[str, Any]:
         "synthesis": digest.synthesis,
         "strategic": {k: v for k, v in (digest.strategic or {}).items()
                       if not k.startswith("_")},
+        "ai_agent": getattr(digest, "ai_agent", {}) or {},
         "source_health": digest.source_health,
         "errors": digest.errors,
         "stories": [
