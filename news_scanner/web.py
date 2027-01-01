@@ -27,11 +27,16 @@ from .dedupe import CATEGORY_ORDER, categorize
 from .insights import corroboration as _corroboration
 from .models import Digest, Story
 from .render import (
+    EXTRACTIVE_NOTE_AR,
+    EXTRACTIVE_NOTE_EN,
     _LINK_STYLES,
     _bilingual,
     _date_heading,
     _has_arabic,
+    _is_extractive,
+    _refs_label,
     _renderable_links,
+    dedupe_ref_articles,
 )
 from .util import humanize_age, normalize_text, safe_http_url
 
@@ -104,7 +109,8 @@ def _slug(text: str) -> str:
 
 def _refs_html(story: Story) -> str:
     rows = []
-    for art in sorted(story.articles, key=lambda a: (a.tier, a.source_name, a.title)):
+    ref_articles = dedupe_ref_articles(story.articles)
+    for art in ref_articles:
         when = art.published.strftime("%H:%M") if art.published else "--:--"
         safe = safe_http_url(art.url)
         title = (
@@ -119,7 +125,7 @@ def _refs_html(story: Story) -> str:
         return ""
     # <details> keeps 200 collapsed lists cheap; the JS expands them on demand.
     return (
-        f'<details class="refs"><summary>References ({len(rows)})</summary>'
+        f'<details class="refs"><summary>{_refs_label(ref_articles)}</summary>'
         f'<ul>{"".join(rows)}</ul></details>'
     )
 
@@ -141,8 +147,10 @@ def _card_html(
     searchable = " ".join(
         [
             primary.title,
-            str(analysis.get("summary_en", "")),
-            str(analysis.get("summary_ar", "")),
+            # _bilingual collapses identical EN/AR fields (extractive
+            # digests store the same source text in both).
+            _bilingual(str(analysis.get("summary_en", "")),
+                       str(analysis.get("summary_ar", ""))),
             " ".join(story.sources),
             category,
             " ".join(str(e.get("name", "")) for e in story.entities),
@@ -154,7 +162,7 @@ def _card_html(
     )
 
     major = story.outlet_count >= 3
-    conf = str(analysis.get("confidence", "")).strip().lower()
+    conf = "" if _is_extractive(analysis) else str(analysis.get("confidence", "")).strip().lower()
     conf_colour = _CONF_COLOUR.get(conf, MUTED)
 
     head_bits = [f'<span class="num">{idx + 1}</span>']
@@ -162,13 +170,15 @@ def _card_html(
         head_bits.append('<span class="tag tag-major" title="carried by 3+ outlets">major</span>')
     head_bits.append(f'<span class="tag cat" data-slug="{_h(_slug(category))}">{_h(category)}</span>')
 
+    extractive = _is_extractive(analysis)
     summary = _bilingual(analysis.get("summary_en", ""), analysis.get("summary_ar", ""))
-    why = _bilingual(analysis.get("why_it_matters_en", ""), analysis.get("why_it_matters_ar", ""))
-    btl = _bilingual(
+    # Extractive boilerplate is said once above the stories, not per card.
+    why = "" if extractive else _bilingual(analysis.get("why_it_matters_en", ""), analysis.get("why_it_matters_ar", ""))
+    btl = "" if extractive else _bilingual(
         analysis.get("between_the_lines_en", ""),
         analysis.get("between_the_lines_ar", ""),
     )
-    watch = _bilingual(analysis.get("watch_next_en", ""), analysis.get("watch_next_ar", ""))
+    watch = "" if extractive else _bilingual(analysis.get("watch_next_en", ""), analysis.get("watch_next_ar", ""))
 
     parts: list[str] = [
         f'<article class="story{" major" if major else ""}" id="story-{sid}"'
@@ -308,25 +318,49 @@ def _strategic_html(brief: dict) -> str:
     glossary tooltips (title=), EN + AR. Provisional, scored."""
     if not brief:
         return ""
-    from .strategy import DIRECTION_ICON, plain_probability
+    from .strategy import (
+        DIRECTION_ICON,
+        UNIFORM_SCENARIO_NOTE,
+        _plain_summary,
+        _plain_summary_ar,
+        is_watchable_subject,
+        plain_probability,
+        scenarios_are_uniform,
+    )
     parts = [f'<p class="section-intro">{_h(brief.get("disclaimer", ""))}</p>']
-    if brief.get("plain_summary_en"):
-        parts.append(f'<div class="callout">{_para_html(brief["plain_summary_en"])}</div>')
-    if brief.get("plain_summary_ar"):
-        parts.append(f'<div class="callout plain" dir="rtl">{_para_html(brief["plain_summary_ar"])}</div>')
+    _trends = (brief.get("trend_velocity") or {}).get("entities", [])
+    plain_en = (_plain_summary(_trends, brief.get("signals") or [],
+                               brief.get("scenarios") or [])
+                if _trends else brief.get("plain_summary_en", ""))
+    plain_ar = (_plain_summary_ar(_trends, brief.get("signals") or [])
+                if _trends else brief.get("plain_summary_ar", ""))
+    if plain_en:
+        parts.append(f'<div class="callout">{_para_html(plain_en)}</div>')
+    if plain_ar:
+        parts.append(f'<div class="callout plain" dir="rtl">{_para_html(plain_ar)}</div>')
     trends = [t for t in (brief.get("trend_velocity") or {}).get("entities", [])
-              if t.get("direction") in ("rising", "fading", "new")][:8]
+              if t.get("direction") in ("rising", "fading", "new", "cooling")
+              and is_watchable_subject(t.get("subject", ""))][:8]
     if trends:
         items = "".join(
-            f'<li>{DIRECTION_ICON.get(t["direction"], "●")} <b>{_h(t["subject"])}</b> '
-            f'{_h(t["direction"])} — {t["recent_rate"]} vs {t["baseline_rate"]} '
+            f'<li>{DIRECTION_ICON.get("cooling" if t["direction"] == "rising" and not t["today"] else t["direction"], "●")} <b>{_h(t["subject"])}</b> '
+            f'{"cooling — reported more in recent editions, none today" if t["direction"] == "rising" and not t["today"] else _h(t["direction"])} — {t["recent_rate"]} vs {t["baseline_rate"]} '
             f'stories/edition, {t["today"]} today</li>' for t in trends)
         parts.append(f'<h3>Trend velocity</h3><ul>{items}</ul>')
     if brief.get("signals"):
         items = "".join(f'<li>{_h(sg["evidence"])} — {_h(sg["implication"])}</li>'
                         for sg in brief["signals"][:6])
         parts.append(f'<h3>Early signals</h3><ul>{items}</ul>')
-    if brief.get("scenarios"):
+    if brief.get("scenarios") and scenarios_are_uniform(brief["scenarios"]):
+        sc = brief["scenarios"][0]
+        probs = " · ".join(
+            f'{_h(b["branch"])} {_h(plain_probability(b["probability"]))}'
+            for b in sc["scenarios"])
+        titles = "".join(f'<li>{_h(x["title"])}</li>' for x in brief["scenarios"])
+        parts.append(
+            f'<h3>Scenarios for major stories</h3><p>{_h(UNIFORM_SCENARIO_NOTE)}</p>'
+            f'<p>Shared prior: {probs}</p><ul>{titles}</ul>')
+    elif brief.get("scenarios"):
         items = ""
         for sc in brief["scenarios"]:
             probs = " · ".join(
@@ -338,7 +372,9 @@ def _strategic_html(brief: dict) -> str:
     if brief.get("watchlist"):
         items = "".join(
             f'<li><b>{_h(w["subject"])}</b>: {_h(w["trigger"])} '
-            f'(check by {_h(w["check_by"])})</li>' for w in brief["watchlist"][:8])
+            f'(check by {_h(w["check_by"])})</li>'
+            for w in [x for x in brief["watchlist"]
+                      if is_watchable_subject(x.get("subject", ""))][:8])
         parts.append(f'<h3>Watchlist</h3><ul>{items}</ul>')
     if brief.get("premortem"):
         items = "".join(f'<li>{_h(x)}</li>' for x in brief["premortem"])
@@ -973,6 +1009,10 @@ def render_web(digest: Digest) -> str:
         f'<p class="section-intro">The {analysed_count} most widely carried stories in the '
         "window, each with the outlets that carried it and a link to every original.</p>"
     )
+    if any(_is_extractive(a) for a in analyses[:analysed_count]):
+        parts.append(
+            f'<div class="empty-note">{_para_html(EXTRACTIVE_NOTE_EN)}'
+            f'<div dir="rtl">{_para_html(EXTRACTIVE_NOTE_AR)}</div></div>')
 
     if not shown_stories:
         parts.append('<div class="empty-note">📭 No stories were carried in this window.</div>')

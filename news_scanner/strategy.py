@@ -46,6 +46,30 @@ DISCLAIMER = (
     "they earn trust only as the prediction log resolves and scores them."
 )
 
+# Generic institution/common-noun subjects and all-caps slogans are not
+# watchable actors: "Prosecution", "Municipality" or "PLAY BIG" on a
+# watchlist tells the reader nothing testable. They stay in entity
+# extraction (coverage counting), but never reach watchlist/predictions/
+# plain-language summaries.
+_GENERIC_SUBJECTS = {
+    "prosecution", "municipality", "court", "police", "army", "university",
+    "airport", "oil", "bourse", "customs", "firefighters", "chinese",
+}
+_KNOWN_ACRONYMS = {"GCC", "UN", "US", "UK", "EU", "OPEC", "KUNA", "NASA"}
+
+
+def is_watchable_subject(subject: str) -> bool:
+    name = (subject or "").strip()
+    if not name or name.casefold() in _GENERIC_SUBJECTS:
+        return False
+    words = name.split()
+    # All-caps multi-word phrases are slogans/headline fragments, not
+    # actors ("PLAY BIG"); known acronyms are exempt.
+    if len(words) > 1 and name.isupper() and name not in _KNOWN_ACRONYMS:
+        return False
+    return True
+
+
 # ---------------------------------------------------------------------------
 # Edition snapshots: the common currency for history and today
 # ---------------------------------------------------------------------------
@@ -202,8 +226,16 @@ def trend_velocity(
         # Smoothed ratio: one stray mention against a near-zero baseline
         # must not read as x14 velocity.
         ratio = (r + 0.25) / (b + 0.25) if b > 0 else None
-        if b == 0:
+        if today == 0 and b == 0:
+            # Was present in recent editions, absent today and in the
+            # baseline: not "new", it has already gone quiet.
+            direction = "cooling"
+        elif b == 0:
             direction = "new"
+        elif ratio >= 1.5 and today == 0:
+            # Rising over the recent window but 0 stories today reads as
+            # a contradiction; label what actually happened.
+            direction = "cooling"
         elif ratio >= 1.5:
             direction = "rising"
         elif ratio <= 0.67:
@@ -237,6 +269,8 @@ def leading_signals(
 ) -> list[dict[str, Any]]:
     signals: list[dict[str, Any]] = []
     for t in trends:
+        if not is_watchable_subject(t["subject"]):
+            continue
         if t["direction"] == "rising" and t["today"] >= 2 and (t["ratio"] or 0) >= 2:
             signals.append({
                 "type": "velocity_spike", "subject": t["subject"],
@@ -409,6 +443,8 @@ def build_watchlist(trends: list[dict], signals: list[dict], today: date) -> lis
     for t in trends:
         if t["subject"] in seen or t["today"] < 2:
             continue
+        if not is_watchable_subject(t["subject"]):
+            continue
         if t["direction"] in ("rising", "new"):
             seen.add(t["subject"])
             threshold = max(3, math.ceil(t["recent_rate"] * 1.5))
@@ -422,7 +458,8 @@ def build_watchlist(trends: list[dict], signals: list[dict], today: date) -> lis
                 "check_by": (today + timedelta(days=7)).isoformat(),
             })
     for s in signals:
-        if s["type"] in ("velocity_spike", "emergence") and s["subject"] not in seen:
+        if s["type"] in ("velocity_spike", "emergence") and s["subject"] not in seen \
+                and is_watchable_subject(s["subject"]):
             seen.add(s["subject"])
             watch.append({
                 "subject": s["subject"], "kind": "signal",
@@ -447,6 +484,8 @@ def make_predictions(
     preds = []
     for t in trends:
         if t["kind"] != "entities" or t["today"] < 2:
+            continue
+        if not is_watchable_subject(t["subject"]):
             continue
         ratio = t["ratio"] if t["ratio"] is not None else 2.0
         # Outside view first: anchor on the historical base rate for
@@ -667,18 +706,52 @@ def strategic_brief(
     }
 
 
+def scenarios_are_uniform(scenarios: list[dict]) -> bool:
+    """True when every major story got the same probabilities.
+
+    That happens honestly when the stored digest predates corroboration/
+    framing/entity fields, so every driver is the same prior. Rendering
+    five identical 52/21/28 blocks reads as template filler; renderers
+    collapse them into one base-rate note instead of faking variation.
+    """
+    if len(scenarios) < 2:
+        return False
+    signatures = {
+        tuple(round(b["probability"], 3) for b in sc.get("scenarios") or [])
+        for sc in scenarios
+    }
+    return len(signatures) == 1
+
+
+UNIFORM_SCENARIO_NOTE = (
+    "All major stories share the same provisional probabilities today "
+    "because the signals that would separate them (corroboration, "
+    "framing, entity velocity) are missing or identical — this is one "
+    "base-rate prior applied to each, not five separate forecasts."
+)
+
+
 def render_strategic_markdown(brief: dict[str, Any]) -> list[str]:
     """Markdown lines for the strategic brief section (digest + example)."""
     if not brief:
         return []
     out = ["## 🎯 Strategic outlook (provisional)", "",
            f"> {brief.get('disclaimer', DISCLAIMER)}", ""]
-    if brief.get("plain_summary_en"):
-        out += [f"**In short:** {brief['plain_summary_en']}", ""]
-    if brief.get("plain_summary_ar"):
-        out += [brief["plain_summary_ar"], ""]
+    # Recompute from trends so stored briefs cannot keep naming subjects
+    # with 0 stories today (or generic junk) as "rising".
+    _trends = (brief.get("trend_velocity") or {}).get("entities", [])
+    plain_en = (_plain_summary(_trends, brief.get("signals") or [],
+                               brief.get("scenarios") or [])
+                if _trends else brief.get("plain_summary_en", ""))
+    plain_ar = (_plain_summary_ar(_trends, brief.get("signals") or [])
+                if _trends else brief.get("plain_summary_ar", ""))
+    if plain_en:
+        out += [f"**In short:** {plain_en}", ""]
+    if plain_ar:
+        out += [plain_ar, ""]
     trends = [t for t in (brief.get("trend_velocity") or {}).get("entities", [])
-              if t["direction"] in ("rising", "fading", "new")][:8]
+              if t["direction"] in ("rising", "fading", "new", "cooling")
+              and is_watchable_subject(t["subject"])][:8]
     if trends:
         out.append("**Trend velocity** (recent vs baseline, stories/edition)")
         out.append("")
@@ -699,6 +772,17 @@ def render_strategic_markdown(brief: dict[str, Any]) -> list[str]:
     if brief.get("scenarios"):
         out.append("**Scenarios for major stories** (provisional probabilities)")
         out.append("")
+        if scenarios_are_uniform(brief["scenarios"]):
+            sc = brief["scenarios"][0]
+            probs = " · ".join(
+                f"{b['branch']} {plain_probability(b['probability'])}"
+                for b in sc["scenarios"])
+            out.append(f"- {UNIFORM_SCENARIO_NOTE}")
+            out.append(f"- Shared prior: {probs} ({sc['horizon_days']}d horizon)")
+            for item in brief["scenarios"]:
+                out.append(f"- {item['title']}")
+            out.append("")
+            brief = {**brief, "scenarios": []}
         for sc in brief["scenarios"]:
             probs = " · ".join(
                 f"{b['branch']} {plain_probability(b['probability'])}"
@@ -714,7 +798,8 @@ def render_strategic_markdown(brief: dict[str, Any]) -> list[str]:
     if brief.get("watchlist"):
         out.append("**Watchlist**")
         out.append("")
-        for w in brief["watchlist"][:8]:
+        for w in [x for x in brief["watchlist"]
+                  if is_watchable_subject(x["subject"])][:8]:
             out.append(f"- {w['subject']}: {w['reason']}; trigger: "
                        f"{w['trigger']} (check by {w['check_by']})")
         out.append("")
@@ -797,12 +882,14 @@ def probability_word(p: float) -> dict[str, str]:
     return {"en": "unlikely", "ar": "غير مرجح", "light": "🔴"}
 
 
-DIRECTION_ICON = {"rising": "▲", "fading": "▼", "stable": "●", "new": "✦"}
+DIRECTION_ICON = {"rising": "▲", "fading": "▼", "stable": "●", "new": "✦", "cooling": "▽"}
 DIRECTION_WORD = {
     "rising": {"en": "being reported more than usual", "ar": "يُنشر عنه أكثر من المعتاد"},
     "fading": {"en": "being reported less than usual", "ar": "يُنشر عنه أقل من المعتاد"},
     "stable": {"en": "being reported at the usual rate", "ar": "يُنشر عنه بالمعدل المعتاد"},
     "new": {"en": "new in the news", "ar": "جديد في الأخبار"},
+    "cooling": {"en": "reported more in recent editions, none today",
+                "ar": "نُشر عنه أكثر في أعداد سابقة، ولا شيء اليوم"},
 }
 
 
@@ -949,7 +1036,9 @@ def revise_predictions(log: list[dict], current: dict, today: date) -> list[dict
 
 
 def _plain_summary(trends, signals, scenarios) -> str:
-    rising = [t["subject"] for t in trends if t["direction"] == "rising"][:3]
+    rising = [t["subject"] for t in trends
+              if t["direction"] == "rising" and t["today"] > 0
+              and is_watchable_subject(t["subject"])][:3]
     parts = []
     if rising:
         parts.append("Being reported more than usual: " + ", ".join(rising) + ".")
@@ -962,7 +1051,9 @@ def _plain_summary(trends, signals, scenarios) -> str:
 
 
 def _plain_summary_ar(trends, signals) -> str:
-    rising = [t["subject"] for t in trends if t["direction"] == "rising"][:3]
+    rising = [t["subject"] for t in trends
+              if t["direction"] == "rising" and t["today"] > 0
+              and is_watchable_subject(t["subject"])][:3]
     parts = []
     if rising:
         parts.append("يُنشر أكثر من المعتاد عن: " + "، ".join(rising) + ".")

@@ -80,11 +80,76 @@ def _has_arabic(text: str) -> bool:
 
 
 def _bilingual(en: str, ar: str, *, prefer_ar: bool = False) -> str:
-    """Join an English and an Arabic field into one readable block."""
+    """Join an English and an Arabic field into one readable block.
+
+    Extractive runs (and older stored digests) sometimes put the *same*
+    source-language text in both fields; joining those verbatim printed
+    every summary twice. Identical-after-normalisation fields collapse
+    to one copy.
+    """
     en, ar = (en or "").strip(), (ar or "").strip()
     if en and ar:
+        if normalize_text(en) == normalize_text(ar):
+            return ar if _has_arabic(ar) else en
         return f"{ar}\n\n{en}" if prefer_ar else f"{en}\n\n{ar}"
     return en or ar
+
+
+def _is_extractive(analysis: dict[str, Any]) -> bool:
+    return str(analysis.get("_source", "")) == "extractive"
+
+
+# Said once per edition instead of under every story: in extractive mode
+# why/between-the-lines/confidence/watch-next are the same boilerplate
+# for all stories, and repeating it in full EN+AR is pure congestion.
+EXTRACTIVE_NOTE_EN = (
+    "Between the lines / Why it matters / Confidence: not available in "
+    "extractive mode — analysed without an AI provider, so no subtext is inferred "
+    "and confidence is low for every story below. Summaries are source text."
+)
+EXTRACTIVE_NOTE_AR = (
+    "ما بين السطور / الأهمية / الثقة: غير متاح في وضع الاستخراج — لم يُستخدم "
+    "مزود ذكاء اصطناعي، فلا تُستنتج دلالات والثقة منخفضة لكل الأخبار أدناه. "
+    "الملخصات من نص المصدر."
+)
+
+
+def _title_tokens(title: str) -> set[str]:
+    return set(normalize_text(title).split())
+
+
+def dedupe_ref_articles(articles: list[Article]) -> list[Article]:
+    """Reference list without same-outlet near-duplicates.
+
+    A story "carried by 3 outlets" showed 4 reference links when one
+    outlet's wire copy arrived twice under near-identical titles. Keep
+    the first (best-tier, earliest) of any same-outlet pair whose titles
+    are identical or >=80% token-overlapping. Different outlets are
+    never deduped — corroboration is the point. The appendix still
+    cites every collected article.
+    """
+    kept: list[Article] = []
+    for art in sorted(articles, key=lambda a: (a.tier, a.source_name, a.title)):
+        tokens = _title_tokens(art.title)
+        duplicate = False
+        for other in kept:
+            if other.source_name != art.source_name:
+                continue
+            other_tokens = _title_tokens(other.title)
+            union = tokens | other_tokens
+            if union and len(tokens & other_tokens) / len(union) >= 0.8:
+                duplicate = True
+                break
+        if not duplicate:
+            kept.append(art)
+    return kept
+
+
+def _refs_label(articles: list[Article]) -> str:
+    outlets = len({a.source_name for a in articles})
+    return (f"References ({len(articles)} article"
+            f"{'s' if len(articles) != 1 else ''} from {outlets} outlet"
+            f"{'s' if outlets != 1 else ''})")
 
 
 def _date_heading(date_str: str) -> str:
@@ -104,9 +169,7 @@ def _date_heading(date_str: str) -> str:
 def _refs_lines(story: Story) -> list[str]:
     """Every outlet that carried a story, with a link and a timestamp."""
     lines = []
-    for art in sorted(
-        story.articles, key=lambda a: (a.tier, a.source_name, a.title)
-    ):
+    for art in dedupe_ref_articles(story.articles):
         when = art.published.strftime("%H:%M") if art.published else "--:--"
         lines.append(
             f"- **{_md_escape(art.source_name)}** ({art.lang}) — "
@@ -276,6 +339,11 @@ def render_markdown(digest: Digest) -> str:
         "its sources. Full analysis where a model was available."
     )
     out.append("")
+    if any(_is_extractive(a) for a in analyses[:analysed_count]):
+        out.append(f"> {EXTRACTIVE_NOTE_EN}")
+        out.append(">")
+        out.append(f"> {EXTRACTIVE_NOTE_AR}")
+        out.append("")
 
     for idx, story in enumerate(stories[:analysed_count]):
         analysis = analyses[idx] if idx < len(analyses) else {}
@@ -315,14 +383,14 @@ def render_markdown(digest: Digest) -> str:
             out.append(f"**Summary.** {summary}")
             out.append("")
 
-        why = _bilingual(
+        why = "" if _is_extractive(analysis) else _bilingual(
             analysis.get("why_it_matters_en", ""), analysis.get("why_it_matters_ar", "")
         )
         if why:
             out.append(f"**Why it matters.** {why}")
             out.append("")
 
-        btl = _bilingual(
+        btl = "" if _is_extractive(analysis) else _bilingual(
             analysis.get("between_the_lines_en", ""),
             analysis.get("between_the_lines_ar", ""),
         )
@@ -355,14 +423,14 @@ def render_markdown(digest: Digest) -> str:
             out.append(f"**Coverage signals.** {coverage}")
             out.append("")
 
-        confidence = str(analysis.get("confidence", "")).strip()
+        confidence = "" if _is_extractive(analysis) else str(analysis.get("confidence", "")).strip()
         reason = str(analysis.get("confidence_reason", "")).strip()
         if confidence:
             icon = {"high": "🟢", "medium": "🟡", "low": "🔴"}.get(confidence.lower(), "⚪")
             out.append(f"{icon} *Confidence: {confidence}*" + (f" — {reason}" if reason else ""))
             out.append("")
 
-        nxt = _bilingual(
+        nxt = "" if _is_extractive(analysis) else _bilingual(
             analysis.get("watch_next_en", ""), analysis.get("watch_next_ar", "")
         )
         if nxt:
@@ -374,7 +442,7 @@ def render_markdown(digest: Digest) -> str:
             out.append("*Entities: " + ", ".join(_md_escape(str(e)) for e in entities[:12]) + "*")
             out.append("")
 
-        out.append("<details><summary><b>References (" + str(len(story.articles)) + ")</b></summary>")
+        out.append("<details><summary><b>" + _refs_label(dedupe_ref_articles(story.articles)) + "</b></summary>")
         out.append("")
         out.extend(_refs_lines(story))
         out.append("")
@@ -660,6 +728,12 @@ def render_html(digest: Digest) -> str:
 
     parts.append('<hr style="border:none;border-top:2px solid #e4e6eb;margin:26px 0 18px;">')
     parts.append('<h2 style="font-size:19px;color:#0b6b4f;margin:0 0 4px;">📰 The stories</h2>')
+    if any(_is_extractive(a) for a in analyses[:analysed_count]):
+        parts.append(
+            '<div style="background:#fff4e5;border-radius:8px;padding:10px 12px;'
+            'font-size:12px;color:#7a4a06;margin:8px 0;">'
+            + _para(EXTRACTIVE_NOTE_EN)
+            + '<div dir="rtl">' + _para(EXTRACTIVE_NOTE_AR) + "</div></div>")
 
     for idx, story in enumerate(stories[:analysed_count]):
         analysis = analyses[idx] if idx < len(analyses) else {}
@@ -705,7 +779,7 @@ def render_html(digest: Digest) -> str:
             ("Summary", "summary", "#1c1e21"),
             ("Why it matters", "why_it_matters", "#1c1e21"),
         ):
-            value = _bilingual(analysis.get(f"{base}_en", ""), analysis.get(f"{base}_ar", ""))
+            value = "" if (base == "why_it_matters" and _is_extractive(analysis)) else _bilingual(analysis.get(f"{base}_en", ""), analysis.get(f"{base}_ar", ""))
             if value:
                 parts.append(
                     f'<div style="margin-bottom:8px;color:{color};"><b>{label}.</b> '
@@ -713,7 +787,7 @@ def render_html(digest: Digest) -> str:
                     + "</div>"
                 )
 
-        btl = _bilingual(
+        btl = "" if _is_extractive(analysis) else _bilingual(
             analysis.get("between_the_lines_en", ""), analysis.get("between_the_lines_ar", "")
         )
         if btl:
@@ -749,14 +823,14 @@ def render_html(digest: Digest) -> str:
                 f"<b>Coverage signals.</b> {_para(coverage)}</div>"
             )
 
-        if confidence:
+        if confidence and not _is_extractive(analysis):
             reason = str(analysis.get("confidence_reason", "")).strip()
             parts.append(
                 f'<div style="font-size:12px;color:{badge_color};margin-bottom:6px;">'
                 f"● Confidence: {_h(confidence)}" + (f" — {_h(reason)}" if reason else "") + "</div>"
             )
 
-        nxt = _bilingual(analysis.get("watch_next_en", ""), analysis.get("watch_next_ar", ""))
+        nxt = "" if _is_extractive(analysis) else _bilingual(analysis.get("watch_next_en", ""), analysis.get("watch_next_ar", ""))
         if nxt:
             parts.append(
                 '<div style="font-size:13px;margin-bottom:6px;">'
@@ -776,10 +850,11 @@ def render_html(digest: Digest) -> str:
                 f'{", " + a.published.strftime("%H:%M") if a.published else ""}</span></li>'
             )
 
-        refs = "".join(_ref(a) for a in sorted(story.articles, key=lambda a: a.tier))
+        ref_articles = dedupe_ref_articles(story.articles)
+        refs = "".join(_ref(a) for a in ref_articles)
         parts.append(
             '<details style="font-size:12px;color:#65676b;margin-top:6px;">'
-            f"<summary style=\"cursor:pointer;\">References ({len(story.articles)})</summary>"
+            f"<summary style=\"cursor:pointer;\">{_refs_label(ref_articles)}</summary>"
             f'<ul style="margin:6px 0 0;padding-left:18px;">{refs}</ul></details>'
         )
         parts.append("</div>")
