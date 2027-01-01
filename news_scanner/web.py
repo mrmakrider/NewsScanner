@@ -166,7 +166,9 @@ def _card_html(
     parts: list[str] = [
         f'<article class="story{" major" if major else ""}" id="story-{sid}"'
         f' data-category="{_h(_slug(category))}" data-category-label="{_h(category)}"'
-        f' data-outlets="{_h(tags)}"'
+        f' data-outlets="{_h(tags)}" data-outlet-list="{_h("|".join(story.sources))}"'
+        f' data-major="{"1" if major else "0"}" data-score="{story.score:.3f}"'
+        f' data-latest="{story.latest.timestamp() if story.latest else 0:.0f}"'
         f' data-search="{_h(searchable)}">',
         f'<h3 class="story-head">{"".join(head_bits)}'
         f'<span class="story-title" dir="auto">{_h(primary.title)}</span></h3>',
@@ -177,6 +179,12 @@ def _card_html(
     if story.latest:
         meta.append(humanize_age(story.latest))
     parts.append(f'<p class="story-meta">{_h(" · ".join(meta))}</p>')
+    parts.append(
+        '<div class="story-actions">'
+        f'<button type="button" class="mini bookmark" data-bookmark="{sid}" aria-pressed="false">☆ Save</button>'
+        f'<button type="button" class="mini copy-link" data-copy="{sid}">Copy link</button>'
+        f'<span class="read-state" data-read="{sid}"></span></div>'
+    )
 
     if alt:
         parts.append(
@@ -587,6 +595,20 @@ footer.site a { color: var(--accent); }
   .bar { background: #2c3034; }
   .empty-note { background: #2e2415; color: #e8c79a; }
 }
+
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:50}
+html[data-theme="dark"]{--ink:#e8e8e6;--muted:#a5a8ac;--faint:#83878c;--bg:#16181a;--card:#1e2124;--rule:#2c3034;--accent:#3fae87;--scrim:rgba(22,24,26,.92)}
+html[data-theme="light"]{--ink:#1c1e21;--muted:#65676b;--bg:#f6f7f8;--card:#fff;--rule:#e4e6eb;--accent:#0b6b4f;--scrim:rgba(246,247,248,.94)}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.toolbar select{font:inherit;font-size:13px;padding:7px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
+.story-actions{display:flex;gap:6px;align-items:center;margin:0 0 10px}
+.mini{font:inherit;font-size:12px;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--muted);cursor:pointer}
+.mini[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.read-state{font-size:11px;color:var(--faint)}
+.story.read{opacity:.72}
+.story.focused{box-shadow:0 0 0 2px var(--accent)}
+dialog#help{border:1px solid var(--rule);border-radius:12px;background:var(--card);color:var(--ink);max-width:420px}
+kbd{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:0 5px}
 @media print {
   .controls, .to-top { display: none !important; }
   .story { break-inside: avoid; border: 1px solid #ccc; }
@@ -604,85 +626,115 @@ _CSS = _CSS.replace("__INK__", INK).replace("__MUTED__", MUTED).replace(
 _JS = """
 (function () {
   var stories = [].slice.call(document.querySelectorAll('.story'));
-  if (!stories.length) return;
   var search = document.getElementById('q');
   var clear = document.getElementById('clear');
   var status = document.getElementById('status');
   var toTop = document.getElementById('to-top');
-  var category = '';
-  var query = '';
-
-  function catButtons() {
-    return [].slice.call(document.querySelectorAll('.cat-tile'));
-  }
-
-  function apply() {
-    var shown = 0;
-    stories.forEach(function (el) {
-      var show = (!category || el.getAttribute('data-category') === category)
-        && (!query || el.getAttribute('data-search').indexOf(query) > -1);
-      el.hidden = !show;
-      if (show) shown++;
-    });
-    if (status) {
-      status.textContent = (shown === stories.length)
-        ? ''
-        : shown + ' of ' + stories.length + ' stories match'
-          + (category ? ' · ' + category.replace(/-/g, ' ') : '')
-          + (query ? ' · "' + query + '"' : '');
-    }
-    if (clear) clear.hidden = !query && !category;
-    catButtons().forEach(function (b) {
-      b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === category));
+  var category = '', query = '', outlet = '', majorOnly = false, savedOnly = false;
+  var store = { get: function(k,d){ try { return JSON.parse(localStorage.getItem(k)) || d; } catch(e){ return d; } },
+                set: function(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+  // theme: saved choice wins over OS
+  var themeBtn = document.getElementById('theme');
+  function setTheme(t){ if(t) document.documentElement.setAttribute('data-theme', t);
+    if(themeBtn) themeBtn.textContent = (document.documentElement.getAttribute('data-theme')==='dark' ||
+      (!document.documentElement.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches)) ? '☀ Light' : '☾ Dark'; }
+  setTheme(store.get('ns-theme',''));
+  if(themeBtn) themeBtn.addEventListener('click', function(){
+    var dark = document.documentElement.getAttribute('data-theme')==='dark' ||
+      (!document.documentElement.getAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    var t = dark ? 'light' : 'dark'; store.set('ns-theme', t); setTheme(t);
+  });
+  // bookmarks + read state
+  var saved = store.get('ns-saved', {}), read = store.get('ns-read', {});
+  function paintState(){
+    stories.forEach(function(el){
+      var id = el.id.replace('story-','');
+      var b = el.querySelector('[data-bookmark]');
+      if(b){ b.setAttribute('aria-pressed', String(!!saved[id])); b.textContent = saved[id] ? '★ Saved' : '☆ Save'; }
+      el.classList.toggle('read', !!read[id]);
+      var r = el.querySelector('[data-read]'); if(r) r.textContent = read[id] ? 'read' : '';
     });
   }
-
-  if (search) search.addEventListener('input', function () {
-    query = search.value.trim().toLowerCase();
-    apply();
+  document.querySelectorAll('[data-bookmark]').forEach(function(b){
+    b.addEventListener('click', function(){ var id=b.getAttribute('data-bookmark');
+      if(saved[id]) delete saved[id]; else saved[id]=1; store.set('ns-saved',saved); paintState(); apply(); });
   });
-  if (clear) clear.addEventListener('click', function () {
-    if (search) search.value = '';
-    query = ''; category = '';
-    apply();
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click', function(){ var url=location.href.split('#')[0]+'#story-'+b.getAttribute('data-copy');
+      if(navigator.clipboard) navigator.clipboard.writeText(url); b.textContent='Copied ✓';
+      setTimeout(function(){ b.textContent='Copy link'; }, 1500); });
   });
-  catButtons().forEach(function (b) {
-    b.addEventListener('click', function () {
-      var next = b.getAttribute('data-filter');
-      category = (category === next) ? '' : next;
-      apply();
-      if (category) {
-        document.getElementById('glance').scrollIntoView({ block: 'start' });
-      }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(e.isIntersecting){ read[e.target.id.replace('story-','')]=1; store.set('ns-read',read); paintState(); } }); },
+      { rootMargin: '-40% 0px -50% 0px' });
+    stories.forEach(function(el){ io.observe(el); });
+  }
+  function apply(){
+    var shown=0;
+    stories.forEach(function(el){
+      var id=el.id.replace('story-','');
+      var show=(!category||el.getAttribute('data-category')===category)
+        &&(!outlet||('|'+el.getAttribute('data-outlet-list')+'|').indexOf('|'+outlet+'|')>-1)
+        &&(!majorOnly||el.getAttribute('data-major')==='1')
+        &&(!savedOnly||saved[id])
+        &&(!query||el.getAttribute('data-search').indexOf(query)>-1);
+      el.hidden=!show; if(show) shown++;
     });
+    if(status) status.textContent=(shown===stories.length)?'':shown+' of '+stories.length+' stories match';
+    if(clear) clear.hidden=!query&&!category&&!outlet&&!majorOnly&&!savedOnly;
+    document.querySelectorAll('.cat-tile').forEach(function(b){
+      b.setAttribute('aria-pressed',String(b.getAttribute('data-filter')===category)); });
+  }
+  if(search) search.addEventListener('input',function(){ query=search.value.trim().toLowerCase(); apply(); });
+  if(clear) clear.addEventListener('click',function(){ if(search)search.value='';
+    query=category=outlet=''; majorOnly=savedOnly=false;
+    ['major-only','saved-only'].forEach(function(i){var e=document.getElementById(i); if(e)e.setAttribute('aria-pressed','false');});
+    var o=document.getElementById('outlet'); if(o)o.value=''; apply(); });
+  document.querySelectorAll('.cat-tile').forEach(function(b){ b.addEventListener('click',function(){
+    var n=b.getAttribute('data-filter'); category=(category===n)?'':n; apply(); }); });
+  var outletSel=document.getElementById('outlet');
+  if(outletSel) outletSel.addEventListener('change',function(){ outlet=outletSel.value; apply(); });
+  [['major-only',function(v){majorOnly=v;}],['saved-only',function(v){savedOnly=v;}]].forEach(function(pair){
+    var e=document.getElementById(pair[0]); if(!e)return;
+    e.addEventListener('click',function(){ var v=e.getAttribute('aria-pressed')!=='true';
+      e.setAttribute('aria-pressed',String(v)); pair[1](v); apply(); }); });
+  var sort=document.getElementById('sort');
+  if(sort) sort.addEventListener('change',function(){
+    var key=sort.value, parent=stories[0]&&stories[0].parentNode; if(!parent)return;
+    stories.slice().sort(function(a,b){
+      if(key==='newest') return (+b.getAttribute('data-latest'))-(+a.getAttribute('data-latest'));
+      if(key==='outlets') return b.getAttribute('data-outlet-list').split('|').length-a.getAttribute('data-outlet-list').split('|').length;
+      return (+b.getAttribute('data-score'))-(+a.getAttribute('data-score'));
+    }).forEach(function(el){ parent.appendChild(el); }); });
+  var expand=document.getElementById('expand-refs');
+  if(expand) expand.addEventListener('click',function(){
+    var open=expand.getAttribute('aria-pressed')!=='true';
+    document.querySelectorAll('.refs').forEach(function(d){d.open=open;});
+    expand.setAttribute('aria-pressed',String(open));
+    expand.textContent=open?'Collapse references':'Expand references'; });
+  var progress=document.getElementById('progress');
+  window.addEventListener('scroll',function(){
+    if(toTop) toTop.classList.toggle('on',window.scrollY>900);
+    if(progress){ var h=document.documentElement;
+      progress.style.width=(100*h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight))+'%'; }
+  },{passive:true});
+  if(toTop) toTop.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+  var focusIdx=-1;
+  function jump(dir){ var vis=stories.filter(function(e){return !e.hidden;}); if(!vis.length)return;
+    focusIdx=Math.min(vis.length-1,Math.max(0,focusIdx+dir));
+    stories.forEach(function(e){e.classList.remove('focused');});
+    vis[focusIdx].classList.add('focused'); vis[focusIdx].scrollIntoView({block:'start'}); }
+  document.addEventListener('keydown',function(e){
+    var typing=document.activeElement===search||/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
+    if(e.key==='/'&&!typing){ e.preventDefault(); if(search)search.focus(); }
+    else if(e.key==='Escape'&&document.activeElement===search){ search.value=''; query=''; apply(); }
+    else if(!typing&&e.key==='j') jump(1);
+    else if(!typing&&e.key==='k') jump(-1);
+    else if(!typing&&e.key==='t'&&themeBtn) themeBtn.click();
+    else if(!typing&&e.key==='?'){ var d=document.getElementById('help'); if(d&&d.showModal)d.showModal(); }
   });
-
-  // Expand every story's reference list at once — reading the brief as a
-  // document is the common case; scrolling past <details> markers is not.
-  var expand = document.getElementById('expand-refs');
-  if (expand) expand.addEventListener('click', function () {
-    var open = expand.getAttribute('aria-pressed') !== 'true';
-    document.querySelectorAll('.refs').forEach(function (d) { d.open = open; });
-    expand.setAttribute('aria-pressed', String(open));
-    expand.textContent = open ? 'Collapse references' : 'Expand references';
-  });
-
-  window.addEventListener('scroll', function () {
-    if (toTop) toTop.classList.toggle('on', window.scrollY > 900);
-  }, { passive: true });
-  if (toTop) toTop.addEventListener('click', function () {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === '/' && document.activeElement !== search) {
-      e.preventDefault();
-      if (search) search.focus();
-    } else if (e.key === 'Escape' && document.activeElement === search) {
-      search.value = ''; query = '';
-      apply();
-    }
-  });
+  paintState(); apply();
 })();
 """
 
@@ -713,7 +765,7 @@ def render_web(digest: Digest) -> str:
         # The measure wrapper: without it every block sits flush against the
         # viewport edge on a phone, because the masthead and controls carry
         # their own padding but the body content does not.
-        '<div class="wrap">'
+        '<div id="progress"></div><div class="wrap">'
     )
 
     # -- masthead ---------------------------------------------------------
@@ -742,6 +794,11 @@ def render_web(digest: Digest) -> str:
         "</div></header>"
     )
 
+
+    _outlets = sorted({src for st in shown_stories for src in st.sources})
+    _outlet_options = "".join(
+        f'<option value="{_h(o)}">{_h(o)}</option>' for o in _outlets
+    )
     # -- controls ---------------------------------------------------------
     parts.append(
         '<div class="controls"><div class="controls-in">'
@@ -750,6 +807,15 @@ def render_web(digest: Digest) -> str:
         '<input class="search" id="q" type="search" autocomplete="off" '
         'placeholder="Search headlines, outlets, summaries  (press /)">'
         '<button type="button" class="chip" id="clear" hidden>Clear</button>'
+        '<button type="button" class="chip" id="theme" aria-label="Toggle dark mode">☾ Dark</button>'
+        '</div>'
+        '<div class="toolbar">'
+        f'<select id="outlet" aria-label="Filter by outlet"><option value="">All outlets</option>{_outlet_options}</select>'
+        '<button type="button" class="chip" id="major-only" aria-pressed="false">Major only</button>'
+        '<button type="button" class="chip" id="saved-only" aria-pressed="false">★ Saved</button>'
+        '<select id="sort" aria-label="Sort stories"><option value="score">Sort: importance</option>'
+        '<option value="newest">Sort: newest</option><option value="outlets">Sort: most outlets</option></select>'
+        '<span class="status">Keys: <kbd>/</kbd> search · <kbd>j</kbd>/<kbd>k</kbd> next/prev · <kbd>t</kbd> theme · <kbd>?</kbd> help</span>'
         '</div>'
         '<div class="status" id="status" role="status" aria-live="polite"></div>'
         "</div></div>"
@@ -816,6 +882,9 @@ def render_web(digest: Digest) -> str:
         "inference is machine-generated and should be verified before being acted on."
         "</footer></div>"
         '<button type="button" class="to-top" id="to-top">↑ Top</button>'
+        '<dialog id="help"><h3>Keyboard shortcuts</h3><p><kbd>/</kbd> search · <kbd>j</kbd>/<kbd>k</kbd> next/previous story · '
+        '<kbd>t</kbd> dark/light · <kbd>Esc</kbd> clear search</p>'
+        '<form method="dialog"><button class="chip">Close</button></form></dialog>'
         f"<script>{_JS}</script></body></html>"
     )
     return "".join(parts)
