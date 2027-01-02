@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 log = logging.getLogger(__name__)
-GEMINI_MODEL = os.getenv("NEWSCANNER_AI_GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.getenv("NEWSCANNER_AI_GEMINI_MODEL", "gemini-3.5-flash-lite")
 NIM_MODEL = os.getenv("NEWSCANNER_AI_NIM_MODEL", "meta/llama-3.3-70b-instruct")
 MAX_STORIES = 5
 LABEL_EN = "AI-generated, provisional — verify before acting."
