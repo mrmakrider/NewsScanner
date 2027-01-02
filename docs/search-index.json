@@ -3,6 +3,2219 @@
  "count": 1200,
  "stories": [
   {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S1",
+   "title": "القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "category": "Government & Politics",
+   "outlets": [
+    "الجريدة",
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 3,
+   "summary": "بعث حضرة صاحب السمو أمير البلاد الشيخ مشعل الأحمد الجابر الصباح حفظه الله ورعاه ببرقية تهنئة إلىالفريق أول ركن عبدالفتاح البرهان رئيس مجلس السيادة الانتقالي بجمهورية السودان الشقيقة عبر فيها سموه حفظه الله عن خالص تهانيه بمناسبة ذكرى استقلال بلاده. وبعث سمو ولي العهد الشيخ صباح خ",
+   "score": 20.559,
+   "score_components": {
+    "outlet_weight": 13.8,
+    "breadth": 5.2,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.5218,
+    "label": "moderate",
+    "components": {
+     "outlets": 0.6667,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.2181
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 3,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 6,
+    "time_spread_hours": 2.62,
+    "reasons": [
+     "3 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "6/6 distinct headline(s)",
+     "publication spread 2.6h"
+    ]
+   },
+   "entities": [
+    "Amir",
+    "Crown Prince",
+    "Prime Minister"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S2",
+   "title": "«الشؤون الاسلامية»: آخر موعد للتسجيل لأداء فريضة الحج عبر «سهل».. الثلاثاء المقبل",
+   "category": "Government & Politics",
+   "outlets": [
+    "الرأي",
+    "الأنباء",
+    "الجريدة"
+   ],
+   "outlet_count": 3,
+   "summary": "أكدت وزارة الشؤون الاسلامية اليوم الجمعة أن الساعة الـ12 من ظهر يوم الثلاثاء المقبل آخر موعد للتسجيل لأداء فريضة الحج لموسم 1448 هـ عبر التطبيق الحكومي الموحد (سهل).ودعا وكيل الوزا...",
+   "score": 17.859,
+   "score_components": {
+    "outlet_weight": 10.5,
+    "breadth": 5.2,
+    "recency": 0.6,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.5331,
+    "label": "moderate",
+    "components": {
+     "outlets": 0.6667,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.3306
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 3,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 3,
+    "time_spread_hours": 3.97,
+    "reasons": [
+     "3 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "3/3 distinct headline(s)",
+     "publication spread 4.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S3",
+   "title": "\"التحالف\": تدمير زورق حوثي مفخخ وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي",
+    "الجريدة"
+   ],
+   "outlet_count": 3,
+   "summary": "أعلن تحالف دعم الشرعية في اليمن، اليوم الجمعة، تدمير زورق مفخخ للميليشيا الحوثية الإرهابية وإحباط عمل إرهابي وشيك بجنوب البحر الأحمر. جاء ذلك في تدوينة نشرها المتحدث الرسمي باسم قوات التحالف اللواء ركن تركي المالكي على حسابه في منصة (إكس).",
+   "score": 16.059,
+   "score_components": {
+    "outlet_weight": 8.1,
+    "breadth": 5.2,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.5035,
+    "label": "moderate",
+    "components": {
+     "outlets": 0.6667,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0346
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 3,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 3,
+    "time_spread_hours": 0.42,
+    "reasons": [
+     "3 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "3/3 distinct headline(s)",
+     "publication spread 0.4h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S4",
+   "title": "الدفاعات الجوية تتصدى لهجمات صاروخية معادية",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أعلنت وزارة الدفاع القطرية أن القوات المسلحة تتصدى لهجمات جوية معادية. «الداخلية» البحرينية تنبه بوجود خطر وتدعو السكان للتوجه إلى أقرب مكان آمن منذ 32 دقيقة «الدفاع» السعودية: اعتراض وتدمير 5 صواريخ باليستية أطلقت من إيران باتجاه الخرج منذ ساعة",
+   "score": 14.589,
+   "score_components": {
+    "outlet_weight": 8.43,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4476,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.2257
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 5,
+    "time_spread_hours": 2.71,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "5/5 distinct headline(s)",
+     "publication spread 2.7h"
+    ]
+   },
+   "entities": [
+    "Ministry of Defense"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S5",
+   "title": "سمو ولي العهد يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "category": "Government & Politics",
+   "outlets": [
+    "الرأي",
+    "الأنباء"
+   ],
+   "outlet_count": 2,
+   "summary": "بعث سمو ولي العهد الشيخ صباح خالد الحمد الصباح برقية تهنئة إلى رئيس كوبا ميغيل دياز كانيل ضمنها خالص تهانيه بمناسبة ذكرى يوم التحرير لبلاده، راجيا للرئيس الكوبي موفور الصحة والعافي...",
+   "score": 13.459,
+   "score_components": {
+    "outlet_weight": 9.3,
+    "breadth": 2.6,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4404,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.154
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 5,
+    "time_spread_hours": 1.85,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "5/5 distinct headline(s)",
+     "publication spread 1.8h"
+    ]
+   },
+   "entities": [
+    "Amir",
+    "Crown Prince",
+    "Prime Minister"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S6",
+   "title": "الإمارات تعلن رصد تهديد صاروخي وتدعو السكان للبقاء في أماكن آمنة",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "ذكرت وزارة الداخلية الإماراتية اليوم السبت أن الدفاعات الجوية تتعامل مع تهديـد صاروخي، داعية الجميع إلى البقاء في مكان آمن ومتابعة التحذيرات والمستجدات على المواقــع الرسميـة. جاء ذلك في بيان للوزارة عبر حسابها الرسمي على منصة «إكس».",
+   "score": 12.264,
+   "score_components": {
+    "outlet_weight": 6.105,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4551,
+    "label": "moderate",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.3015
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 3,
+    "time_spread_hours": 3.62,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "3/3 distinct headline(s)",
+     "publication spread 3.6h"
+    ]
+   },
+   "entities": [
+    "Ministry of Interior"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S7",
+   "title": "وزارة الدفاع السعودية: اعتراض وتدمير 5 صواريخ باليستية أطلقت من إيران باتجاه \"الخرج\"",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أعلنت وزارة الدفاع السعودية فجر اليوم السبت اعتراض وتدمير خمسة صواريخ باليستية أطلقت من إيران باتجاه محافظة الخرج. جاء ذلك في تدوينة نشرتها الوزارة على حسابها في منصة التواصل الاجتماعي «إكس».",
+   "score": 11.859,
+   "score_components": {
+    "outlet_weight": 5.7,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.427,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0197
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.24,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.2h"
+    ]
+   },
+   "entities": [
+    "Ministry of Defense"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S8",
+   "title": "السعودية تدعو إلى إنهاء التصعيد بين الولايات المتحدة وإيران والعودة إلى المسار الدبلوماسي",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أكدت المملكة العربية السعودية فجر اليوم السبت أنها تتابع بقلق بالغ التصعيد الجاري حاليا بين الولايات المتحدة الأميركية والجمهورية الإسلامية الإيرانية. جاء ذلك في بيان لوزارة الخارجية السعودية دعت فيه المملكة إلى إنهاء التصعيد والعودة إلى المسار الدبلوماسي وتهيئة الظروف لاستئناف ا",
+   "score": 11.859,
+   "score_components": {
+    "outlet_weight": 5.7,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.3538,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 0.5,
+     "time_spread": 0.0384
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.46,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/2 distinct headline(s)",
+     "publication spread 0.5h"
+    ]
+   },
+   "entities": [
+    "United States"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S9",
+   "title": "البحرين تعلن التصدي لاعتداءات جوية إيرانية وتؤكد جاهزية قواتها الدفاعية",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أعلنت القيادة العامة لقوة دفاع البحرين تصدي واعتراض وتدمير منظومات الدفاع الجوي التابعة لها لعدد من الاعتداءات الجوية الإيرانية الغادرة اليوم السبت، وذلك «بإرادة صلبة وجاهزية قتالية عالية». وذكرت القيادة العامة في بيان نشرته قوة دفاع البحرين عبر حسابها الرسمي بموقع التواصل الاجتم",
+   "score": 11.259,
+   "score_components": {
+    "outlet_weight": 5.1,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4364,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.1145
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 1.37,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 1.4h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S10",
+   "title": "القوات المسلحة الأردنية: تدمير 7 صواريخ باليستية أُطلقت من إيران مستهدفة أراضي المملكة",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أعلن الجيش الأردني في بيان اليوم السبت أنه اعترض ودمر سبعة صواريخ بالستية أطلقت من إيران باتجاه أراضي المملكة، عقب شن الولايات المتحدة واسرائيل ضربات جديدة على الجمهورية الإسلامية وتأكيد الأخيرة بدء الرد عليها. ونقل البيان عن الناطق الرسمي باسم القوات المسلحة الأردنية قوله أن «ال",
+   "score": 11.258,
+   "score_components": {
+    "outlet_weight": 5.1,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0582,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4252,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.002
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.02,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Army"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S11",
+   "title": "Kuwait to Test Emergency Sirens Across the Country on January 4",
+   "category": "Government & Politics",
+   "outlets": [
+    "Times Kuwait",
+    "Kuwait Times"
+   ],
+   "outlet_count": 2,
+   "summary": "Kuwait’s General Directorate of Civil Defence has announced a nationwide test of emergency warning sirens on Monday, January 4, 2027, at 10:00 am. The exercise will cover all areas across the country and aims to assess the readiness of the emergency siren network and ensure that ",
+   "score": 10.659,
+   "score_components": {
+    "outlet_weight": 6.5,
+    "breadth": 2.6,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4996,
+    "label": "moderate",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.6667,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.2462
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1,
+     2
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 2.96,
+    "reasons": [
+     "2 independent outlet(s)",
+     "2 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 3.0h"
+    ]
+   },
+   "entities": [
+    "Civil Defence Directorate",
+    "General Directorate of Civil Defence",
+    "Jan",
+    "Ministry of Interior",
+    "Monday KUWAIT",
+    "Test Emergency Sirens Across the Country",
+    "Times Kuwait"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S12",
+   "title": "في أول تصريح بعد الضربة الأميركية.. راؤول كاسترو: كوبا قادرة على تجاوز العقبات",
+   "category": "World & Region",
+   "outlets": [
+    "الجريدة",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "حضّ الرئيس الكوبي السابق راؤول كاسترو الكوبيين على وحدة الصف مشدّدا على أن بلاده قادرة على «تجاوز كل العقبات»، وذلك في أول تصريح منذ الضربة الأميركية على هافانا.وبعد أي...",
+   "score": 10.159,
+   "score_components": {
+    "outlet_weight": 5.4,
+    "breadth": 2.6,
+    "recency": 0.6,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4708,
+    "label": "moderate",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.4583
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 5.5,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 5.5h"
+    ]
+   },
+   "entities": [
+    "United States"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S13",
+   "title": "وكيل «الداخلية» تفقد الجاهزية الأمنية في عطلة نهاية العام: اليقظة وسرعة الاستجابة وتعزيز الانتشار",
+   "category": "Security & Courts",
+   "outlets": [
+    "الجريدة",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "بتوجيهات من النائب الأول لرئيس مجلس الوزراء ووزير الداخلية الشيخ فهد اليوسف، قام وكيل وزارة الداخلية اللواء عبدالوهاب الوهيب، مساء أمس، بجولة ميدانية شملت عدداً من النقاط الأمنية في الأسواق والمجمعات التجارية والحدائق العامة، بحضور عدد من القيادات الأمنية، وذلك في إطار المتابعة ا",
+   "score": 10.159,
+   "score_components": {
+    "outlet_weight": 6.0,
+    "breadth": 2.6,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4251,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0014
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.02,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Ministry of Interior",
+    "Kuwait Cabinet"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S14",
+   "title": "Kuwait’s Military Air Defence Currently Intercepting Iranian Missile Attacks",
+   "category": "World & Region",
+   "outlets": [
+    "Arab Times",
+    "Times Kuwait"
+   ],
+   "outlet_count": 2,
+   "summary": "KUIWAIT CITY, Jan 2: Kuwait’s air defence systems are currently responding to hostile missile attacks following what the General Staff of the Army described as Iranian aggression a...",
+   "score": 10.046,
+   "score_components": {
+    "outlet_weight": 5.3,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.1459,
+    "tier1_presence": 0.0
+   },
+   "corroboration": {
+    "score": 0.4391,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.1412
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     2
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 3,
+    "time_spread_hours": 1.69,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "3/3 distinct headline(s)",
+     "publication spread 1.7h"
+    ]
+   },
+   "entities": [
+    "Army",
+    "General Staff",
+    "Jan",
+    "Military Air Defence Currently Intercepting Iranian Missile Attacks KUIWAIT CITY",
+    "Times Kuwait"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S15",
+   "title": "CENTCOM confirms ongoing major combat operations against Iran",
+   "category": "World & Region",
+   "outlets": [
+    "Times Kuwait",
+    "Arab Times"
+   ],
+   "outlet_count": 2,
+   "summary": "•⁠ ⁠US directive: CENTCOM said the operations were initiated under the direction of the US Commander-in-Chief. •⁠ ⁠Civilian warning: Iranian civilians were urged to remain indoors and stay away from IRGC facilities. The post CENTCOM confirms ongoing major combat operations agains",
+   "score": 8.759,
+   "score_components": {
+    "outlet_weight": 4.0,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.159,
+    "tier1_presence": 0.0
+   },
+   "corroboration": {
+    "score": 0.4367,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.1173
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     2
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 1.41,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 1.4h"
+    ]
+   },
+   "entities": [
+    "Iran",
+    "CENTCOM",
+    "Chief",
+    "Civilian",
+    "IRGC",
+    "Islamic Revolutionary Guard Corps",
+    "Regional",
+    "Times Kuwait",
+    "US Commander"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S16",
+   "title": "US Drops 'Mother of All Bombs' on Iran's Farsi Island",
+   "category": "World & Region",
+   "outlets": [
+    "Arab Times",
+    "Times Kuwait"
+   ],
+   "outlet_count": 2,
+   "summary": "WASHINGTON, Jan 2: US forces have struck an Iranian island targeting the presence of the Islamic Revolutionary Guard Corps (IRGC) as Washington resumed Operation Epic Fury, accordi...",
+   "score": 8.751,
+   "score_components": {
+    "outlet_weight": 4.0,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.1507,
+    "tier1_presence": 0.0
+   },
+   "corroboration": {
+    "score": 0.4319,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0691
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     2
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.83,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.8h"
+    ]
+   },
+   "entities": [
+    "Iran",
+    "American",
+    "CNN",
+    "Farsi Island WASHINGTON",
+    "IRGC",
+    "Islamic Revolutionary Guard Corps",
+    "Israeli",
+    "Jan",
+    "MOAB",
+    "Mother of All Bombs",
+    "Operation Epic Fury",
+    "Times Kuwait"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S17",
+   "title": "إطلاق صافرات الإنذار في البلاد",
+   "category": "Government & Politics",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "إطلاق صافرات الإنذار في البلاد:&nbsp;إطلاق صافرات الإنذار في",
+   "score": 8.01,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0096,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S18",
+   "title": "الكويت تدين وتستنكر بأشد العبارات تجدد العدوان الإيراني الآثم الذي استهدف البلاد",
+   "category": "Sport",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "شددت على أن استمرارها يشكل تصعيداً خطيراً يهدد الأمن والاستقرار الإقليميين أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها، بأشد العبارات، لتجدد العدوان الإيراني الآثم الذي استهدف البلاد فجر اليوم، في انتهاكٍ صارخٍ لسيادتها، وتهديدٍ مباشرٍ لأمنها واستقرارها، وخرقٍ جسيمٍ لقوا",
+   "score": 8.0,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S19",
+   "title": "الكويتي دبوس الدبوس يتوَّج بـ«نخبة بيرق المؤسس» للون الصفر في مهرجان الملك عبدالعزيز للإبل",
+   "category": "Culture & Entertainment",
+   "outlets": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "summary": "• «ندر الصفر» تؤكد سيطرة إبل الدبوس في المهرجان • سابقة تاريخية في الفرديات: المراكز الخمسة الأولى كاملة في شوطين فاز مالك الإبل الكويتي دبوس مبارك عبدالله الدبوس، بالمركز الأول في شوط «نخبة بيرق المؤسس» للون الصفر بمنقيته «ندر الصفر»، ضمن النسخة الحادية عشرة من مهرجان الملك عبدا",
+   "score": 6.651,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.6,
+    "detail": 0.0506,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S20",
+   "title": "اعتباراً من اليوم.. «الصحة» تبدأ تطبيق قرار تنظيم تداول منتجات التبغ والنيكوتين في الكويت",
+   "category": "Society & Services",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "منع البيع لمن هم دون 21 عاماً وإلزام البائع بالتحقق من عمر المشتري منع بيع منتجات التبغ والنيكوتين في البقالات والمؤسسات التعليمية والصحية والحكومية يدخل اعتبارا من اليوم الجمعة 1 يناير 2027، حيز التنفيذ القرار الوزاري رقم 237 لسنة 2026، الذي أصدره وزير الصحة د.أحمد العوضي، بشأن ",
+   "score": 6.6,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.6,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S21",
+   "title": "«الداخلية» البحرينية تنبه بوجود خطر وتدعو السكان للتوجه إلى أقرب مكان آمن",
+   "category": "Security & Courts",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "أعلنت القيادة العامة لقوة دفاع البحرين تصدي واعتراض وتدمير منظومات الدفاع الجوي التابعة لها لعدد من الاعتداءات الجوية الإيرانية الغادرة اليوم السبت، وذلك «بإرادة صلبة وجاهزية قتالية عالية». وذكرت القيادة العامة في بيان نشرته قوة دفاع البحرين عبر حسابها الرسمي بموقع التواصل الاجتم",
+   "score": 6.559,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Ministry of Interior"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S22",
+   "title": "ترامب: الهجوم على إيران لم ينته وقد نستهدف جبل الفأس",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "أكد الرئيس الأميركي دونالد ترامب أن العمليات العسكرية التي استأنفتها الولايات المتحدة ضد إيران ستستمر مهما تطلب الأمر من وقت لتدمير بنيتها العسكرية. وقال ترامب في مقابلة مع شبكة «فوكس نيوز» الإخبارية الأميركية فجر اليوم السبت إن «الهجوم على إيران لم ينته بعد وإنه لا يزال هناك الك",
+   "score": 6.559,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S23",
+   "title": "اﻟﺒﺤﺮﯾﻦ ﺗﺪﯾﻦ وﺗﺴﺘﻨﻜﺮ ﺑﺄﺷﺪ اﻟﻌﺒﺎرات اﻻﻋﺘﺪاءات اﻹﯾﺮاﻧﯿﺔ ﻋﻠﻰ أراﺿﯿﮭﺎ وﻋﻠﻰ ﻋﺪد ﻣﻦ دول ﻣﺠﻠﺲ اﻟﺘﻌﺎون",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "أﻋـﺮﺑـﺖ وزارة اﻟـﺨﺎرﺟـﯿﺔ البحرينية ﻋـﻦ إداﻧـﺔ المملكة واﺳـﺘﻨﻜﺎرھـﺎ ﺑـﺄﺷـﺪ اﻟـﻌﺒﺎرات ﻟـﻼﻋـﺘﺪاءات اﻹﯾـﺮاﻧـﯿﺔ اﻵﺛـﻤﺔ اﻟـﺘﻲ اﺳـﺘﮭﺪﻓـﺖ أراﺿـﻲ اﻟـﻤﻤﻠﻜﺔ وأراﺿـﻲ دوﻟـﺔ اﻹﻣـﺎرات اﻟـﻌﺮﺑـﯿﺔ اﻟﻤﺘﺤـﺪة واﻟـﻤﻤﻠﻜﺔ اﻟـﻌﺮﺑـﯿﺔ اﻟـﺴﻌﻮدﯾـﺔ ودوﻟـﺔ ﻗـﻄﺮ ودوﻟـﺔ اﻟـﻜﻮﯾـﺖ ﻓﺠـﺮ اﻟﺴـﺒﺖ، ﻓـﻲ اﻧـﺘﮭﺎك ﺻـﺎرخ ﻟﺴ",
+   "score": 6.2,
+   "score_components": {
+    "outlet_weight": 2.7,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "GCC"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S24",
+   "title": "\"الداخلية\" القطرية: لا إصابات أو أضرار مادية جراء الاعتداءات التي استهدفت أراضي الدولة",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "أعلنت وزارة الداخلية القطرية أن الهجمات التي استهدفت أراضي الدولة لم تسفر عن أي إصابات بشرية أو أضرار مادية في المناطق السكنية، بفضل نجاح عمليات الاعتراض والتصدي للاعتداءات. وأوضحت الوزارة، في بيان، أن نتائج المسح الميداني الأولي أكدت عدم تسجيل أي أضرار ناجمة عن الهجمات، مشيرة إل",
+   "score": 6.2,
+   "score_components": {
+    "outlet_weight": 2.7,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S25",
+   "title": "\"الدفاع السعودية\": المملكة تحتفظ بحق الرد على الاعتداء الإيراني الغاشم في الوقت والمكان المناسبين",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "صرح المتحدث الرسمي باسم وزارة الدفاع السعودية اللواء الركن تركي المالكي بأن الاعتداء الإيراني الغاشم انتهاك صارخ للقانون الدولي ومبادئ حسن الجوار ولا يمكن تبريره. وأكد اللواء المالكي في بيان نشرته وزارة الدفاع السعودية بحسابها الرسمي على منصة (إكس)، على الحقً الأصيل للمملكة في ال",
+   "score": 6.2,
+   "score_components": {
+    "outlet_weight": 2.7,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S26",
+   "title": "Central Bank issues anti-fraud framework for banks",
+   "category": "Economy & Business",
+   "outlets": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "summary": "KUWAIT: The Central Bank of Kuwait (CBK) has issued an anti-fraud framework setting out regulatory requirements that banks must follow to strengthen their ability to detect, prevent and follow up on fraud cases. In a statement on Thursday, the CBK said the framework is part of it",
+   "score": 6.059,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "CBK",
+    "Central Bank"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S27",
+   "title": "Nazaha refers suspected ministry corruption to public prosecutor",
+   "category": "Government & Politics",
+   "outlets": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "summary": "KUWAIT: The Public Anti-Corruption Authority (Nazaha) has referred a report to the public prosecutor on six incidents of suspected corruption at a service ministry. The incidents involve suspected corruption in contracts and work worth tens of millions, Nazaha said. The authority",
+   "score": 6.059,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Corruption Authority",
+    "Nazaha",
+    "Public Anti"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S28",
+   "title": "Two held with 20 kg of hashish as MoI steps up crackdown",
+   "category": "Government & Politics",
+   "outlets": [
+    "Kuwait Times"
+   ],
+   "outlet_count": 1,
+   "summary": "KUWAIT: Drug enforcement officers have arrested two suspects with about 20 kg of hashish, allegedly intended for trafficking and personal use, the Ministry of Interior said. In separate operations, police arrested a reckless driver in Mutlaa and detained 37 people in a security c",
+   "score": 6.059,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "en"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Drug",
+    "Ministry of Interior"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S29",
+   "title": "السعودية تزيد الإنفاق العسكري 2.2 % إلى 263 مليار ريال في 2027",
+   "category": "Economy & Business",
+   "outlets": [
+    "الجريدة"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 6.053,
+   "score_components": {
+    "outlet_weight": 3.9,
+    "breadth": 0.0,
+    "recency": 0.6,
+    "detail": 0.0531,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Ministry of Finance"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S30",
+   "title": "«الأرصاد»: طقس مائل للبرودة والرياح شمالية غربية .. و«العظمى»: 19",
+   "category": "Society & Services",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 6.0,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.0,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S31",
+   "title": "ترامب: الضربات الجديدة على إيران استهدفت المرشد الأعلى مجتبى خامنئي",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.959,
+   "score_components": {
+    "outlet_weight": 2.4,
+    "breadth": 0.0,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "United States"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S32",
+   "title": "«سنتكوم» تعلن استمرار العمليات القتالية واسعة النطاق ضد إيران",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "United States"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S33",
+   "title": "السلطات العراقية تعلن تعرّض مقرات للحشد الشعبي للقصف في مناطق عدة",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S34",
+   "title": "ترامب: الولايات المتحدة هاجمت إيران بالصواريخ والمسيّرات",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S35",
+   "title": "ضربات أميركية إسرائيلية على إيران ودوي انفجارات في مدن عدة",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S36",
+   "title": "عاصفة قوية تضرب فرنسا وتعرقل حركة السفر خلال رأس السنة",
+   "category": "Government & Politics",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "France"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S37",
+   "title": "«فاينانشال تايمز»: رئيس مجلس النواب الأميركي المقبل يحث على تعليق تطوير الذكاء الاصطناعي",
+   "category": "Government & Politics",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.757,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0566,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Kuwait Parliament"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S38",
+   "title": "آيزنكوت: العملية ضد إيران قد تكون مطولة",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.754,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0538,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Prime Minister"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S39",
+   "title": "72 قتيلاً حصيلة جديدة للانهيار الثلجي في كشمير",
+   "category": "Government & Politics",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.159,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 0.6,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Police"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S40",
+   "title": "مصر تجدد التزامها بمواصلة الجهود الرامية لاستعادة الأمن والاستقرار في السودان",
+   "category": "Security & Courts",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.159,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 0.6,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
    "date": "2027-01-01",
    "href": "digests/2027-01-01.html#story-S1",
    "title": "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
@@ -14949,541 +17162,6 @@
    "outlet_count": 1,
    "summary": "",
    "score": 10.655
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S1",
-   "title": "ولي العهد بحث مع وزير خارجية جزر القمر العلاقات الثنائية وقضايا الاهتمام المشترك",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الرأي",
-    "Kuwait Times",
-    "الجريدة"
-   ],
-   "outlet_count": 4,
-   "summary": "استقبل سمو ولي العهد الشيخ صباح الخالد الحمد الصباح، بقصر بيان، صباح اليوم، وزير الشؤون الخارجية والتعاون الدولي بجمهورية جزر القمر المتحدة الشقيقة مباي محمد وذلك بمناسبة زيارته للبلاد. وجرى خلال اللقاء بحث العلاقات الثنائية التي تجمع دولة الكويت وجمهورية جزر القمر المتحدة الشقيق",
-   "score": 28.534
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S2",
-   "title": "وزيرة الأشغال تبحث مع السفير الإيطالي مستجدات مشروع مستشفى الولادة الجديد",
-   "category": "Society & Services",
-   "outlets": [
-    "الأنباء",
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "استقبلت وزير الأشغال العامة الدكتورة نورة المشعان، اليوم الأربعاء، سفير الجمهورية الإيطالية لدى البلاد لورينزو موريني، يرافقه وفد من شركة «بيتساروتي» الإيطالية، المقاول المنفذ لمشروع مستشفى الولادة الجديد، حيث جرى بحث عدد من الموضوعات المتعلقة بالمشروع. وجرى اللقاء بحضور وكيل وزا",
-   "score": 22.934
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S3",
-   "title": "«الأبحاث» يطور نظاماً لتبريد المياه باستخدام الطاقة الشمسية وتقنيات النانو",
-   "category": "Society & Services",
-   "outlets": [
-    "الأنباء",
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 3,
-   "summary": "طوّر معهد الكويت للأبحاث العلمية، ممثلا بمركز أبحاث الطاقة والبناء، نظاما مبتكرا لتبريد المياه يجمع بين تقنيات الطاقة الشمسية الكهروضوئية وتقنيات الإدارة الحرارية المعززة بالجسيمات النانوية المعدنية، بهدف تعزيز كفاءة التبريد وخفض استهلاك الطاقة الكهربائية التقليدية، لا سيما في ال",
-   "score": 22.259
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S4",
-   "title": "وزير التعليم العالي: إعادة هيكلة المكاتب الثقافية الخارجية ونقل أعمالها إلى الوزارة",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 3,
-   "summary": "• وزير التعليم العالي: بدء تنفيذ خطة لإعادة هيكلتها وتحويل أعمالها إلى الوزارة • «مراجعة شاملة لرفع كفاءة المنظومة وتعزيز الحوكمة والاستغلال الأمثل للموارد» • لجنة وزارية بمشاركة رؤساء مكاتب سابقين لمباشرة التنفيذ • دمج بعض المكاتب مؤقتاً وإعادة توزيع مهامها في خطوة قد تضع مصير ا",
-   "score": 22.259
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S5",
-   "title": "الكويت وجزر القمر... اتفاقية للإعفاء من التأشيرات",
-   "category": "Government & Politics",
-   "outlets": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "التقى وزير الخارجية الشيخ جراح جابر الأحمد الصباح اليوم الأربعاء وزير الشؤون الخارجية والتعاون الدولي بجمهورية القمر المتحدة مباي محمد بمناسبة زيارته الرسمية والوفد المرافق إلى دولة الكويت....",
-   "score": 20.834
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S6",
-   "title": "من زيارة CERN إلى تأسيس نادي الفلك: طلبة ACM يوسّعون آفاقهم في الفيزياء الفلكية",
-   "category": "Society & Services",
-   "outlets": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "في إطار حرص كلية الشرق الأوسط الأمريكية على تعزيز التجربة التعليمية لطلبتها وربط المعرفة الأكاديمية بالتطبيق العملي، تواصل ACM تنفيذ المبادرات العلمية والمشروعات البحثية والأنشطة التفاعلية، بما...",
-   "score": 20.759
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S7",
-   "title": "«التقدم العلمي» ومؤسسة قطر توقّعان اتفاقية شراكة في البحث والابتكار",
-   "category": "World & Region",
-   "outlets": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "المؤسستان تعزّزان تعاونهما في أبحاث الأمراض النادرة وتبحثان فرص التعاون في تحلية المياه وقّعت مؤسسة الكويت للتقدم العلمي (KFAS) ومؤسسة قطر اتفاقية شراكة استراتيجية في مجالات التعليم والبحث والابتكار، وذلك خلال زيارة وفد مؤسسة الكويت للتقدم العلمي إلى الدوحة. وتضع الاتفاقية إطارًا",
-   "score": 20.759
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S8",
-   "title": "«الكويت... عربية» شعار لاحتفال «التربية» بلغة الضاد",
-   "category": "Society & Services",
-   "outlets": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "الدوسري: لغتنا إرث إنساني وحضاري عريق يتجدد عبر الأجيال نظم توجيه اللغة العربية في وزارة التربية، الأربعاء، احتفالاً بمناسبة اليوم العالمي للغة العربية، تحت شعار «الكويت... عربية»، على مسرح ديوان عام الوزارة، برعاية وزير التربية جلال الطبطبائي، وبحضور الوكيل المساعد للشؤون التعلي",
-   "score": 20.759
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S9",
-   "title": "كتالوج «ايكيا» 2027.. مكانك للأفكار",
-   "category": "Economy & Business",
-   "outlets": [
-    "الأنباء",
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "بعد النجاح اللافت الذي حقَّقه كتالوج 2026، والتفاعل الإيجابي الذي لاقاه، أعلنت «ايكيا الكويت» عن إطلاق كتالوجها الجديد لعام 2027، الذي يقدم تجربة «فيجيتال» متكاملة، تمزج بسلاسة بين العالمين المادي والرقمي. ويزخر الكتالوج بأفكار مُلهمة وحلول تأثيث منزلي مُبتكرة، تجمع بين التصاميم ",
-   "score": 20.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S10",
-   "title": "«المشروعات السياحية» تحتفي بيوبيلها الذهبي",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "تحتفي شركة المشروعات السياحية بمرور خمسين عاماً على تأسيسها، في مناسبة تستعيد من خلالها محطات وإنجازات أسهمت في تشكيل المشهد السياحي والترفيهي في الكويت، وترسيخ ذكريات مشتركة في وجدان أجيال متعاقبة من المواطنين والمقيمين. وفي مؤتمر صحافي، عقد الأربعاء، أعلن مسؤولو الشركة عن تنظيم",
-   "score": 20.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S11",
-   "title": "السعودية وقطر توقّعان اتفاقية للتعاون الدفاعي",
-   "category": "World & Region",
-   "outlets": [
-    "الأنباء",
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 3,
-   "summary": "أعلنت وزارة الدفاع السعودية اليوم الثلاثاء توقيع اتفاقية للتعاون في مجال الدفاع. وذكرت الوزارة في بيان أن توقيع الاتفاقية جاء خلال استقبال وزير الدفاع السعودي الأمير خالد بن سلمان نائب رئيس مجلس الوزراء ووزير الدولة لشؤون الدفاع القطري الشيخ سعود بن عبدالرحمن في الرياض.",
-   "score": 16.664
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S12",
-   "title": "NBK sponsors Rafa Nadal’s junior athletes in the Ten-Pro tournament in Mallorca & Med WTC tournament in Antalya",
-   "category": "Sport",
-   "outlets": [
-    "Arab Times",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "في إطار حرصه المستمر على دعم الشباب وتنمية المواهب الرياضية الواعدة، رعى بنك الكويت الوطني فريق الناشئين في أكاديمية رافا نادال للتنس خلال مشاركتهم في بطولتَي «Ten-Pro» بجزيرة مايوركا الإسبانية، و«Med...",
-   "score": 16.155
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S13",
-   "title": "سفيرنا في روما يؤكد التضامن مع إيطاليا خلال مراسم استقبال جثماني مواطنيْها",
-   "category": "Security & Courts",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "السفير القحطاني عزى أسرتيتهما: الاعتداء الإيراني الآثم انتهاك صارخ للقانون الدولي أكد سفير الكويت لدى إيطاليا ناصر القحطاني تضامن الكويت مع الجمهورية الإيطالية الصديقة وأسرتي الفنيين المدنيين الإيطاليين اللذين فقدا حياتهما جراء الاعتداء الإيراني الآثم على منشآت حيوية في دولة الكو",
-   "score": 15.833
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S14",
-   "title": "Kuwait juniors beat Qatar in Gulf Padel Cup opener",
-   "category": "Sport",
-   "outlets": [
-    "Arab Times",
-    "Kuwait Times",
-    "الأنباء"
-   ],
-   "outlet_count": 3,
-   "summary": "MANAMA: The 2026 Gulf Padel Cup opened on Tuesday at the World Padel Academy courts in Bahrain, with Kuwait's junior team beating Qatar 2-1 in its opening match. Kuwait won the under-14 match 2-1 and the under-16 match 2-0 but lost the under-18 match 1-2. In the masters category,",
-   "score": 15.259
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S15",
-   "title": "«القوى العاملة»: وقف العمل بالنماذج الورقية في جميع إجراءات التفتيش واعتماد النظام الآلي",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "اعتماد النظام الآلي والإخطار الإلكتروني مساراً وحيداً لتنفيذ الإجراءات وتوثيقها أعلنت الهيئة العامة للقوى العاملة وقف العمل بالنماذج الورقية في جميع إجراءات التفتيش، واعتماد النظام الآلي وتطبيق الإخطار الإلكتروني مساراً وحيداً لتنفيذها وتوثيقها. وأكدت الهيئة أن التعميم يلزم المفت",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S16",
-   "title": "بالفيديو.. بيبي اليوسف: 2657 أسرة استفادت من المساكن المؤجرة في الصليبية وتيماء",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "• بيبي اليوسف: توزيع نحو 300 مسكن ضمن القرعة الـ14 ووصول التوزيعات إلى طلبات 2023 • 5 آلاف مواطنة حدّثن بياناتهن خلال المهلة المحددة وإلغاء طلبات غير المحدثات • كشوف ميدانية للتأكد من إشغال المساكن.. ورفع المساكن المتهالكة إلى الوزير لاتخاذ إجراءات هدامها أعلنت رئيسة لجنة إسكان ا",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S17",
-   "title": "اختيار باحثة كويتية لعضوية لجنة صياغة قرارات الاتحاد الدولي لجمعيات الصليب الأحمر والهلال الأحمر",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "أعلنت جمعية الهلال الأحمر الكويتي، اليوم الأربعاء، اختيار الباحثة في العلاقات الدولية بالجمعية فاطمة الدخيل عضوا في لجنة صياغة قرارات الدورة الـ25 للجمعية العامة للاتحاد الدولي لجمعيات الصليب الأحمر والهلال الأحمر ممثلة للشباب عن منطقة آسيا والمحيط الهادئ. وقالت الجمعية في بيان ص",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S18",
-   "title": "«المعلومات المدنية»: استئناف خدمة مركز الاتصال",
-   "category": "Security & Courts",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "أعلنت الهيئة العامة للمعلومات المدنية عن استئناف خدمة مركز الاتصال وإعادة استقبال المكالمات مجدداً عبر الرقم 1889988، وذلك بعد توقف الخدمة. سمو ولي العهد يستقبل وزير الشؤون الخارجية بـ«جزر القمر» منذ 23 دقيقة الكويت تودّع جثماني الفنيين الإيطاليين فقيدَي العدوان الإيراني الغاشم م",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S19",
-   "title": "كلية مبارك العبدلله للقيادة والأركان تختتم دورة تأهيل القيادات للمستوى الإستراتيجي 7",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "اختتمت كلية مبارك العبدلله للقيادة والأركان المشتركة دورة تأهيل القيادات للمستوى الإستراتيجي (7) برعاية وحضور رئيس الأركان العامة للجيش الفريق الركن خالد الشريعان. نائب رئيس الوزراء الأرميني: توسيع التعاون مع الكويت في مختلف القطاعات منذ 35 دقيقة «المعلومات المدنية» تعيد خدمة مرك",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S20",
-   "title": "«السكنية»: 3 خدمات لبدل الإيجار متاحة إلكترونياً عبر تطبيق «سهل»",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "أشارت المؤسسة العامة للرعاية السكنية إلى أن خدمات بدل الإيجار متاحة إلكترونياً عبر تطبيق سهل الحكومي. «الأبحاث» يطوّر نظاما مبتكرا لتبريد المياه باستخدام الطاقة الشمسية وتقنيات النانو منذ 49 دقيقة «القوى العاملة»: إجراءات إدارتي التفتيش واستقدام العمالة المنزلية آلية حصراً منذ سا",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S21",
-   "title": "رئيس المجلس الأعلى للقضاء: تشكيل هيئة توحيد المبادئ بـ «التمييز»",
-   "category": "Security & Courts",
-   "outlets": [
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "• إرساء مبدأ توحيد المبادئ وتعزيز استقرارها وتكريس وحدة الاجتهاد القضائي أصدر رئيس المجلس الأعلى للقضاء رئيس محكمة التمييز المستشار الأول هاني الحمدان اليوم الأربعاء قرارا بتشكيل هيئة توحيد المبادئ بمحكمة التمييز متضمنا تحديد اختصاصاتها وإجراءات الإحالة والعرض عليها وانعقادها وال",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S22",
-   "title": "اليوسف: أمن دول «التعاون» مترابط",
-   "category": "Security & Courts",
-   "outlets": [
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "• «يوم الاتحاد الإماراتي محطة تاريخية في مسيرة التلاحم الخليجي» • «تكاتف دول الخليج وأخوّتها أساس أمنها وتطورها وازدهارها» أكد النائب الأول لرئيس مجلس الوزراء وزير الداخلية الشيخ فهد اليوسف أن عيد الاتحاد لدولة الإمارات العربية المتحدة ليس يوماً عابراً، بل يمثل محطة تاريخية في مس",
-   "score": 15.159
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S23",
-   "title": "النائب الأول: نعتز بعمق العلاقات والروابط الأخوية المتينة بين الكويت والإمارات",
-   "category": "World & Region",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "بعث النائب الأول لرئيس مجلس الوزراء ووزير الداخلية الشيخ فهد يوسف سعود الصباح برقية تهنئة إلى نائب رئيس مجلس الوزراء ووزير الداخلية بدولة الإمارات العربية المتحدة الفريق الشيخ سيف بن زايد آل نهيان بمناسبة الذكرى الـ55 لعيد الاتحاد. «السكنية»: خدمات بدل الإيجار عبر «سهل» منذ 18 دق",
-   "score": 15.158
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S24",
-   "title": "نائب رئيس وزراء أرمينيا: أهمية توسيع آفاق التعاون مع الكويت بمختلف القطاعات",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "أشاد نائب رئيس وزراء أرمينيا مهر غريغوريان بتطور مستوى العلاقات مع دولة الكويت، مشددا على أهمية توسيع آفاق التعاون بين البلدين في مختلف القطاعات. «المعلومات المدنية» تعيد خدمة مركز الاتصال واستقبال المكالمات منذ 16 دقيقة سمو ولي العهد يستقبل وزير الشؤون الخارجية بـ«جزر القمر» منذ",
-   "score": 15.158
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S25",
-   "title": "الحرس الوطني عقد محاضرة حول السياسة الخارجية الكويتية",
-   "category": "Government & Politics",
-   "outlets": [
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "بحضور المعاون للشؤون المالية وإدارة الموارد، اللواء رياض طواري، وعدد من القادة والضباط، نظّم مركز إعداد القادة في الحرس الوطني، بالتعاون مع معهد سعود الناصر الدبلوماسي، محاضرة وحلقة نقاشية بعنوان «سياسة الكويت الخارجية في ظل التطورات الإقليمية والدولية المعاصرة»، قدمها مساعد وزير",
-   "score": 15.157
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S26",
-   "title": "الإمارات تقرر الانسحاب من المجموعة الرباعية في شأن السودان بأثر فوري",
-   "category": "World & Region",
-   "outlets": [
-    "الرأي",
-    "الأنباء",
-    "الجريدة"
-   ],
-   "outlet_count": 3,
-   "summary": "أكدت دعمها الكامل وغير المشروط لكل جهد إقليمي ودولي يرمي إلى إنهاء النزاع أبلغت وزارة الخارجية الإماراتية، اليوم الأربعاء، كل من الولايات المتحدة الأمريكية والمملكة العربية السعودية وجمهورية مصر العربية بقرار دولة الإمارات الانسحاب من المجموعة الرباعية بشأن السودان، وذلك بأثر فور",
-   "score": 14.867
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S27",
-   "title": "رئيس الوزراء يستقبل سفراء عُمان وتركيا والتشيك",
-   "category": "Government & Politics",
-   "outlets": [
-    "الرأي",
-    "الأنباء"
-   ],
-   "outlet_count": 2,
-   "summary": "استقبل سمو رئيس مجلس الوزراء الشيخ أحمد عبدالله الأحمد الصباح، في قصر بيان الأربعاء، سفير سلطنة عُمان الشقيقة لدى البلاد علي بن أحمد الشنفري، وسفير جمهورية تركيا الصديقة جان أوغوز، كلاً على حدة، وذلك بمناسبة تسلمهما مهام عملهما في البلاد. واستقبل سموه، سفير جمهورية التشيك الصديقة",
-   "score": 14.334
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S28",
-   "title": "الكويت تودّع جثماني الفنيين الإيطاليين فقيدَي العدوان الإيراني الغاشم",
-   "category": "World & Region",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "ودعت الكويت، اليوم الأربعاء، جثماني الفنيين الإيطاليين المدنيين اللذين فقدا حياتهما جراء العدوان الإيراني الغاشم الذي استهدف منشأة حيوية الأسبوع الماضي. وأعرب وكيل وزارة الدفاع الشيخ الدكتور عبدالله مشعل الصباح في تصريح صحافي عقب حضوره مراسم الوداع عن التضامن مع أسرتي الفقيدين وم",
-   "score": 13.759
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S29",
-   "title": "«الأرصاد» تحذر: رياح نشطة وأمطار رعدية",
-   "category": "Government & Politics",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.759
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S30",
-   "title": "«بوبيان» الأعلى في كمية الأمطار",
-   "category": "Government & Politics",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.659
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S31",
-   "title": "«مناظرات الجامعة الأسترالية» يتوّج بلقب بطولة الكويت الوطنية العاشرة للمناظرات",
-   "category": "Society & Services",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.659
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S32",
-   "title": "الأمير يهنّئ لاو بالعيد الوطني",
-   "category": "Government & Politics",
-   "outlets": [
-    "الرأي",
-    "الأنباء"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.659
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S33",
-   "title": "الكويت: تدمير القرى اللبنانية وتهجير سكانها عقاب جماعي",
-   "category": "World & Region",
-   "outlets": [
-    "الرأي",
-    "الأنباء"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.659
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S34",
-   "title": "«المباني» تحصد جائزتين عن «أڤنتورا» و«الأڤنيوز- الرياض»",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S35",
-   "title": "44 % نمواً بأرباح «الأهلي الكويتي - مصر» إلى 4.9 مليار جنيه خلال 9 أشهر",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S36",
-   "title": "«برقان» يحصد «تقدير النخبة للجودة الرفيعة» من «جي بي مورغان» لعام 2025",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S37",
-   "title": "«زين الكويت» تُعزّز جهود العمل المناخي عبر الابتكار المسؤول في شبكتها",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S38",
-   "title": "«صناعات الغانم» تفتتح 3 معارض في شمال الكويت",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S39",
-   "title": "«بوبيان» يقدّم تجارب مميزة بحملته «Boubyan Xperience»",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
-  },
-  {
-   "date": "2026-12-03",
-   "href": "digests/2026-12-03.html#story-S40",
-   "title": "«بيت التمويل» يحصد اعترافاً من «CIPS» لنجاحه بتطوير منظومة المشتريات المؤسسية",
-   "category": "Economy & Business",
-   "outlets": [
-    "الرأي",
-    "الجريدة"
-   ],
-   "outlet_count": 2,
-   "summary": "",
-   "score": 13.059
   }
  ]
 }

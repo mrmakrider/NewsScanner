@@ -23,7 +23,15 @@
     "baseline_rate": 0.43,
     "ratio": 1.84,
     "direction": "rising"
-   }
+   },
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "subject_stories_today": 0,
+     "probability": 0.57
+    }
+   ],
+   "current_probability": 0.57
   },
   {
    "id": "0d694791818106ec",
@@ -126,7 +134,15 @@
     "baseline_rate": 0.0,
     "ratio": null,
     "direction": "new"
-   }
+   },
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "subject_stories_today": 0,
+     "probability": 0.577
+    }
+   ],
+   "current_probability": 0.577
   },
   {
    "id": "206f0bc1ca7821ef",
@@ -151,7 +167,15 @@
     "baseline_rate": 0.0,
     "ratio": null,
     "direction": "new"
-   }
+   },
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "subject_stories_today": 0,
+     "probability": 0.577
+    }
+   ],
+   "current_probability": 0.577
   },
   {
    "id": "2346634e82304534",
@@ -280,7 +304,15 @@
     "baseline_rate": 0.07,
     "ratio": 3.89,
     "direction": "rising"
-   }
+   },
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "subject_stories_today": 3,
+     "probability": 0.712
+    }
+   ],
+   "current_probability": 0.712
   },
   {
    "id": "4b6a7a7fef970b4a",
@@ -461,7 +493,15 @@
     "baseline_rate": 4.21,
     "ratio": 1.4,
     "direction": "stable"
-   }
+   },
+   "revisions": [
+    {
+     "date": "2027-01-02",
+     "subject_stories_today": 9,
+     "probability": 0.681
+    }
+   ],
+   "current_probability": 0.681
   },
   {
    "id": "b4f35aa10523c340",
@@ -508,6 +548,596 @@
     "drivers": {
      "corroboration": 0.3,
      "corroboration_known": false,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "0419a42028a1e342",
+   "made_on": "2027-01-02",
+   "subject": "«التحالف»: تدمير زورق مفخخ للميليشيا الحوثية وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: «التحالف»: تدمير زورق مفخخ للميليشيا الحوثية وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "probability": 0.242,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.5,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "20c9a074bf931a8b",
+   "made_on": "2027-01-02",
+   "subject": "سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "probability": 0.211,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.44,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "231898b5be7d7a53",
+   "made_on": "2027-01-02",
+   "subject": "«الشؤون الإسلامية»: الثلاثاء المقبل (5 يناير).. آخر موعد للتسجيل للحج 1448 هـ عب",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: «الشؤون الإسلامية»: الثلاثاء المقبل (5 يناير).. آخر موعد للتسجيل للحج 1448 هـ عب",
+   "probability": 0.541,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.53,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "26dde54118a3f905",
+   "made_on": "2027-01-02",
+   "subject": "القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "probability": 0.529,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.52,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "4710065751669e92",
+   "made_on": "2027-01-02",
+   "subject": "سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "probability": 0.512,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.44,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "4dd4a27bdfa253bc",
+   "made_on": "2027-01-02",
+   "subject": "«الشؤون الإسلامية»: الثلاثاء المقبل (5 يناير).. آخر موعد للتسجيل للحج 1448 هـ عب",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: «الشؤون الإسلامية»: الثلاثاء المقبل (5 يناير).. آخر موعد للتسجيل للحج 1448 هـ عب",
+   "probability": 0.222,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.53,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "5c6cc6ad48b51217",
+   "made_on": "2027-01-02",
+   "subject": "Jan",
+   "kind": "entity_coverage",
+   "statement": "Jan appears in >= 17 stories over the next 7 days",
+   "probability": 0.63,
+   "threshold_stories": 17,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Jan will keep being reported (at least 17 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Jan (على الأقل 17 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.65,
+    "recent_rate": 4.0,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
+   }
+  },
+  {
+   "id": "62590b06dbdafac2",
+   "made_on": "2027-01-02",
+   "subject": "Ukraine",
+   "kind": "entity_coverage",
+   "statement": "Ukraine appears in >= 8 stories over the next 7 days",
+   "probability": 0.657,
+   "threshold_stories": 8,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Ukraine will keep being reported (at least 8 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Ukraine (على الأقل 8 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.704,
+    "recent_rate": 1.67,
+    "baseline_rate": 0.36,
+    "ratio": 3.16,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "6321150851d52e7e",
+   "made_on": "2027-01-02",
+   "subject": "New Year",
+   "kind": "entity_coverage",
+   "statement": "New Year appears in >= 9 stories over the next 7 days",
+   "probability": 0.675,
+   "threshold_stories": 9,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "New Year will keep being reported (at least 9 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن New Year (على الأقل 9 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.74,
+    "recent_rate": 2.0,
+    "baseline_rate": 0.07,
+    "ratio": 7.0,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "636e555852441b6c",
+   "made_on": "2027-01-02",
+   "subject": "Iran",
+   "kind": "entity_coverage",
+   "statement": "Iran appears in >= 20 stories over the next 7 days",
+   "probability": 0.618,
+   "threshold_stories": 20,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Iran will keep being reported (at least 20 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Iran (على الأقل 20 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.626,
+    "recent_rate": 4.67,
+    "baseline_rate": 2.57,
+    "ratio": 1.74,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "640ba33db40252b0",
+   "made_on": "2027-01-02",
+   "subject": "«الدفاع» القطرية: القوات المسلحة تتصدى لهجمات جوية معادية",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: «الدفاع» القطرية: القوات المسلحة تتصدى لهجمات جوية معادية",
+   "probability": 0.221,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.45,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "7420b78ef81fca85",
+   "made_on": "2027-01-02",
+   "subject": "Times Kuwait",
+   "kind": "entity_coverage",
+   "statement": "Times Kuwait appears in >= 12 stories over the next 7 days",
+   "probability": 0.63,
+   "threshold_stories": 12,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Times Kuwait will keep being reported (at least 12 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Times Kuwait (على الأقل 12 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.65,
+    "recent_rate": 2.67,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
+   }
+  },
+  {
+   "id": "82b403f4c4e0174d",
+   "made_on": "2027-01-02",
+   "subject": "«الدفاع» القطرية: القوات المسلحة تتصدى لهجمات جوية معادية",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: «الدفاع» القطرية: القوات المسلحة تتصدى لهجمات جوية معادية",
+   "probability": 0.524,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.45,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "82e9eb5021146bde",
+   "made_on": "2027-01-02",
+   "subject": "سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
+   "probability": 0.277,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.44,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "94e395045c812c20",
+   "made_on": "2027-01-02",
+   "subject": "القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "probability": 0.195,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.52,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "9b91e19623848e33",
+   "made_on": "2027-01-02",
+   "subject": "American",
+   "kind": "entity_coverage",
+   "statement": "American appears in >= 3 stories over the next 7 days",
+   "probability": 0.653,
+   "threshold_stories": 3,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "American will keep being reported (at least 3 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن American (على الأقل 3 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.695,
+    "recent_rate": 0.67,
+    "baseline_rate": 0.07,
+    "ratio": 2.85,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "ab7955860b9733d2",
+   "made_on": "2027-01-02",
+   "subject": "القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
+   "probability": 0.276,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.52,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "c78204640393499d",
+   "made_on": "2027-01-02",
+   "subject": "«الدفاع» القطرية: القوات المسلحة تتصدى لهجمات جوية معادية",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: «الدفاع» القطرية: القوات المسلحة تتصدى لهجمات جوية معادية",
+   "probability": 0.255,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.45,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "dc463dbe6a9e35ec",
+   "made_on": "2027-01-02",
+   "subject": "Ministry of Interior",
+   "kind": "entity_coverage",
+   "statement": "Ministry of Interior appears in >= 8 stories over the next 7 days",
+   "probability": 0.666,
+   "threshold_stories": 8,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Ministry of Interior will keep being reported (at least 8 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Ministry of Interior (على الأقل 8 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.722,
+    "recent_rate": 1.67,
+    "baseline_rate": 0.21,
+    "ratio": 4.13,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "e4797b2ea5219056",
+   "made_on": "2027-01-02",
+   "subject": "«الشؤون الإسلامية»: الثلاثاء المقبل (5 يناير).. آخر موعد للتسجيل للحج 1448 هـ عب",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: «الشؤون الإسلامية»: الثلاثاء المقبل (5 يناير).. آخر موعد للتسجيل للحج 1448 هـ عب",
+   "probability": 0.237,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.53,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "e98d40b530e79475",
+   "made_on": "2027-01-02",
+   "subject": "IRGC",
+   "kind": "entity_coverage",
+   "statement": "IRGC appears in >= 5 stories over the next 7 days",
+   "probability": 0.665,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "IRGC will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن IRGC (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.719,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.07,
+    "ratio": 3.89,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "ec7a90082955747a",
+   "made_on": "2027-01-02",
+   "subject": "«التحالف»: تدمير زورق مفخخ للميليشيا الحوثية وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: «التحالف»: تدمير زورق مفخخ للميليشيا الحوثية وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "probability": 0.538,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.5,
+     "corroboration_known": true,
+     "outlet_breadth": 0.6,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "ecdee4a3ab34a37d",
+   "made_on": "2027-01-02",
+   "subject": "«التحالف»: تدمير زورق مفخخ للميليشيا الحوثية وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: «التحالف»: تدمير زورق مفخخ للميليشيا الحوثية وإحباط عمل إرهابي جنوب البحر الأحمر",
+   "probability": 0.22,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.5,
+     "corroboration_known": true,
      "outlet_breadth": 0.6,
      "entity_velocity_ratio": 1.0,
      "framing_uncertainty": 0,
