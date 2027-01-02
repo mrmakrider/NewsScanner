@@ -814,6 +814,31 @@
    }
   },
   {
+   "id": "60b8380e721fdcb1",
+   "made_on": "2027-01-02",
+   "subject": "Prime Minister",
+   "kind": "entity_coverage",
+   "statement": "Prime Minister appears in >= 9 stories over the next 7 days",
+   "probability": 0.626,
+   "threshold_stories": 9,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Prime Minister will keep being reported (at least 9 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Prime Minister (على الأقل 9 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.642,
+    "recent_rate": 2.0,
+    "baseline_rate": 0.93,
+    "ratio": 1.91,
+    "direction": "rising"
+   }
+  },
+  {
    "id": "62590b06dbdafac2",
    "made_on": "2027-01-02",
    "subject": "Ukraine",
@@ -1018,6 +1043,31 @@
    }
   },
   {
+   "id": "878d9fefaff931d7",
+   "made_on": "2027-01-02",
+   "subject": "Iran",
+   "kind": "entity_coverage",
+   "statement": "Iran appears in >= 24 stories over the next 7 days",
+   "probability": 0.634,
+   "threshold_stories": 24,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Iran will keep being reported (at least 24 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Iran (على الأقل 24 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.658,
+    "recent_rate": 5.67,
+    "baseline_rate": 2.57,
+    "ratio": 2.1,
+    "direction": "rising"
+   }
+  },
+  {
    "id": "87b23e3abeb48157",
    "made_on": "2027-01-02",
    "subject": "IRGC",
@@ -1040,6 +1090,31 @@
     "baseline_rate": 0.07,
     "ratio": 2.85,
     "direction": "rising"
+   }
+  },
+  {
+   "id": "912c610c2df5d123",
+   "made_on": "2027-01-02",
+   "subject": "Islamic Revolutionary Guard Corps",
+   "kind": "entity_coverage",
+   "statement": "Islamic Revolutionary Guard Corps appears in >= 6 stories over the next 7 days",
+   "probability": 0.63,
+   "threshold_stories": 6,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Islamic Revolutionary Guard Corps will keep being reported (at least 6 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Islamic Revolutionary Guard Corps (على الأقل 6 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.65,
+    "recent_rate": 1.33,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
    }
   },
   {
@@ -1145,6 +1220,31 @@
    }
   },
   {
+   "id": "b570b54ebb208fb8",
+   "made_on": "2027-01-02",
+   "subject": "Israel",
+   "kind": "entity_coverage",
+   "statement": "Israel appears in >= 6 stories over the next 7 days",
+   "probability": 0.67,
+   "threshold_stories": 6,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Israel will keep being reported (at least 6 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Israel (على الأقل 6 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.73,
+    "recent_rate": 1.33,
+    "baseline_rate": 0.07,
+    "ratio": 4.93,
+    "direction": "rising"
+   }
+  },
+  {
    "id": "b978f911c31ca8d0",
    "made_on": "2027-01-02",
    "subject": "Iran",
@@ -1193,6 +1293,31 @@
      "framing_uncertainty": 0,
      "framing_alarm_urgency": 0
     }
+   }
+  },
+  {
+   "id": "cb0351087ab03715",
+   "made_on": "2027-01-02",
+   "subject": "Jan",
+   "kind": "entity_coverage",
+   "statement": "Jan appears in >= 21 stories over the next 7 days",
+   "probability": 0.63,
+   "threshold_stories": 21,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Jan will keep being reported (at least 21 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Jan (على الأقل 21 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.65,
+    "recent_rate": 5.0,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
    }
   },
   {
@@ -1293,6 +1418,31 @@
     "recent_rate": 1.0,
     "baseline_rate": 0.07,
     "ratio": 3.89,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "ec6b899d6f053121",
+   "made_on": "2027-01-02",
+   "subject": "United Nations",
+   "kind": "entity_coverage",
+   "statement": "United Nations appears in >= 6 stories over the next 7 days",
+   "probability": 0.648,
+   "threshold_stories": 6,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "United Nations will keep being reported (at least 6 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن United Nations (على الأقل 6 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.686,
+    "recent_rate": 1.33,
+    "baseline_rate": 0.36,
+    "ratio": 2.61,
     "direction": "rising"
    }
   },

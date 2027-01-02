@@ -73,9 +73,9 @@
    ],
    "outlet_count": 3,
    "summary": "أكدت وزارة الشؤون الاسلامية اليوم الجمعة أن الساعة الـ12 من ظهر يوم الثلاثاء المقبل آخر موعد للتسجيل لأداء فريضة الحج لموسم 1448 هـ عبر التطبيق الحكومي الموحد (سهل).ودعا وكيل الوزا...",
-   "score": 19.359,
+   "score": 17.859,
    "score_components": {
-    "outlet_weight": 12.0,
+    "outlet_weight": 10.5,
     "breadth": 5.2,
     "recency": 0.6,
     "detail": 0.0586,
@@ -236,9 +236,9 @@
    ],
    "outlet_count": 2,
    "summary": "أعربت وزارة الخارجية عن إدانة دولة الكويت واستنكارها بأشد العبارات لتجدد العدوان الإيراني الآثم الذي استهدف البلاد فجر اليوم، في انتهاك صارخ لسيادتها، وتهديد مباشر لأمنها واستقرارها، وخرق جسيم لقواعد القانون الدولي وميثاق الأمم المتحدة وقرار مجلس الأمن رقم 2817. وشددت الوزارة على",
-   "score": 15.159,
+   "score": 13.659,
    "score_components": {
-    "outlet_weight": 9.0,
+    "outlet_weight": 7.5,
     "breadth": 2.6,
     "recency": 2.0,
     "detail": 0.0586,
@@ -398,6 +398,171 @@
   {
    "date": "2027-01-02",
    "href": "digests/2027-01-02.html#story-S8",
+   "title": "السعودية تدعو إلى إنهاء التصعيد بين الولايات المتحدة وإيران والعودة إلى المسار الدبلوماسي",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أكدت المملكة العربية السعودية فجر اليوم السبت أنها تتابع بقلق بالغ التصعيد الجاري حاليا بين الولايات المتحدة الأميركية والجمهورية الإسلامية الإيرانية. جاء ذلك في بيان لوزارة الخارجية السعودية دعت فيه المملكة إلى إنهاء التصعيد والعودة إلى المسار الدبلوماسي وتهيئة الظروف لاستئناف ا",
+   "score": 11.859,
+   "score_components": {
+    "outlet_weight": 5.7,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.3994,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 0.5,
+     "time_spread": 0.4936
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 5.92,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/2 distinct headline(s)",
+     "publication spread 5.9h"
+    ]
+   },
+   "entities": [
+    "United States"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S9",
+   "title": "البديوي يدين الاعتداءات الإيرانية على دول الخليج ويؤكد أن أمن دول مجلس التعاون كلٌّ لا يتجزأ",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "دان الأمين العام لمجلس التعاون لدول الخليج العربية جاسم البديوي، بأشد عبارات الإدانة والاستنكار، الاعتداءات الإيرانية الغاشمة التي طالت دول مجلس التعاون، مؤكداً أن هذا العدوان الآثم يمثل انتهاكا صارخا لسيادة دول المجلس، واستهتارا مرفوضا بأرواح المدنيين وسلامتهم، وتحديا سافرا للقا",
+   "score": 11.859,
+   "score_components": {
+    "outlet_weight": 5.7,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4253,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0031
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.04,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "GCC"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S10",
+   "title": "المكتب الإعلامي لحكومة دبي: وفاة شخص وإصابة آخرين إثر سقوط شظايا على مبنى بمنطقة ند الشبا",
+   "category": "World & Region",
+   "outlets": [
+    "الأنباء",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "أعلنت وكالة الأنباء الإماراتية «وام» اليوم السبت أن الجهات المختصة في دبي تعاملت مع حادث محدود إثر سقوط شظايا على مبنى في منطقة ند الشبا، ناجم عن عملية اعتراض ناجحة للدفاعات الجوية. وقالت الوكالة إن الحادث أسفر عن وفاة شخص من الجنسية الهندية، وإصابة شخصين آخرين، وقد قُدّمت لهما ا",
+   "score": 11.859,
+   "score_components": {
+    "outlet_weight": 5.7,
+    "breadth": 2.6,
+    "recency": 2.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4307,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.057
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.68,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.7h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S11",
    "title": "البحرين تعلن التصدي لاعتداءات جوية إيرانية وتؤكد جاهزية قواتها الدفاعية",
    "category": "World & Region",
    "outlets": [
@@ -450,7 +615,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S9",
+   "href": "digests/2027-01-02.html#story-S12",
    "title": "القوات المسلحة الأردنية: تدمير 7 صواريخ باليستية أُطلقت من إيران مستهدفة أراضي المملكة",
    "category": "World & Region",
    "outlets": [
@@ -506,64 +671,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S10",
-   "title": "وكيل «الداخلية» تفقد الجاهزية الأمنية في عطلة نهاية العام: اليقظة وسرعة الاستجابة وتعزيز الانتشار",
-   "category": "Security & Courts",
-   "outlets": [
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "بتوجيهات من النائب الأول لرئيس مجلس الوزراء ووزير الداخلية الشيخ فهد اليوسف، قام وكيل وزارة الداخلية اللواء عبدالوهاب الوهيب، مساء أمس، بجولة ميدانية شملت عدداً من النقاط الأمنية في الأسواق والمجمعات التجارية والحدائق العامة، بحضور عدد من القيادات الأمنية، وذلك في إطار المتابعة ا",
-   "score": 11.659,
-   "score_components": {
-    "outlet_weight": 7.5,
-    "breadth": 2.6,
-    "recency": 0.0,
-    "detail": 0.0586,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.4251,
-    "label": "limited",
-    "components": {
-     "outlets": 0.5,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 1.0,
-     "time_spread": 0.0014
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 2,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 2,
-    "time_spread_hours": 0.02,
-    "reasons": [
-     "2 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "2/2 distinct headline(s)",
-     "publication spread 0.0h"
-    ]
-   },
-   "entities": [
-    "Ministry of Interior",
-    "Kuwait Cabinet"
-   ]
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S11",
+   "href": "digests/2027-01-02.html#story-S13",
    "title": "وزارة الدفاع السعودية: اعتراض وتدمير 5 صواريخ باليستية أطلقت من إيران باتجاه \"الخرج\"",
    "category": "World & Region",
    "outlets": [
@@ -572,9 +680,9 @@
    ],
    "outlet_count": 2,
    "summary": "أعلنت وزارة الدفاع السعودية فجر اليوم السبت اعتراض وتدمير خمسة صواريخ باليستية أطلقت من إيران باتجاه محافظة الخرج. جاء ذلك في تدوينة نشرتها الوزارة على حسابها في منصة التواصل الاجتماعي «إكس». الإمارات: وفاة شخص وإصابة اثنين إثر سقوط شظايا على مبنى في منطقة ند الشبا منذ 47 دقيقة «",
-   "score": 11.059,
+   "score": 10.459,
    "score_components": {
-    "outlet_weight": 5.7,
+    "outlet_weight": 5.1,
     "breadth": 2.6,
     "recency": 1.2,
     "detail": 0.0586,
@@ -616,115 +724,6 @@
    "entities": [
     "Ministry of Defense"
    ]
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S12",
-   "title": "السعودية تدعو إلى إنهاء التصعيد بين الولايات المتحدة وإيران والعودة إلى المسار الدبلوماسي",
-   "category": "World & Region",
-   "outlets": [
-    "الأنباء",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "أكدت المملكة العربية السعودية فجر اليوم السبت أنها تتابع بقلق بالغ التصعيد الجاري حاليا بين الولايات المتحدة الأميركية والجمهورية الإسلامية الإيرانية. جاء ذلك في بيان لوزارة الخارجية السعودية دعت فيه المملكة إلى إنهاء التصعيد والعودة إلى المسار الدبلوماسي وتهيئة الظروف لاستئناف ا",
-   "score": 11.059,
-   "score_components": {
-    "outlet_weight": 5.7,
-    "breadth": 2.6,
-    "recency": 1.2,
-    "detail": 0.0586,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.3538,
-    "label": "limited",
-    "components": {
-     "outlets": 0.5,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 0.5,
-     "time_spread": 0.0384
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 2,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 1,
-    "time_spread_hours": 0.46,
-    "reasons": [
-     "2 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "1/2 distinct headline(s)",
-     "publication spread 0.5h"
-    ]
-   },
-   "entities": [
-    "United States"
-   ]
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S13",
-   "title": "ضربات أميركية إسرائيلية على إيران ودوي انفجارات في مدن عدة",
-   "category": "World & Region",
-   "outlets": [
-    "الجريدة",
-    "الرأي"
-   ],
-   "outlet_count": 2,
-   "summary": "دوت انفجارات في مدن إيرانية عدة أبرزها طهران ومشهد وأصفهان بعيد منتصف ليل الجمعة إلى السبت بالتوقيت المحلي، مع تأكيد وسائل إعلام أميركية بأن الولايات المتحدة وإسرائيل بدأتا بشنّ ضربات جديدة على إيران. وأفاد التلفزيون الرسمي بسماع دوي انفجارات في أنحاء عدة من إيران. وبدأت الحرب في",
-   "score": 10.759,
-   "score_components": {
-    "outlet_weight": 5.4,
-    "breadth": 2.6,
-    "recency": 1.2,
-    "detail": 0.0586,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.3572,
-    "label": "limited",
-    "components": {
-     "outlets": 0.5,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 0.5,
-     "time_spread": 0.0722
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 2,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 1,
-    "time_spread_hours": 0.87,
-    "reasons": [
-     "2 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "1/2 distinct headline(s)",
-     "publication spread 0.9h"
-    ]
-   }
   },
   {
    "date": "2027-01-02",
@@ -785,6 +784,63 @@
   {
    "date": "2027-01-02",
    "href": "digests/2027-01-02.html#story-S15",
+   "title": "وكيل «الداخلية» تفقد الجاهزية الأمنية في عطلة نهاية العام: اليقظة وسرعة الاستجابة وتعزيز الانتشار",
+   "category": "Security & Courts",
+   "outlets": [
+    "الجريدة",
+    "الرأي"
+   ],
+   "outlet_count": 2,
+   "summary": "بتوجيهات من النائب الأول لرئيس مجلس الوزراء ووزير الداخلية الشيخ فهد اليوسف، قام وكيل وزارة الداخلية اللواء عبدالوهاب الوهيب، مساء أمس، بجولة ميدانية شملت عدداً من النقاط الأمنية في الأسواق والمجمعات التجارية والحدائق العامة، بحضور عدد من القيادات الأمنية، وذلك في إطار المتابعة ا",
+   "score": 10.159,
+   "score_components": {
+    "outlet_weight": 6.0,
+    "breadth": 2.6,
+    "recency": 0.0,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.4251,
+    "label": "limited",
+    "components": {
+     "outlets": 0.5,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0014
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 2,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 2,
+    "time_spread_hours": 0.02,
+    "reasons": [
+     "2 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "2/2 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Ministry of Interior",
+    "Kuwait Cabinet"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S16",
    "title": "«الأرصاد»: طقس بارد إلى مائل للبرودة والرياح شمالية غربية .. و«العظمى»: 19",
    "category": "Society & Services",
    "outlets": [
@@ -836,7 +892,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S16",
+   "href": "digests/2027-01-02.html#story-S17",
    "title": "إطلاق صافرات الإنذار في البلاد",
    "category": "Government & Politics",
    "outlets": [
@@ -888,20 +944,20 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S17",
-   "title": "اعتباراً من اليوم.. «الصحة» تبدأ تطبيق قرار تنظيم تداول منتجات التبغ والنيكوتين في الكويت",
-   "category": "Society & Services",
+   "href": "digests/2027-01-02.html#story-S18",
+   "title": "إيران تطلب عقد جلسة طارئة لمجلس الأمن الدولي عقب الضربات الأميركية الإسرائيلية",
+   "category": "World & Region",
    "outlets": [
-    "الأنباء"
+    "الرأي"
    ],
    "outlet_count": 1,
-   "summary": "منع البيع لمن هم دون 21 عاماً وإلزام البائع بالتحقق من عمر المشتري منع بيع منتجات التبغ والنيكوتين في البقالات والمؤسسات التعليمية والصحية والحكومية يدخل اعتبارا من اليوم الجمعة 1 يناير 2027، حيز التنفيذ القرار الوزاري رقم 237 لسنة 2026، الذي أصدره وزير الصحة د.أحمد العوضي، بشأن ",
-   "score": 6.6,
+   "summary": "طالبت إيران اليوم السبت بعقد جلسة طارئة لمجلس الأمن الدولي بعد الضربات الأميركية الإسرائيلية التي استهدفتها. وأعلنت بعثة طهران لدى الأمم المتحدة في منشور على «إكس»، أنها وجّهت رسالة إلى رئيس مجلس الأمن والأمينة العامة بالوكالة للأمم المتحدة، نبّهت فيها من «التداعيات الخطيرة للأعم",
+   "score": 6.559,
    "score_components": {
-    "outlet_weight": 4.5,
+    "outlet_weight": 3.0,
     "breadth": 0.0,
-    "recency": 0.6,
-    "detail": 0.0,
+    "recency": 2.0,
+    "detail": 0.0586,
     "tier1_presence": 1.5
    },
    "corroboration": {
@@ -936,11 +992,15 @@
      "1/1 distinct headline(s)",
      "publication spread 0.0h"
     ]
-   }
+   },
+   "entities": [
+    "United States",
+    "United Nations"
+   ]
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S18",
+   "href": "digests/2027-01-02.html#story-S19",
    "title": "ترامب: الضربات الجديدة على إيران استهدفت المرشد الأعلى مجتبى خامنئي",
    "category": "World & Region",
    "outlets": [
@@ -995,7 +1055,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S19",
+   "href": "digests/2027-01-02.html#story-S20",
    "title": "اﻟﺒﺤﺮﯾﻦ ﺗﺪﯾﻦ وﺗﺴﺘﻨﻜﺮ ﺑﺄﺷﺪ اﻟﻌﺒﺎرات اﻻﻋﺘﺪاءات اﻹﯾﺮاﻧﯿﺔ ﻋﻠﻰ أراﺿﯿﮭﺎ وﻋﻠﻰ ﻋﺪد ﻣﻦ دول ﻣﺠﻠﺲ اﻟﺘﻌﺎون",
    "category": "World & Region",
    "outlets": [
@@ -1047,58 +1107,6 @@
    "entities": [
     "GCC"
    ]
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S20",
-   "title": "المكتب الإعلامي لحكومة دبي: وفاة شخص وإصابة آخرين إثر سقوط شظايا على مبنى بمنطقة ند الشبا",
-   "category": "World & Region",
-   "outlets": [
-    "الأنباء"
-   ],
-   "outlet_count": 1,
-   "summary": "أعلن المكتب الإعلامي لحكومة دبي وفاة شخص من الجنسية الهندية وإصابة شخصين آخرين، إثر سقوط شظايا على مبنى في منطقة ند الشبا بدبي، نتيجة عملية اعتراض ناجحة نفذتها الدفاعات الجوية. وأوضح المكتب الإعلامي أن الجهات المختصة في دبي تعاملت مع الحادث، المحدود، عقب سقوط الشظايا على المبنى، ",
-   "score": 6.2,
-   "score_components": {
-    "outlet_weight": 2.7,
-    "breadth": 0.0,
-    "recency": 2.0,
-    "detail": 0.0,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.2,
-    "label": "single-source",
-    "components": {
-     "outlets": 0.0,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 1.0,
-     "time_spread": 0.0
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 1,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 1,
-    "time_spread_hours": 0.0,
-    "reasons": [
-     "1 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "1/1 distinct headline(s)",
-     "publication spread 0.0h"
-    ]
-   }
   },
   {
    "date": "2027-01-02",
@@ -1314,6 +1322,58 @@
   {
    "date": "2027-01-02",
    "href": "digests/2027-01-02.html#story-S25",
+   "title": "اعتباراً من اليوم.. «الصحة» تبدأ تطبيق قرار تنظيم تداول منتجات التبغ والنيكوتين في الكويت",
+   "category": "Society & Services",
+   "outlets": [
+    "الأنباء"
+   ],
+   "outlet_count": 1,
+   "summary": "منع البيع لمن هم دون 21 عاماً وإلزام البائع بالتحقق من عمر المشتري منع بيع منتجات التبغ والنيكوتين في البقالات والمؤسسات التعليمية والصحية والحكومية يدخل اعتبارا من اليوم الجمعة 1 يناير 2027، حيز التنفيذ القرار الوزاري رقم 237 لسنة 2026، الذي أصدره وزير الصحة د.أحمد العوضي، بشأن ",
+   "score": 6.0,
+   "score_components": {
+    "outlet_weight": 4.5,
+    "breadth": 0.0,
+    "recency": 0.0,
+    "detail": 0.0,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S26",
    "title": "ترامب: الهجوم على إيران لم ينته وقد نستهدف جبل الفأس",
    "category": "World & Region",
    "outlets": [
@@ -1365,7 +1425,62 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S26",
+   "href": "digests/2027-01-02.html#story-S27",
+   "title": "«الدفاع» السعودية: اعتراض وتدمير 7 صواريخ باليستية أطلقت من إيران باتجاه الخرج",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "أعلنت وزارة الدفاع السعودية فجر اليوم السبت اعتراض وتدمير خمسة صواريخ باليستية أطلقت من إيران باتجاه محافظة الخرج. جاء ذلك في تدوينة نشرتها الوزارة على حسابها في منصة التواصل الاجتماعي «إكس». الإمارات: وفاة شخص وإصابة اثنين إثر سقوط شظايا على مبنى في منطقة ند الشبا منذ 47 دقيقة «",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   },
+   "entities": [
+    "Ministry of Defense"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S28",
    "title": "«سنتكوم» تعلن استمرار العمليات القتالية واسعة النطاق ضد إيران",
    "category": "World & Region",
    "outlets": [
@@ -1420,14 +1535,14 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S27",
+   "href": "digests/2027-01-02.html#story-S29",
    "title": "السلطات العراقية تعلن تعرّض مقرات للحشد الشعبي للقصف في مناطق عدة",
    "category": "World & Region",
    "outlets": [
     "الرأي"
    ],
    "outlet_count": 1,
-   "summary": "أعلنت السلطات العراقية فجر اليوم السبت تعرّض مقرّات لهيئة الحشد الشعبي الرسمية أبرزها مقر رئاسة أركانها في المنطقة الخضراء ببغداد، للقصف، وذلك بالتزامن مع شنّ الولايات المتحدة وإسرائيل ضربات على إيران. وقالت خلية الإعلام الحكومية في بيان إن «اعتداءات غاشمة» طالت «مقر رئاسة أركان ",
+   "summary": "",
    "score": 5.759,
    "score_components": {
     "outlet_weight": 3.0,
@@ -1472,14 +1587,14 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S28",
+   "href": "digests/2027-01-02.html#story-S30",
    "title": "ترامب: الولايات المتحدة هاجمت إيران بالصواريخ والمسيّرات",
    "category": "World & Region",
    "outlets": [
     "الرأي"
    ],
    "outlet_count": 1,
-   "summary": "أكد أن طهران تخطط لـ«حملة اغتيالات» تستهدف مسؤولين أميركيين أعلن الرئيس الأميركي دونالد ترامب اليوم السبت أن الولايات المتحدة شنّت ضد إيران «هجوما بالصواريخ والطائرات المسيّرة، من نوع نادرا ما شوهد في العصر العسكري الحديث». ووجّه ترامب تحذيرا إلى إيران عبر منصته «تروث سوشال»، قائ",
+   "summary": "",
    "score": 5.759,
    "score_components": {
     "outlet_weight": 3.0,
@@ -1524,7 +1639,59 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S29",
+   "href": "digests/2027-01-02.html#story-S31",
+   "title": "ضربات أميركية إسرائيلية على إيران ودوي انفجارات في مدن عدة",
+   "category": "World & Region",
+   "outlets": [
+    "الرأي"
+   ],
+   "outlet_count": 1,
+   "summary": "",
+   "score": 5.759,
+   "score_components": {
+    "outlet_weight": 3.0,
+    "breadth": 0.0,
+    "recency": 1.2,
+    "detail": 0.0586,
+    "tier1_presence": 1.5
+   },
+   "corroboration": {
+    "score": 0.2,
+    "label": "single-source",
+    "components": {
+     "outlets": 0.0,
+     "tier_diversity": 0.3333,
+     "language_diversity": 0.0,
+     "headline_independence": 1.0,
+     "time_spread": 0.0
+    },
+    "weights": {
+     "outlets": 0.45,
+     "tier_diversity": 0.15,
+     "language_diversity": 0.15,
+     "headline_independence": 0.15,
+     "time_spread": 0.1
+    },
+    "outlets": 1,
+    "tiers": [
+     1
+    ],
+    "languages": [
+     "ar"
+    ],
+    "distinct_headlines": 1,
+    "time_spread_hours": 0.0,
+    "reasons": [
+     "1 independent outlet(s)",
+     "1 tier(s), 1 language(s)",
+     "1/1 distinct headline(s)",
+     "publication spread 0.0h"
+    ]
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "href": "digests/2027-01-02.html#story-S32",
    "title": "عاصفة قوية تضرب فرنسا وتعرقل حركة السفر خلال رأس السنة",
    "category": "Government & Politics",
    "outlets": [
@@ -1579,7 +1746,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S30",
+   "href": "digests/2027-01-02.html#story-S33",
    "title": "آيزنكوت: العملية ضد إيران قد تكون مطولة",
    "category": "World & Region",
    "outlets": [
@@ -1634,62 +1801,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S31",
-   "title": "دوي انفجارات في المنطقة الخضراء ببغداد حيث مقرّات حكومية والسفارة الأميركية",
-   "category": "World & Region",
-   "outlets": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "summary": "",
-   "score": 5.159,
-   "score_components": {
-    "outlet_weight": 2.4,
-    "breadth": 0.0,
-    "recency": 1.2,
-    "detail": 0.0586,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.2,
-    "label": "single-source",
-    "components": {
-     "outlets": 0.0,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 1.0,
-     "time_spread": 0.0
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 1,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 1,
-    "time_spread_hours": 0.0,
-    "reasons": [
-     "1 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "1/1 distinct headline(s)",
-     "publication spread 0.0h"
-    ]
-   },
-   "entities": [
-    "United States"
-   ]
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S32",
+   "href": "digests/2027-01-02.html#story-S34",
    "title": "72 قتيلاً حصيلة جديدة للانهيار الثلجي في كشمير",
    "category": "Government & Politics",
    "outlets": [
@@ -1744,7 +1856,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S33",
+   "href": "digests/2027-01-02.html#story-S35",
    "title": "مصر تجدد التزامها بمواصلة الجهود الرامية لاستعادة الأمن والاستقرار في السودان",
    "category": "Security & Courts",
    "outlets": [
@@ -1796,7 +1908,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S34",
+   "href": "digests/2027-01-02.html#story-S36",
    "title": "اليونيفيل تعلن بدء انسحاب «آمن» و«منظم» مع انتهاء ولايتها في لبنان",
    "category": "Security & Courts",
    "outlets": [
@@ -1851,7 +1963,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S35",
+   "href": "digests/2027-01-02.html#story-S37",
    "title": "وزير المالية السعودي يعتمد خطة الاقتراض لعام 2027",
    "category": "Government & Politics",
    "outlets": [
@@ -1906,7 +2018,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S36",
+   "href": "digests/2027-01-02.html#story-S38",
    "title": "الاتحاد الأوروبي يبدأ تطبيق حظر استيراد الغاز الطبيعي المسال الروسي",
    "category": "Economy & Business",
    "outlets": [
@@ -1961,7 +2073,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S37",
+   "href": "digests/2027-01-02.html#story-S39",
    "title": "«أنثروبيك» تعتزم إجراء تدقيق في شأن ممارسات جمع البيانات",
    "category": "Government & Politics",
    "outlets": [
@@ -2013,7 +2125,7 @@
   },
   {
    "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S38",
+   "href": "digests/2027-01-02.html#story-S40",
    "title": "يامال سيشارك أمام إسبانيول بعد غيابه شهراً بسبب الإصابة",
    "category": "Government & Politics",
    "outlets": [
@@ -2062,113 +2174,6 @@
      "publication spread 0.0h"
     ]
    }
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S39",
-   "title": "إعلام رسمي إيراني: دوي 3 انفجارات في مدينة مشهد ولم يتضح سببها",
-   "category": "World & Region",
-   "outlets": [
-    "الجريدة"
-   ],
-   "outlet_count": 1,
-   "summary": "",
-   "score": 5.157,
-   "score_components": {
-    "outlet_weight": 2.4,
-    "breadth": 0.0,
-    "recency": 1.2,
-    "detail": 0.0566,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.2,
-    "label": "single-source",
-    "components": {
-     "outlets": 0.0,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 1.0,
-     "time_spread": 0.0
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 1,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 1,
-    "time_spread_hours": 0.0,
-    "reasons": [
-     "1 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "1/1 distinct headline(s)",
-     "publication spread 0.0h"
-    ]
-   }
-  },
-  {
-   "date": "2027-01-02",
-   "href": "digests/2027-01-02.html#story-S40",
-   "title": "«فاينانشال تايمز»: رئيس مجلس النواب الأميركي المقبل يحث على تعليق تطوير الذكاء الاصطناعي",
-   "category": "Government & Politics",
-   "outlets": [
-    "الرأي"
-   ],
-   "outlet_count": 1,
-   "summary": "",
-   "score": 5.157,
-   "score_components": {
-    "outlet_weight": 3.0,
-    "breadth": 0.0,
-    "recency": 0.6,
-    "detail": 0.0566,
-    "tier1_presence": 1.5
-   },
-   "corroboration": {
-    "score": 0.2,
-    "label": "single-source",
-    "components": {
-     "outlets": 0.0,
-     "tier_diversity": 0.3333,
-     "language_diversity": 0.0,
-     "headline_independence": 1.0,
-     "time_spread": 0.0
-    },
-    "weights": {
-     "outlets": 0.45,
-     "tier_diversity": 0.15,
-     "language_diversity": 0.15,
-     "headline_independence": 0.15,
-     "time_spread": 0.1
-    },
-    "outlets": 1,
-    "tiers": [
-     1
-    ],
-    "languages": [
-     "ar"
-    ],
-    "distinct_headlines": 1,
-    "time_spread_hours": 0.0,
-    "reasons": [
-     "1 independent outlet(s)",
-     "1 tier(s), 1 language(s)",
-     "1/1 distinct headline(s)",
-     "publication spread 0.0h"
-    ]
-   },
-   "entities": [
-    "Kuwait Parliament"
-   ]
   },
   {
    "date": "2027-01-01",
