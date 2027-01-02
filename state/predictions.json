@@ -582,6 +582,32 @@
    }
   },
   {
+   "id": "0fd9793bf1e064f8",
+   "made_on": "2027-01-02",
+   "subject": "الكويت تدين تجدد العدوان الإيراني الآثم وتؤكد حقها الكامل في الدفاع عن سيادتها و",
+   "kind": "scenario_branch",
+   "branch": "downside",
+   "statement": "Scenario 'downside' for: الكويت تدين تجدد العدوان الإيراني الآثم وتؤكد حقها الكامل في الدفاع عن سيادتها و",
+   "probability": 0.259,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.43,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
    "id": "20c9a074bf931a8b",
    "made_on": "2027-01-02",
    "subject": "سمو الأمير يهنئ رئيس كوبا بذكرى يوم التحرير لبلاده",
@@ -654,6 +680,57 @@
      "corroboration_known": true,
      "outlet_breadth": 0.6,
      "entity_velocity_ratio": 1.91,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
+   "id": "29aa15f686048f1a",
+   "made_on": "2027-01-02",
+   "subject": "United Nations",
+   "kind": "entity_coverage",
+   "statement": "United Nations appears in >= 5 stories over the next 7 days",
+   "probability": 0.632,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "United Nations will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن United Nations (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.655,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.36,
+    "ratio": 2.06,
+    "direction": "rising"
+   }
+  },
+  {
+   "id": "4120c05a95b467ed",
+   "made_on": "2027-01-02",
+   "subject": "الكويت تدين تجدد العدوان الإيراني الآثم وتؤكد حقها الكامل في الدفاع عن سيادتها و",
+   "kind": "scenario_branch",
+   "branch": "base",
+   "statement": "Scenario 'base' for: الكويت تدين تجدد العدوان الإيراني الآثم وتؤكد حقها الكامل في الدفاع عن سيادتها و",
+   "probability": 0.521,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.43,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.0,
      "framing_uncertainty": 0,
      "framing_alarm_urgency": 0
     }
@@ -838,6 +915,32 @@
    }
   },
   {
+   "id": "6f465530fee8a4c8",
+   "made_on": "2027-01-02",
+   "subject": "الكويت تدين تجدد العدوان الإيراني الآثم وتؤكد حقها الكامل في الدفاع عن سيادتها و",
+   "kind": "scenario_branch",
+   "branch": "upside",
+   "statement": "Scenario 'upside' for: الكويت تدين تجدد العدوان الإيراني الآثم وتؤكد حقها الكامل في الدفاع عن سيادتها و",
+   "probability": 0.22,
+   "threshold_stories": 0,
+   "horizon_days": 14,
+   "resolve_after": "2027-01-16",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage_proxy",
+   "basis": {
+    "drivers": {
+     "corroboration": 0.43,
+     "corroboration_known": true,
+     "outlet_breadth": 0.4,
+     "entity_velocity_ratio": 1.0,
+     "framing_uncertainty": 0,
+     "framing_alarm_urgency": 0
+    }
+   }
+  },
+  {
    "id": "7420b78ef81fca85",
    "made_on": "2027-01-02",
    "subject": "Times Kuwait",
@@ -915,6 +1018,31 @@
    }
   },
   {
+   "id": "87b23e3abeb48157",
+   "made_on": "2027-01-02",
+   "subject": "IRGC",
+   "kind": "entity_coverage",
+   "statement": "IRGC appears in >= 3 stories over the next 7 days",
+   "probability": 0.653,
+   "threshold_stories": 3,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "IRGC will keep being reported (at least 3 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن IRGC (على الأقل 3 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.695,
+    "recent_rate": 0.67,
+    "baseline_rate": 0.07,
+    "ratio": 2.85,
+    "direction": "rising"
+   }
+  },
+  {
    "id": "94e395045c812c20",
    "made_on": "2027-01-02",
    "subject": "القيادة السياسية تهنئ رئيس مجلس السيادة السوداني بذكرى استقلال بلاده",
@@ -938,6 +1066,31 @@
      "framing_uncertainty": 0,
      "framing_alarm_urgency": 0
     }
+   }
+  },
+  {
+   "id": "9aaccc5edd49ded4",
+   "made_on": "2027-01-02",
+   "subject": "Israel",
+   "kind": "entity_coverage",
+   "statement": "Israel appears in >= 5 stories over the next 7 days",
+   "probability": 0.665,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Israel will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Israel (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.719,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.07,
+    "ratio": 3.89,
+    "direction": "rising"
    }
   },
   {
@@ -989,6 +1142,31 @@
      "framing_uncertainty": 0,
      "framing_alarm_urgency": 0
     }
+   }
+  },
+  {
+   "id": "b978f911c31ca8d0",
+   "made_on": "2027-01-02",
+   "subject": "Iran",
+   "kind": "entity_coverage",
+   "statement": "Iran appears in >= 21 stories over the next 7 days",
+   "probability": 0.624,
+   "threshold_stories": 21,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Iran will keep being reported (at least 21 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Iran (على الأقل 21 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.638,
+    "recent_rate": 5.0,
+    "baseline_rate": 2.57,
+    "ratio": 1.86,
+    "direction": "rising"
    }
   },
   {
@@ -1069,6 +1247,31 @@
    }
   },
   {
+   "id": "e6507a28eda6f231",
+   "made_on": "2027-01-02",
+   "subject": "Islamic Revolutionary Guard Corps",
+   "kind": "entity_coverage",
+   "statement": "Islamic Revolutionary Guard Corps appears in >= 5 stories over the next 7 days",
+   "probability": 0.63,
+   "threshold_stories": 5,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Islamic Revolutionary Guard Corps will keep being reported (at least 5 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Islamic Revolutionary Guard Corps (على الأقل 5 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.65,
+    "recent_rate": 1.0,
+    "baseline_rate": 0.0,
+    "ratio": null,
+    "direction": "new"
+   }
+  },
+  {
    "id": "e98d40b530e79475",
    "made_on": "2027-01-02",
    "subject": "IRGC",
@@ -1143,6 +1346,31 @@
      "framing_uncertainty": 0,
      "framing_alarm_urgency": 0
     }
+   }
+  },
+  {
+   "id": "fd7f8c6277d57359",
+   "made_on": "2027-01-02",
+   "subject": "Prime Minister",
+   "kind": "entity_coverage",
+   "statement": "Prime Minister appears in >= 10 stories over the next 7 days",
+   "probability": 0.637,
+   "threshold_stories": 10,
+   "horizon_days": 7,
+   "resolve_after": "2027-01-09",
+   "status": "open",
+   "outcome": null,
+   "brier": null,
+   "prediction_type": "coverage",
+   "plain_en": "Prime Minister will keep being reported (at least 10 stories in 7 days). This is about news coverage, not a promise about events.",
+   "plain_ar": "سيستمر النشر عن Prime Minister (على الأقل 10 أخبار خلال 7 أيام). هذا عن التغطية الإخبارية، وليس وعداً بما سيحدث.",
+   "basis": {
+    "base_rate_anchor": 0.61,
+    "velocity_probability": 0.664,
+    "recent_rate": 2.33,
+    "baseline_rate": 0.93,
+    "ratio": 2.19,
+    "direction": "rising"
    }
   }
  ]
