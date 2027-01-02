@@ -31,12 +31,12 @@
   "story_of_the_day": "S1",
   "top_themes": [],
   "_source": "extractive",
-  "editor_note_en": "28 distinct stories were carried across the Kuwaiti press in this window, 7 of them by three or more outlets. The leading story was: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته. This extractive fallback does not infer subtext or verify cross-day trends.",
+  "editor_note_en": "232 distinct stories were carried across the Kuwaiti press in this window; 28 are listed and analysed in detail below, 7 of them by three or more outlets. Window: 08:28 Thursday 31 December 2026 to 10:28 Friday 1 January 2027 Kuwait time (26 hours), so the coverage spans both days, not Friday alone. The leading story was: السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته. This synthesis is extractive and does not infer subtext or verify cross-day trends; the separate AI agent analysis below is provisional.",
   "not_being_said_en": "Not assessed: a deterministic fallback cannot infer omissions or intent from story counts alone.",
   "tactical_en": "Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status.",
   "strategic_en": "Historical context from previous editions (context only, not evidence of a current development):\n- 2026-12-31: 28 distinct stories were carried across the Kuwaiti press in this window, 8 of them by three or more outlets. The leading story was: «الصحة»: تسجيل الرميثية رسمياً ضمن شبكة المدن الصحية الإقليمية. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's source reports; this fallback cannot confirm their current status. | prior watchlist: Compare future reports against the historical notes and verify any carry-over against current source material. | pattern under way: Historical context from previous editions (context only, not evidence of a current development): - 2026-12-30: 28 distinct stories were carried across the Kuwaiti press in this window, 7 of them by three or more outlets. The leading story was: الكويت ترحب باستيفاء نصاب المصادقة على ميثاق المنظمة العالمية للمياه تمهيداً لدخوله حيز النفاذ. This extractive fallback does not infer subtext or verify cross-day trends. | prior tactical follow-up: Use the prior notes as follow-up prompts, then verify each pending action, owner, and deadline against today's…\n\nThis deterministic fallback cannot determine whether today's coverage continues, reverses, or extends those patterns.",
   "watchlist_en": "Compare future reports against the historical notes and verify any carry-over against current source material.",
-  "editor_note_ar": "أُعدّ هذا الملخص دون مزود ذكاء اصطناعي. يتضمن 28 قصة، حمل 7 منها ثلاثة مصادر أو أكثر.",
+  "editor_note_ar": "حملت الصحافة الكويتية 232 قصة متميزة في هذه الفترة؛ تُعرض 28 منها وتُحلَّل بالتفصيل أدناه، وحملت ثلاث وسائل أو أكثر 7 منها. الفترة: من 08:28 الخميس 31 ديسمبر 2026 إلى 10:28 الجمعة 1 يناير 2027 بتوقيت الكويت (26 ساعة)، فالتغطية تشمل اليومين لا الجمعة وحده. هذا التوليف استخلاصي ولا يستنتج ما بين السطور؛ وتحليل وكيل الذكاء الاصطناعي المنفصل أدناه أولي.",
   "not_being_said_ar": "لم يُقيّم هذا الجانب؛ لا يمكن استنتاج ما لم يُذكر أو نية التغطية من عدد الأخبار وحده.",
   "tactical_ar": "تحقق من القرارات والمسؤوليات والمواعيد في تقارير المصادر الحالية؛ لا يستطيع هذا الملخص الاستخراجي تأكيد حالتها.",
   "strategic_ar": "السياق التاريخي وارد في الملاحظة الإنجليزية أعلاه، ولا يثبت وحده استمرار التغطية أو تغيرها اليوم.",
@@ -8279,5 +8279,180 @@
    "buckets": [],
    "verdict": "No resolved predictions yet — accuracy is unproven."
   }
+ },
+ "ai_agent": {
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "label_en": "AI-generated, provisional — verify before acting.",
+  "label_ar": "من إنشاء الذكاء الاصطناعي، أولي — تحقق قبل التصرف.",
+  "stories": [
+   {
+    "id": "S1",
+    "summary_en": "The Permanent National Committee for International Humanitarian Law held a meeting chaired by Justice Minister Nasser Al-Sumait with government representatives to discuss promoting humanitarian law principles.",
+    "summary_ar": "عقدت اللجنة الوطنية الدائمة للقانون الدولي الإنساني اجتماعا برئاسة وزير العدل ناصر السميط وممثلين حكوميين لتعزيز مبادئ القانون الدولي الإنساني.",
+    "why_it_matters_en": "Highlights Kuwait's institutional focus on international humanitarian law compliance and inter-agency coordination at the ministerial level.",
+    "why_it_matters_ar": "يبين حرص الكويت المؤسسي على الالتزام بالقانون الدولي الإنساني والتنسيق الحكومي المشترك على مستوى وزاري.",
+    "scenarios": [
+     {
+      "name": "base",
+      "probability_pct": 70,
+      "what_happens_en": "The committee continues routine coordination meetings and issues standard reports on international humanitarian law awareness.",
+      "what_happens_ar": "تستمر اللجنة في عقد اجتماعات التنسيق الروتينية وإصدار تقارير معتادة حول نشر ثقافة القانون الدولي الإنساني.",
+      "trigger_en": "Continuation of regular administrative cycles without external crises."
+     },
+     {
+      "name": "upside",
+      "probability_pct": 20,
+      "what_happens_en": "Kuwait announces new national legislative measures or expanded training programs for enforcement of humanitarian law.",
+      "what_happens_ar": "تعلن الكويت عن تدابير تشريعية وطنية جديدة أو برامج تدريبية موسعة لإنفاذ قواعد القانون الإنساني.",
+      "trigger_en": "High-level political backing to expand international human rights commitments."
+     },
+     {
+      "name": "downside",
+      "probability_pct": 10,
+      "what_happens_en": "Committee activities stall due to bureaucratic delays or competing government priorities.",
+      "what_happens_ar": "تعثر أعمال اللجنة بسبب تأخيرات بيروقراطية أو أولويات حكومية متنافسة.",
+      "trigger_en": "Shifting administrative focus toward domestic emergencies."
+     }
+    ],
+    "red_team_en": "Such committee meetings are often purely protocol-driven and yield little measurable change in enforcement or policy.",
+    "red_team_ar": "غالباً ما تكون اجتماعات هذه اللجان بروتوكولية بحتة ولا تسفر عن تغيير قابل للقياس في السياسات أو التنفيذ."
+   },
+   {
+    "id": "S2",
+    "summary_en": "Public Works Minister Dr. Noura Al-Meshعان inspected the Mubarak Al-Kabeer Port project to review implementation updates, site facilities, buildings, and laboratories.",
+    "summary_ar": "تفقدت وزيرة الأشغال العامة د. نورة المشعان مشروع ميناء مبارك الكبير للاطلاع على مستجدات التنفيذ ومرافق الموقع والمباني والمختبرات.",
+    "why_it_matters_en": "Mubarak Al-Kabeer Port is a key infrastructure project; ministerial inspections signal pressure for execution progress.",
+    "why_it_matters_ar": "يعد ميناء مبارك الكبير مشروع بنية تحتية رئيسي؛ وتعكس الجولات الوزارية وجود ضغط لدفع وتيرة الإنجاز والتنفيذ.",
+    "scenarios": [
+     {
+      "name": "base",
+      "probability_pct": 60,
+      "what_happens_en": "The project proceeds with ongoing construction phases and periodic site inspections without major acceleration or delays.",
+      "what_happens_ar": "يستمر العمل بالمشروع وفق مراحل الإنشاء الجارية والزيارات الميدانية الدورية دون تسارع أو تعطل كبير.",
+      "trigger_en": "Steady contractor performance and standard bureaucratic monitoring."
+     },
+     {
+      "name": "upside",
+      "probability_pct": 25,
+      "what_happens_en": "An acceleration in milestones leads to a confirmed timeline for operational readiness or partial opening.",
+      "what_happens_ar": "تسارع في الإنجاز يؤدي إلى تحديد جدول زمني مؤكد للجاهزية التشغيلية أو الافتتاح الجزئي.",
+      "trigger_en": "Direct intervention by the minister to resolve supply chain or contractor bottlenecks."
+     },
+     {
+      "name": "downside",
+      "probability_pct": 15,
+      "what_happens_en": "Technical or logistical hurdles cause further delays in site facility completion.",
+      "what_happens_ar": "عقبات فنية أو لوجستية تسبب تأخيرات إضافية في إنجاز مرافق الموقع.",
+      "trigger_en": "Unresolved laboratory or infrastructure testing discrepancies."
+     }
+    ],
+    "red_team_en": "Frequent site visits by ministers can sometimes mask persistent structural delays rather than signal genuine progress.",
+    "red_team_ar": "أحياناً تحجب الزيارات الوزارية المتكررة تأخيرات هيكلية مستمرة بدلاً من أن تشير إلى تقدم حقيقي."
+   },
+   {
+    "id": "S3",
+    "summary_en": "Kuwait University announced that electronic registration for the second chance of academic aptitude tests (Unified National Test) for 12th-grade students and high school graduates begins January 10.",
+    "summary_ar": "أعلنت جامعة الكويت عن بدء التسجيل الإلكتروني لاختبارات القدرات الأكاديمية (الاختبار الوطني الموحد) للفرصة الثانية لطلبة الصف الثاني عشر وخريجي الثانوية في 10 يناير.",
+    "why_it_matters_en": "Crucial academic gateway timeline for high school graduates applying to university admission tracks.",
+    "why_it_matters_ar": "محطة زمنية أكاديمية حاسمة لخريجي الثانوية العامة المتقدمين لمسارات القبول الجامعي.",
+    "scenarios": [
+     {
+      "name": "base",
+      "probability_pct": 75,
+      "what_happens_en": "Registration opens smoothly on January 10, and tests are administered according to schedule.",
+      "what_happens_ar": "يفتح باب التسجيل بسلاسة في 10 يناير، وتجرى الاختبارات وفق المواعيد المحددة.",
+      "trigger_en": "Normal functioning of university IT portals and administrative readiness."
+     },
+     {
+      "name": "upside",
+      "probability_pct": 15,
+      "what_happens_en": "High digital capacity handles surge traffic effortlessly, with expanded seating or slots for applicants.",
+      "what_happens_ar": "قدرة رقمية عالية تستوعب ضغط المتقدمين بسهولة، مع توسيع السعة المقاعدية.",
+      "trigger_en": "Upgraded registration servers and proactive student outreach."
+     },
+     {
+      "name": "downside",
+      "probability_pct": 10,
+      "what_happens_en": "Technical glitches or high demand cause portal crashes and student registration delays.",
+      "what_happens_ar": "أعطال تقنية أو إقبال كثيف يتسبب في تعطل البوابة وتأخر تسجيل الطلاب.",
+      "trigger_en": "Unexpected high volume of traffic overwhelming the online system."
+     }
+    ],
+    "red_team_en": "University testing portals frequently experience overload during high-stakes registration windows.",
+    "red_team_ar": "غالباً ما تعاني بوابات الاختبارات الجامعية من الضغط الزائد خلال فترات التسجيل الحاسمة."
+   },
+   {
+    "id": "S4",
+    "summary_en": "Education Minister Sayed Jalal Al-Tabatabai formed an administrative investigation committee with a two-week deadline to identify the causes of technical errors in first-semester results issuance.",
+    "summary_ar": "شكّل وزير التربية سيد جلال الطبطبائي لجنة تحقيق إدارية بمنحها أسبوعين للوقوف على ملابسات الخلل الفني في إصدار نتائج الفصل الأول.",
+    "why_it_matters_en": "Direct administrative intervention addresses public accountability and data integrity concerns within the educational system.",
+    "why_it_matters_ar": "تدخل إداري مباشر لمعالجة المساءلة العامة ومخاوف سلامة البيانات داخل المنظومة التعليمية.",
+    "scenarios": [
+     {
+      "name": "base",
+      "probability_pct": 65,
+      "what_happens_en": "The committee completes its investigation within two weeks, identifies the technical glitch, and issues corrective recommendations.",
+      "what_happens_ar": "تكمل اللجنة تحقيقها خلال أسبوعين، وتحدد الخلل الفني، وتصدر توصيات تصحيحية.",
+      "trigger_en": "Cooperation from IT departments and strict ministerial oversight."
+     },
+     {
+      "name": "upside",
+      "probability_pct": 15,
+      "what_happens_en": "The probe leads to comprehensive digital system overhauls preventing future exam result failures.",
+      "what_happens_ar": "يؤدي التحقيق إلى إحداث تحديثات شاملة للنظام الرقمي تمنع تكرار أعطال النتائج مستقبلاً.",
+      "trigger_en": "Identification of systemic IT vulnerabilities that prompt immediate structural funding and upgrades."
+     },
+     {
+      "name": "downside",
+      "probability_pct": 20,
+      "what_happens_en": "The investigation stalls, findings are inconclusive, or errors persist in subsequent academic processing.",
+      "what_happens_ar": "يتعثر التحقيق، أو تكون النتائج غير حاسمة، أو تستمر الأخطاء في المعالجات الأكاديمية اللاحقة.",
+      "trigger_en": "Resistance from internal departments or complex, deep-seated software failures."
+     }
+    ],
+    "red_team_en": "Administrative committees in education ministries often produce scapegoats rather than solving underlying technical inadequacies.",
+    "red_team_ar": "غالباً ما تكتفي اللجان الإدارية في وزارات التربية بتحديد كشوات فداء بدلاً من معالجة القصور التقني الجذري."
+   },
+   {
+    "id": "S5",
+    "summary_en": "HH the Amir Sheikh Meshal Al-Ahmad exchanged New Year 2027 congratulatory telegrams with Arab and friendly leaders, wishing for a year of prosperity for all world nations.",
+    "summary_ar": "تبادل سمو الأمير الشيخ مشعل الأحمد برقيات التهاني بحلول عام 2027 مع قادة الدول العربية والصديقة، متمنياً عام خير لشعوب العالم.",
+    "why_it_matters_en": "Reflects Kuwait's diplomatic positioning and friendly international relations at the start of 2027.",
+    "why_it_matters_ar": "يعكس مكانة الكويت الدبلوماسية وعلاقاتها الدولية الودية مع بداية عام 2027.",
+    "scenarios": [
+     {
+      "name": "base",
+      "probability_pct": 80,
+      "what_happens_en": "Standard diplomatic pleasantries proceed without immediate impact on foreign policy stances.",
+      "what_happens_ar": "تستمر المجاملات الدبلوماسية المعتادة دون تأثير فوري على المواقف في السياسة الخارجية.",
+      "trigger_en": "Routine annual protocol execution."
+     },
+     {
+      "name": "upside",
+      "probability_pct": 15,
+      "what_happens_en": "Congratulatory exchanges open channels for upcoming high-level bilateral visits or regional cooperation agreements.",
+      "what_happens_ar": "تفتح تبادلات التهنئة قنوات لزيارات ثنائية رفيعة المستوى قادمة أو اتفاقيات تعاون إقليمي.",
+      "trigger_en": "Leveraging New Year communications to advance stalled diplomatic initiatives."
+     },
+     {
+      "name": "downside",
+      "probability_pct": 5,
+      "what_happens_en": "Cold responses or diplomatic snubs highlight underlying regional tensions despite holiday messages.",
+      "what_happens_ar": "ردود باردة أو جفاء دبلوماسي يبرز التوترات الإقليمية الكامنة رغم رسائل الأعياد.",
+      "trigger_en": "Acute geopolitical friction between recipient states."
+     }
+    ],
+    "red_team_en": "Such telegram exchanges are purely ceremonial diplomatic formalities with zero predictive value for geopolitical shifts.",
+    "red_team_ar": "مثل هذه التبادلات للبرقيات هي مراسيم دبلوماسية احتفالية بحتة ليس لها أي قيمة تنبؤية للتحولات الجيوسياسية."
+   }
+  ],
+  "titles": [
+   "السميط: حرص دائم على ترسيخ مبادئ القانون الدولي الإنساني ونشر ثقافته",
+   "وزيرة الأشغال تفقّدت مشروع ميناء مبارك الكبير واطلعت على مستجدات التنفيذ",
+   "جامعة الكويت: بدء التسجيل الإلكتروني لاختبارات القدرات الأكاديمية الفرصة الثانية 10 يناير",
+   "وزير التربية: لجنة تحقيق إدارية للوقوف على ملابسات الخلل الفني في إصدار نتائج الفصل الأول",
+   "الأمير: عام خير على كل الدول والشعوب"
+  ]
  }
 }
