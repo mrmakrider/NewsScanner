@@ -148,3 +148,14 @@ class TestUniformScenarios(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class EditorNoteTotalsTest(unittest.TestCase):
+    def test_note_distinguishes_total_from_listed(self):
+        from news_scanner.analyze import extractive_synthesis
+        from news_scanner.models import Article, Story
+        s = Story(); s.add(Article(source_id="a", source_name="A", lang="en",
+            title="Kuwait story", url="https://example.com/1", summary="x"))
+        synth = extractive_synthesis([s], "bilingual", total_stories=232)
+        self.assertIn("232 distinct", synth["editor_note_en"])
+        self.assertIn("1 listed and analysed", synth["editor_note_en"])
+        self.assertIn("232", synth["editor_note_ar"])

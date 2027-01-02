@@ -1088,7 +1088,8 @@ class AnalysisEngine:
         return hashlib.sha1(raw.encode("utf-8")).hexdigest()
 
     # -- public API --------------------------------------------------------
-    def analyse(self, stories: list[Story]) -> AnalysisResult:
+    def analyse(self, stories: list[Story], total_stories: int | None = None) -> AnalysisResult:
+        self._total_stories = total_stories
         result = AnalysisResult(provider=self.provider, model=self.model)
         if not stories:
             return result
@@ -1096,7 +1097,8 @@ class AnalysisEngine:
         if self.provider == "none":
             result.stories = {s.key: extractive_analysis(s, self.config.language) for s in stories}
             result.synthesis = extractive_synthesis(
-                stories, self.config.language, self.memory_context, self.recurring_entities
+                stories, self.config.language, self.memory_context, self.recurring_entities,
+                total_stories=total_stories,
             )
             result.provider = "none"
             result.analysed = len(stories)
@@ -1113,7 +1115,8 @@ class AnalysisEngine:
                     story, self.config.language
                 )
             result.synthesis = extractive_synthesis(
-                stories, self.config.language, self.memory_context, self.recurring_entities
+                stories, self.config.language, self.memory_context, self.recurring_entities,
+                total_stories=total_stories,
             )
             result.analysed = len(result.stories)
             return result
@@ -1173,7 +1176,8 @@ class AnalysisEngine:
             result.errors.append(f"synthesis: {exc}")
             log.warning("synthesis failed: %s", exc)
             result.synthesis = extractive_synthesis(
-                stories, self.config.language, self.memory_context, self.recurring_entities
+                stories, self.config.language, self.memory_context, self.recurring_entities,
+                total_stories=total_stories,
             )
 
         if result.providers_used:
@@ -1688,8 +1692,12 @@ If the requested language is English only, you may leave the _ar fields empty; i
 only, leave the _en fields empty."""
 
         user = (
-            "Here is the full set of analysed stories for today's Kuwait briefing.\n\n"
-            f"{lang_instruction}\n\n"
+            (f"Here are the {len(stories)} analysed stories"
+             + (f" of {self._total_stories} distinct stories in total; "
+                f"never call the analysed subset the total"
+                if getattr(self, "_total_stories", None) and self._total_stories > len(stories) else "")
+             + " for today's Kuwait briefing.\n\n")
+            + f"{lang_instruction}\n\n"
             f"Return ONLY a JSON object matching this schema:\n{schema}\n\n"
             f"{graph_block}"
             f"{memory_block}"
@@ -1707,7 +1715,8 @@ only, leave the _en fields empty."""
         )
         payload = parse_json_object(raw)
         payload = _normalise_synthesis(
-            payload, stories, self.config.language, memory_context, recurring
+            payload, stories, self.config.language, memory_context, recurring,
+            total_stories=getattr(self, "_total_stories", None),
         )
         if payload.get("_source") != "llm" and result is not None:
             result.repaired += 1
@@ -1947,6 +1956,7 @@ def _normalise_synthesis(
     language: str,
     memory_context: str = "",
     recurring_entities: list[str] | None = None,
+    total_stories: int | None = None,
 ) -> dict[str, Any]:
     """Validate a partial synthesis and fill omissions with safe coverage facts."""
     fields = (
@@ -1961,13 +1971,15 @@ def _normalise_synthesis(
     }
     if not model_fields:
         fallback = extractive_synthesis(
-            stories, language, memory_context, recurring_entities
+            stories, language, memory_context, recurring_entities,
+            total_stories=total_stories,
         )
         fallback["_fallback_reason"] = "model response did not contain synthesis fields"
         return fallback
 
     merged = dict(
-        extractive_synthesis(stories, language, memory_context, recurring_entities)
+        extractive_synthesis(stories, language, memory_context, recurring_entities,
+                             total_stories=total_stories)
     )
     merged.update(model_fields)
     valid_ids = {f"S{i + 1}" for i in range(len(stories))}
@@ -2111,6 +2123,7 @@ def extractive_synthesis(
     language: str,
     memory_context: str = "",
     recurring_entities: list[str] | None = None,
+    total_stories: int | None = None,
 ) -> dict[str, Any]:
     """Evidence-only coverage map, preserving cross-day context.
 
@@ -2154,8 +2167,13 @@ def extractive_synthesis(
         })
 
     title = top.primary.title if top else ""
+    total = total_stories if total_stories and total_stories >= len(stories) else len(stories)
+    listed = (f"; {len(stories)} listed and analysed in detail"
+              if total > len(stories) else "")
+    listed_ar = (f"؛ تُعرض {len(stories)} منها وتُحلَّل بالتفصيل"
+                 if total > len(stories) else "")
     note_en = (
-        f"Coverage map: {len(stories)} distinct story cluster(s) across "
+        f"Coverage map: {total} distinct story cluster(s){listed} across "
         f"{len(outlet_names)} outlet(s); {majors} cluster(s) were carried by "
         f"three or more outlets. "
         + (f"The broadest coverage was for: “{title}”. " if top else "")
@@ -2164,7 +2182,7 @@ def extractive_synthesis(
         "This deterministic view reports observed coverage only; it does not infer motives, omissions, or future outcomes."
     )
     note_ar = (
-        f"خريطة التغطية: {len(stories)} مجموعة خبرية عبر {len(outlet_names)} وسيلة؛ "
+        f"خريطة التغطية: {total} مجموعة خبرية متميزة{listed_ar} عبر {len(outlet_names)} وسيلة؛ "
         f"غطّت ثلاث وسائل أو أكثر {majors} مجموعة. "
         + (f"وكانت أوسع تغطية للخبر: «{title}». " if top else "")
         + f"تتضمن المواد {sum(1 for story in stories for a in story.articles if a.lang == 'ar')} مادة بالعربية "

@@ -457,7 +457,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     else:
         log.info("analysing %d stories with %s/%s…", len(top), engine.provider, engine.model)
 
-    result = engine.analyse(top)
+    result = engine.analyse(top, total_stories=len(stories))
     engine.save_cache()
 
     # Say plainly how much of the brief came from a model. A run that lost
