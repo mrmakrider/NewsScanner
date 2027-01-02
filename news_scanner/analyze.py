@@ -43,7 +43,7 @@ log = logging.getLogger(__name__)
 # --------------------------------------------------------------------------
 
 DEFAULT_MODELS = {
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-3.5-flash-lite",
     "openai": "gpt-4o-mini",
     "anthropic": "claude-sonnet-4-5-20250929",
     "openrouter": "google/gemini-2.5-flash",
